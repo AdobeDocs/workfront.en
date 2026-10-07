@@ -39,6 +39,8 @@ topic_v2:
 ---
 # Delegate approval request
 
+{{highlighted-preview}}
+
 You can temporarily delegate the work you are assigned to while you are out of the office. You can delegate task and issue assignments, or you can delegate approval requests. This article describes how to delegate approval requests. For information about delegating task and issue assignments, see [Delegate tasks and issues](../../manage-work/delegate-work/how-to-delegate-work.md).
 
 You can delegate the following types of approvals, regardless of how&nbsp;the approval was assigned to you (whether assigned directly to you, to a team you are a member of, or to your job role):
@@ -46,8 +48,9 @@ You can delegate the following types of approvals, regardless of how&nbsp;the ap
 * Project approvals
 * Task approvals
 * Issue approvals
+* <span class="preview">Document approvals</span>
 
-You cannot delegate timesheet, document, or proof approvals.
+You cannot delegate timesheet, document, or proof approvals. <span class="preview">In the Preview environment, you can now delegate document approvals. </span>
 
 >[!NOTE]
 >
@@ -106,6 +109,27 @@ After the approval delegation stops or is canceled, the user designated as the a
 * Continues to have View access to work items  
   Users who have been granted View access&nbsp;to objects via an approval delegation retain that View access even after the approval delegation stops or is recalled. To remove View access to any objects that the user had access to during the time that approvals were being delegated, you must go to the object and remove access rights directly from the object.
 
+<div class="preview">
+
+## Understand user access for delegated document approvals in Preview
+
+During the delegation period, the user who you delegate to can do the following for your document approvals:
+
+* Approve, reject, or mark complete existing requests that no one has acted on yet.
+* Approve, reject, or mark complete new requests that you receive during the delegation period.
+* Get View access to the documents that are awaiting your approval.
+* Take action from the My Approvals widget, the document details page, or the summary panel.
+
+The user who you delegate to can take only the actions available to your role. For example, if you're a reviewer on a document, they can mark the review complete, but they can't approve or reject the document.
+
+When the user who you delegate to makes a decision, it counts as your decision. It doesn't add a separate decision to the approval stage. You can still view and make decisions on your delegated document approvals. After one of you makes a decision, the request no longer needs action from the other.
+
+In the approval workflow and the document's system activity, delegated decisions show both names. This shows who made the decision on your behalf.
+
+After the delegation stops, the user who you delegated to can no longer make decisions on your document approvals. This includes reviews they already have open. They keep View access to the documents that they received access to through the delegation. To remove this access, remove it from the document directly.
+
+</div>
+
 ## Delegate your approvals to another user {#delegate-your-approvals-to-another-user}
 
 You can delegate the following types of approvals, regardless of how&nbsp;the approval was assigned to you (whether assigned directly to you, to a team you are a member of, or to your job role):
@@ -113,16 +137,18 @@ You can delegate the following types of approvals, regardless of how&nbsp;the ap
 * Project approvals
 * Task approvals
 * Issue approvals
+* <span class="preview">Document approvals</span>
 
-You cannot delegate timesheet, document, or proof approvals.
+You cannot delegate timesheet, document, or proof approvals. <span class="preview">In the Preview environment, you can now delegate document approvals.</span>
 
 Consider the following when delegating approvals:
 
 * When you delegate approvals, all your approvals are delegated. You cannot delegate individual approval requests.
 * You can delegate approvals to only one user; you cannot delegate approvals to multiple users at the same time.  
-  All approvals for all projects, tasks, and issues are delegated to the user who you designate.
+  All approvals for all projects, tasks, issues, and <span class="preview">documents</span> are delegated to the user who you designate. 
 * A maximum of 5 users can delegate approvals to the same user at the same time. In other words, a single user cannot be designated as a temporary approver for more than 5 users at the same time.
-* Activity regarding approvals displays on the Updates tab. You must have Show System Updates enabled. Both the user delegating the approval and the user to whom approvals are being delegated receive an email notification regarding approval activity.
+* Activity regarding approvals displays on the Updates > System activity tab. Both the user delegating the approval and the user to whom approvals are being delegated receive an email notification regarding approval activity. 
+* <span class="preview">If the user who you delegate to also delegates their approvals to someone else, that person can't act on your document approvals.</span>
 
 ### Delegate approvals from the Home area
 
@@ -194,10 +220,11 @@ You can view only the following types of approval delegations in the My Approval
 * Project approvals
 * Task approvals
 * Issue approvals
+* <span class="preview">Document approvals</span>
 
 To view delegated approvals:
 
 1. Click the **[!UICONTROL Main Menu]** ![Main Menu icon](assets/main-menu-icon.png) in the upper-right corner, then click **[!UICONTROL Home]**.
 1. (Conditional) Click **Customize** to add the **My Approvals** widget.
 1. In the **My Approvals** widget, click the **Filter** drop-down menu, then click **Delegated Approvals**.  
-   All approvals delegated to you display in the list.
+   All approvals delegated to you display in the list. <span class="preview">Delegated document approvals show the name of the user who delegated them to you.</span>
