@@ -43,7 +43,7 @@ topic_v2:
 
 You can temporarily delegate the work you are assigned to while you are out of the office. You can delegate task and issue assignments, or you can delegate approval requests. This article describes how to delegate approval requests. For information about delegating task and issue assignments, see [Delegate tasks and issues](../../manage-work/delegate-work/how-to-delegate-work.md).
 
-You can delegate the following types of approvals, regardless of how&nbsp;the approval was assigned to you (whether assigned directly to you, to a team you are a member of, or to your job role):
+You can delegate the following types of approvals, regardless of how the approval was assigned to you (whether assigned directly to you, to a team you are a member of, or to your job role):
 
 * Project approvals
 * Task approvals
@@ -93,12 +93,12 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 During the designated approval period, the user to whom you delegate an approval request has the following abilities:
 
 * Can approve or reject existing approval requests where no decision has been made
-* Can approve and reject&nbsp;new approval requests that are received during a specified time period
+* Can approve and reject new approval requests that are received during a specified time period
 * Is granted View access to objects that are awaiting approval
 
   >[!NOTE]
   >
-  >&nbsp;The Adobe Workfront administrator can restrict users from accessing certain object types.&nbsp;When a user does not have access to an object type and an approval of that type is delegated to the user, the user does not have View access to the object. However, the user can still approve or reject approval requests from the **Home** page, as described in [Approving work](../../review-and-approve-work/manage-approvals/approving-work.md).  
+  >The Adobe Workfront administrator can restrict users from accessing certain object types. When a user does not have access to an object type and an approval of that type is delegated to the user, the user does not have View access to the object. However, the user can still approve or reject approval requests from the **Home** page, as described in [Approving work](../../review-and-approve-work/manage-approvals/approving-work.md).  
   >For example, User A belongs to Group A. The Workfront administrator has restricted the access rights of Group A so that users in this group cannot view tasks within Workfront. If a task approval request is delegated to User A, User A cannot view the task that the approval is associated with. However, User A can approve or reject the approval request from the Home page.
 
   For information about how the Workfront administrator can restrict access to object types within Setup, see&nbsp; [Create or modify custom access levels](../../administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).&nbsp;
