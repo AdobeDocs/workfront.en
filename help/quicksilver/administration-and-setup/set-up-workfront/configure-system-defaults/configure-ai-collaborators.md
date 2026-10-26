@@ -20,8 +20,6 @@ role_v2:
 ---
 # Configure AI Collaborators
 
-{{preview-fast-release-general}}
-
 AI Collaborators are a way to onboard AI agents into your projects, tasks, and issues. You can configure an AI Collaborator, then assign it as you would a user.
 
 For example, you can configure a reviewer-type AI Collaborator with brand guidelines, then assign that collaborator to review a document.
@@ -32,9 +30,11 @@ Available AI Collaborator types include:
 
    For more information, see [Get started with the Workfront AI Reviewer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/wf-ai-reviewer.md).
 
-* Work Agent: Create a collaborator using a standard AI platform like Claude, OpenAI, Copilot, or Writer, then assign the collaborator to a task or issue to complete work items.
+* Work Agent: Create a collaborator using a standard AI platform like Claude, OpenAI, or Copilot, then assign the collaborator to a task or issue to complete work items.
 
    For more information, see [Use Work Agents](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md).
+
+Licenses used by AI Collaborators are not billed. If your organization has 200 Workfront licenses and creates an AI Collaborator, 201 licenses are then in use, but only 200 are billed.
 
 <!--
 * <span class="preview">Project Coordinator: An out-of-the-box collaborator that monitors project status and follows up on overdue tasks automatically, without needing to configure an external agent.</span>
@@ -61,7 +61,7 @@ Available AI Collaborator types include:
   </tr> 
   <tr> 
    <td>Access level configurations</td> 
-   <td>[!UICONTROL System Administrator] <span class="preview">or Group Administrator</span></td> 
+   <td>[!UICONTROL System Administrator] or Group Administrator</span></td> 
   </tr> 
   </tbody> 
 </table>
@@ -89,7 +89,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 ### For Work Agents
 
-You must configure an agent in Claude, Copilot Studio, Writer, OpenAI, or IBM before you can use it as a Work Agent. 
+You must configure an agent in Claude, Copilot Studio, OpenAI, or IBM before you can use it as a Work Agent. 
 
 >[!NOTE]
 >
@@ -117,9 +117,11 @@ AI Reviewers can be configured to use Workfront brands, or Adobe Brand Intellige
 
 Work Agents are agents that you can assign to tasks or issues in Workfront. You configure the Work Agent with a name, access level, and other details, and assign it to a task as you would assign a user. 
 
-Because Work Agents are agents, their actions and abilities are configured where you configure your agents. Currently, agents used as Work Agents can be created in Copilot Studio, Claude, or Writer, OpenAI, and IBM.
+Because Work Agents are agents, their actions and abilities are configured where you configure your agents. Currently, agents used as Work Agents can be created in Copilot Studio, Claude, OpenAI, and IBM.
 
 Work Agents can be assigned to tasks or issues.
+
+Licenses used by work agents are not billed. If your organization has 200 Workfront licenses and creates a Work Agent, 201 licenses are then in use, but only 200 are billed.
 
 For a list of best practices when creating an agent to work as a Work Agent, see [Best practices for creating an agent for a Work Agent](#best-practices-for-creating-an-agent-for-a-work-agent).
 
@@ -140,26 +142,26 @@ For a list of best practices when creating an agent to work as a Work Agent, see
 
    >[!NOTE]
    >
-   ><span class="preview">If you are a group administrator, this field displays only groups that you are an administrator for. Group administrators must select at least one group.</span>
+   >If you are a group administrator, this field displays only groups that you are an administrator for. Group administrators must select at least one group.
 
-1. In the **Choose agent's origin** area, select whether you want to connect an agent created in an common platform such as Copilot or Writer, or use a custom agent.
+1. In the **Choose agent's origin** area, select whether you want to connect an agent created in an common platform such as Copilot, or use a custom agent.
 1. (Conditional) If you are using an agent from a common platform, enter authentication details for the agent's platform:
 
    |Platform|Required authentication|
    |---|---|
    |Copilot Studio|Web channel secret|
    |Claude Managed Agents|Anthropic API key<br>Agent ID<br>Environment ID|
-   |Writer Agent|API key<br>Application ID|
-   |<span class="preview">OpenAI Agents</span>|<span class="preview">API key <br>Agent ID</span>|
-   |<span class="preview">IBM watsonx Orchestrate</span>|<span class="preview">Service URL<br>API Key<br> Agent ID</span>|
+   |OpenAI Agents|API key <br>Agent ID|
+   |IBM watsonx Orchestrate|Service URL<br>API Key<br> Agent ID|
 
 1. Click **Test connection**. This lets you know whether the connection was set up correctly.
 1. In the **After the Collaborator is finished with its work, it can** area, toggle on the actions that you want the collaborator to take. 
    
-   * <span class="preview">Send notification: The Agent makes a comment in the update stream, tagging the user that requested the work, assigned the Agent, or that owns the project. </span>
-   * <span class="preview">Upload a document</span>
-   * <span class="preview">Mark task complete</span>
+   * Send notification: The Agent makes a comment in the update stream, tagging the user that requested the work, assigned the Agent, or that owns the project. 
+   * Upload text-based documents
+   * Mark task complete
    * Write task fields: Select the forms and fields that the Agent can write to. 
+   * Write project fields: Select the forms and fields that the Agent can write to. 
 
 1. Click **Save**.
 
@@ -200,10 +202,20 @@ You may find the following best practices helpful when creating an agent to use 
 +++ Copilot Studio
 
 
-
 +++
 -->
 +++ Writer
+
+
+
+>[!IMPORTANT]
+>
+>Writer has deprecated their use of agents. Work Agents configured using Writer agents no longer work after October 9. 2026.
+>
+>For information on the deprecation, see [Agent Library migration & deprecation](https://support.writer.com/articles/8335689949-migrating-no-code-agents) in the Writer documentation.
+
+
+<!--
 
 >[!NOTE]
 >
@@ -224,6 +236,8 @@ More detailed information about creating agents can be found in the [Writer docu
  
 1. Configure the Work Agent in Workfront. As part of the configuration, enter your API key and Application ID, then click **Test connection** to verify.
 1. Assign the Work Agent to a Workfront task. The Work Agent begins work when all of the task's predecessor tasks are complete.
+
+-->
 
 +++
 
@@ -266,7 +280,7 @@ You can edit, copy, and delete existing AI Collaborators.
 
 >[!NOTE]
 >
-><span class="preview">Group administrators can view and interact with only AI Collaborators associated with groups that they are administrators for. If other groups are also associated with a given AI Collaborator, a group administrator can view but not edit it.</span>
+>Group administrators can view and interact with only AI Collaborators associated with groups that they are administrators for. If other groups are also associated with a given AI Collaborator, a group administrator can view but not edit it.
 
 {{step-1-to-setup}}
 

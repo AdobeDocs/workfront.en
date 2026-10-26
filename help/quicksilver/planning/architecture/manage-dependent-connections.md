@@ -21,9 +21,11 @@ role_v2:
 
 # Manage dependent connections
 
+<!--
 <span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 {{planning-important-intro}}
 
@@ -168,7 +170,7 @@ Sent a slack message to Norayr, Predator, Snowstorm, Armine for info for this se
         ![Dependent icon tooltip in column header](assets/dependent-icon-tooltip-in-column-header.png)   
 1. (Optional) Click **Record filtering rules** and select fields from the record type you are connecting to to limit the options for that field's values, then click **Done**.
 
-    When the two fields are present on a third record type, the options for the connected field record type will be limited by the filter you select here. 
+    For more information, see [Connect record types](/help/quicksilver/planning/architecture/connect-record-types.md). 
 1. (Optional and recommended) Go to a third record type and add both the first and second record type as connected record fields. 
 
     ![Dependent connected field indicator on a third record type](assets/dependent-connected-field-indicator-on-a-third-record-type.png)

@@ -25,10 +25,11 @@ role_v2:
 
 <!--replaced information from the AI Assistant for Planning article with CX Enterprise Coworker-->
 
+<!--
 <span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
+-->
 
 {{planning-important-intro}}
 
@@ -103,7 +104,7 @@ Or
 
 * Coworker must be enabled for your organization before it is available for users in your company.
 
-  For information, see [CX Enterprise Coworker overview](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md). 
+  For information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md). 
 
 * After Workfront has enabled the agent for your Workfront instance, it is available for the main Workfront administrator and they can enable it for your organization. For information, see [Configure system preferences](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
@@ -124,7 +125,7 @@ Or
 
 ## Functionality currently available for Coworker
 
-Currently, Coworker is available in the Planning area of Workfront and it uses a set of skills to access and manipulate information for Planning objects. For more information, see [CX Enterprise Coworker skills](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md). 
+Currently, Coworker is available in the Planning area of Workfront and it uses a set of skills to access and manipulate information for Planning objects. For more information, see [Workfront skills in CX Enterprise Coworker ](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md). 
 
 You can use Coworker to perform the following actions:
 
@@ -137,7 +138,7 @@ You can use Coworker to perform the following actions:
 * Delete, duplicate, or restore records
 * Link records to other records
 * View a record's change history
-
+* Import 10,000 or more records by attaching an Excel file to Coworker. 
 
 ## Locate Coworker in Workfront Planning
 
