@@ -33,6 +33,8 @@ topic_v2:
 
 The Custom Refresh Sandbox is an environment where you can test and work using data from your production environment. It's also ideal for running trainings and determining setup functionality.
 
+
+
 >[!NOTE]
 >
 >This is different from the Preview Sandbox, which is also a testing environment that replicates your [!DNL Workfront] production environment.
@@ -129,6 +131,10 @@ To access your Custom Refresh Sandbox:
 
    The Custom Refresh Sandbox shows the version as well as the last refresh date in the banner at the top of the screen. All information from production is available and ready to work with after a refresh completes.
 
+>[!IMPORTANT]
+>
+>Planning data in Canvas Dashboards is visible only to [!DNL Workfront] administrators in sandbox environments.
+
 ## Access the Custom Refresh Sandbox using a URL {#access-the-custom-refresh-sandbox-using-a-url}
 
 Any user can access the Custom Refresh Sandbox by using a URL.
@@ -216,7 +222,7 @@ To schedule a refresh of your Customer Refresh Sandbox:
 
 <!--
 
-Remove me October 2026
+Remove me January 2026
 
 ## Configure Single Sign-On in the Custom Refresh Sandbox
 
