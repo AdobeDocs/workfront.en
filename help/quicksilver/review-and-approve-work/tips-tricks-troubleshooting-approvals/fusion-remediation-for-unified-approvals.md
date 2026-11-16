@@ -23,62 +23,71 @@ role_v2:
 ---
 # Update Workfront Fusion scenarios for unified review and approval
 
-Workfront Fusion scenarios built on legacy Workfront Proofing don't automatically work against Adobe cloud storage projects. Proof-specific modules, webhooks, and API endpoints have direct equivalents in some cases and significant changes in others. This article helps you inventory affected scenarios, classify them, and decide on a remediation path before you bring teams that depend on those scenarios into your Adobe cloud storage rollout.
+When your organization moves to Adobe cloud storage, some Workfront Fusion scenarios need updates to work with projects that use Adobe cloud storage. Scenarios that use Workfront Proof, create projects, or work with documents are the most likely to be affected. Scenarios that work only with projects on legacy Workfront storage keep working as they do today.
 
-Scenarios scoped to legacy Workfront projects continue to work as they do today. The remediation work described in this article applies to scenarios you intend to run against Adobe cloud storage projects.
+The Fusion migration assessment skill reads your scenarios through the Adobe Workfront Fusion MCP server and tells you which ones need changes and what to do next. You use it in a supported AI agentic platform, such as Claude, ChatGPT, or Copilot.
 
-Use this article to inventory and classify scenarios to understand the best way to upgrade your Fusion scenarios to account for Adobe cloud storage.
+Run the assessment before your Workfront administrator turns on Adobe cloud storage for the groups whose projects your scenarios use. This gives you time to update affected scenarios first.
 
-For a high-level summary of what changes when your organization moves to Workfront on Adobe cloud storage, see [Move to Workfront on Adobe cloud storage](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+For a summary of what changes when your organization moves to Adobe cloud storage, see [Move to Workfront on Adobe cloud storage](/help/quicksilver/review-and-approve-work/workfront-storage.md).
 
+## Prerequisites
 
-## What changes for Fusion on Adobe cloud storage projects
+Before you can use the skill, you must:
 
-Existing Fusion scenarios built on Workfront Proof rely on proof-specific modules, webhook triggers, and API endpoints that aren't part of the unified review and approval data model. The table below maps common scenario types to their expected impact and path forward:
-
-| Scenario type | Impact | Path forward |
-|---|---|---|
-| Proof creation and routing | Breaks | Rebuild using the unified approvals API in Q3 2026 |
-| Proof status webhooks | Breaks | Rebuild with new approval event triggers in Q3 2026 |
-| Document upload triggers | Partial: retest required | Audit and retest after migration in Q3 2026 |
-| Approval reminder notifications | Breaks | Replace with approval template deadlines |
-| Approval decision routing | Breaks | Rebuild using new decision status fields |
-| Custom approval reporting | Partial: field names may change | Map legacy fields to the new schema |
-
-
-## Classify each scenario as Edit, Rebuild, or Retire
-
-The work each scenario requires depends on what it does and what's available in unified review and approval. Use the following classifications:
-
-* **Edit**: The existing proof-related action has a direct equivalent in unified review and approval, and you can update the scenario to use the new action.
-* **Rebuild**: The underlying steps have changed significantly, or new capabilities exist that the scenario should use, so the scenario needs to be rebuilt from scratch.
-* **Retire**: Native unified review and approval functionality, such as multi-stage approval templates with deadline reminders, replaces what the scenario was built to do.
-
-Review each scenario against your specific business logic to decide its classification.
-
-## Remediation approach
+* Connect Fusion to your AI agentic platform using the Adobe Workfront Fusion MCP server. For information, see [Configure the Adobe Workfront Fusion MCP server](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server) in the Workfront Fusion documentation.
+* Have an active Adobe Workfront Fusion license and access to the Fusion organization you want to review.
+* Have a Fusion user role and team roles that grant access to the scenarios you want to review.
+* Have access to an MCP-compatible AI agentic platform that supports skills, such as Claude, ChatGPT, or Copilot.
 
 >[!IMPORTANT]
 >
->The Adobe Workfront Unified Review and Approvals connector is now available in Workfront Fusion. We recommend using this connector for simpler and more reliable scenarios when using Fusion with Adobe cloud storage.
->
->For information and instructions, see [Adobe Workfront Unified Review and Approvals modules](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules) in the Workfront Fusion documentation.
+>The skill only reads your scenarios. It doesn't create, run, update, or delete them.
 
-Use the following approach to plan and execute Fusion remediation:
 
-1. **Inventory now.** Pull a full list of active Fusion scenarios and tag every one that references proof creation, proof status, document approvals, or approval routing. Don't wait until after Adobe cloud storage is enabled.
-1. **Classify each scenario** as Edit, Rebuild, or Retire based on the criteria in the previous section.
-1. **Pause proof-dependent scenarios** before you bring teams that depend on them into your Adobe cloud storage pilot. Running stale proof-based automations against the new model can produce silent failures or duplicate actions.
-1. **Use approval templates to replace simple routing logic.** Native multi-stage approval templates with deadline automation can handle many use cases that previously required Fusion. For more information, see [Create an Approval Template for assets and documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md).
-1. **Use the Adobe Workfront Unified Review and Approvals connector when rebuilding.** The updated connectors expose modules built specifically for unified review and approval and make rebuilds significantly simpler and more reliable. We don't recommend rebuilding against Workfront API version 22 beforehand. 
-1. **Test rebuilt scenarios end-to-end in a sandbox instance** before enabling them in production. Pay particular attention to event subscription payloads — field names and schema differ from legacy proof events.
+## Install the skill
 
->[!TIP]
->
->Many organizations have accumulated Fusion scenarios that were workarounds for gaps in legacy proofing. Native unified review and approval features — including approval templates, deadline reminders, and multi-stage routing — eliminate the need for some of these scenarios entirely. As you classify each scenario, evaluate whether a native feature can replace it. Retiring a scenario is often a cleaner long-term outcome than rebuilding it.
+Install the skill once in your AI agentic platform, then start a new conversation to use it.
+
+* **Claude**: Upload the skill .zip file in Customize > Skills. For more information, see [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills) in the Claude documentation.
+* **ChatGPT**: Upload the skill in Plugins > Skills. For more information, see [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) in the ChatGPT documentation.
+* **Copilot**: Add the skill to your Copilot agent or workspace. For more information, see the following articles:
+   * [Add existing skills to your agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-add-existing) in the Microsoft Copilot Studio documentation
+   * [Adding agent skills for GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) in the GitHub Copilot documentation
+
+To confirm the skill is installed, ask the agent to list its available skills.
+
+## What you can do with the skill
+
+After you install the skill, ask the agent to review your scenarios in natural language. You can use the skill to:
+
+* **Review a single scenario.** Find out whether a scenario is affected, why, and how to fix it. We recommend starting with one scenario.
+* **Review all of your scenarios.** Get a summary that groups your scenarios by how much attention they need, so you can plan the work.
+* **Find scenarios that use Workfront Proof.** These scenarios are the most likely to need a rebuild.
+* **Get clear next steps.** For each affected scenario, the skill explains whether to update it, rebuild it, or replace it with a native feature such as approval templates.
+* **Check new scenarios as you build them.** Review scenarios you create in the future to make sure they'll work with Adobe cloud storage and unified review and approval.
+
+### Example prompts
+
+* *Use the Fusion migration assessment skill to review my active scenarios and tell me which ones need changes before we move to Adobe cloud storage.*
+* *Which of my scenarios use Workfront Proof?*
+* *What does this scenario need before it can work with Adobe cloud storage projects?*
+
+If you have access to more than one Fusion organization, you can switch organizations during the conversation. Ask the agent to list your organizations, then ask it to switch to the one you want to review. For example: _Switch to the Marketing Operations organization_.
+
+When you rebuild a scenario, we recommend using the Adobe Workfront Unified Review and Approvals connector. For more information, see [Adobe Workfront Unified Review and Approvals modules](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules) in the Workfront Fusion documentation.
+
+## Download the skill
+
+<!--
+TODO: Replace with the final link to the skill file once it's published on the help site.
+-->
+
+[Download the Fusion migration assessment skill](PLACEHOLDER-LINK)
 
 ## Related articles
 
+* [Configure the Adobe Workfront Fusion MCP server](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
 * [Move to Workfront on Adobe cloud storage](/help/quicksilver/review-and-approve-work/workfront-storage.md)
 * [Unified review and approval overview](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md)
 * [Get started with unified review and approval](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)
