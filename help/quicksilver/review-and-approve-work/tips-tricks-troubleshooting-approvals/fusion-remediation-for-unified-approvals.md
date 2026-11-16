@@ -49,7 +49,7 @@ Before you can use the skill, you must:
 
 Install the skill once in your AI agentic platform, then start a new conversation to use it.
 
-* **Claude**: Upload the skill .zip file in Customize > Skills. For more information, see [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills) in the Claude documentation.
+* **Claude**: Upload the skill file in Customize > Skills. For more information, see [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills) in the Claude documentation.
 * **ChatGPT**: Upload the skill in Plugins > Skills. For more information, see [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) in the ChatGPT documentation.
 * **Copilot**: Add the skill to your Copilot agent or workspace. For more information, see the following articles:
    * [Add existing skills to your agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-add-existing) in the Microsoft Copilot Studio documentation
@@ -91,4 +91,3 @@ TODO: Replace with the final link to the skill file once it's published on the h
 * [Move to Workfront on Adobe cloud storage](/help/quicksilver/review-and-approve-work/workfront-storage.md)
 * [Unified review and approval overview](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md)
 * [Get started with unified review and approval](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)
-* [Create an Approval Template for assets and documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md)
