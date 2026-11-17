@@ -31,6 +31,8 @@ topic_v2:
 ---
 # Add logic rules to custom forms and fields
 
+{{preview-fast-release-general}}
+
 Logic rules allow you to further customize the fields on your form.
 
 For example, you can display or skip fields or sections in a custom form based on the choices that a user makes when filling it out.
@@ -192,6 +194,10 @@ Using the following condition, the Sold KPI field only becomes visible when the 
 1. Turn on **Advanced mode**.
    
    This option might be turned on automatically, for field types that do not support the simple mode of display logic.
+
+   >[!NOTE]
+   >
+   ><span class="preview">If basic display logic was already applied to the field, the existing basic logic is automatically converted to an advanced display logic formula when you turn on the advanced mode. You do not need to recreate the logic.</span>
 
    ![Advanced mode for display logic](assets/advanced-display-logic-blank-editor.png)
 
