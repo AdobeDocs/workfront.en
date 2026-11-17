@@ -26,6 +26,8 @@ topic_v2:
 ---
 # Build a chart report in a Canvas Dashboard
 
+{{highlighted-preview}}
+
 >[!IMPORTANT]
 >
 >The Canvas Dashboards feature is currently only available for users participating in the beta stage. Parts of the feature may not be complete or work as intended during this stage. Please submit any feedback regarding your experience by following the instructions in the [Provide feedback](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) section in the Canvas Dashboards beta overview article.<br>
@@ -183,6 +185,12 @@ Follow the steps below to configure the **Drilldown Column Settings** section:
 1. (Optional) To update any of the existing column configurations, select the column you want to update in the **Current columns** section and then update the desired information (e.g. label, linked status, and conditions). 
 
 1. Click **Add column** and then select the field you want to display as a column in the table. Repeat this process for each column you want to add.  
+
+1. <span class="preview">Configure default sorting options:</span>
+      
+    1. <span class="preview">To enable sorting for a column, n the **Columns** tab, click the **Sort** ![Sort icon](assets/add-sort-icon.png) icon.</span>
+    1. <span class="preview">To set ascending or descending as the default, click the **Sort** tab near the top of the page, then click the **Ascending** ![Ascending icon](assets/ascending-icon.png) or **Descending** ![Descending icon](assets/descending-icon.png) sort icon next to the column you want. The table preview updates to reflect the new sorting order.</span>
+    1. <span class="preview">To remove the ability to sort by a column, click the **Sort** tab near the top of the page, then click the **Delete** ![Ascending icon](assets/delete.png) next to the column you want. The table preview updates to reflect the new sorting order.</span>
 
 ### Drilldown group settings
 
