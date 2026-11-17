@@ -47,6 +47,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 
 <!--Audited: 05/2024-->
 
+{{preview-fast-release-general}}
+
 {{important-admin-console-onboard}}
 
 As an Adobe Workfront administrator, you can configure preferences for your Workfront system, including:
@@ -156,6 +158,10 @@ For information, see [Access requirements in Workfront documentation](/help/quic
      <tr>
       <td>Always enforce required fields in bulk edit</td>
       <td><p>Lets you choose whether to force users to enter information in required fields when bulk editing objects.</p> <p>When this option is selected, required fields must have values before saving in bulk edit mode. If the required field is missing a value for at least one bulk selected object, saving is not permitted.</p> <p>When this option is not selected, required fields are only enforced when a user modifies the field. If a field is not modified, it is treated as optional and not validated.</p></td>
+     </tr>
+     <tr>
+      <td><span class="preview">Enable advanced display logic in bulk edit</span></td>
+      <td><span class="preview"><p>Lets you choose whether to apply advanced display logic when bulk editing objects. (Note that the option applies only to advanced display logic. Your organization must be on a package of Workflow Prime or higher to have access to this logic type.)</p> <p>When this option is selected, advanced display logic is evaluated and applied during bulk editing of objects. The visibility and behavior of fields are dynamically controlled based on the configured rules and conditions.</p> <p>When this option is not selected, the logic is not applied to fields on bulk selected objects.</p></span></td>
      </tr>
      <tr>
       <td role="rowheader">Access Level for Users Created in Admin Console</td>
