@@ -35,6 +35,8 @@ topic_v2:
 ---
 # Customize pinned pages using a layout template
 
+{{preview-fast-release-general}}
+
 In a layout template, you can pin the pages that you want users to always have available at the top of Adobe Workfront. These can be either pages accessed via the Main Menu ![Main menu icon](assets/main-menu-icon-left-nav.png), or dashboards.
 
 Any pins that your users have added on their own are displayed to the right of the pins you add in the layout template.
@@ -105,6 +107,11 @@ For information, see [Access requirements in Workfront documentation](/help/quic
       * Users
       * Blueprints
       * Planning
+      * <span class="preview">Custom Application</span>
+
+      >[!NOTE]
+      >
+      > <span class="preview">Custom applications must be created separately before they become available as Main Menu options. For more information, see [Create a custom application for Workfront with Adobe App Builder](/help/quicksilver/app-builder/app-builder.md).</span>
 
       >[!IMPORTANT]
       >
@@ -116,18 +123,21 @@ For information, see [Access requirements in Workfront documentation](/help/quic
       >
       >* For information about Workfront Planning, see [Get started with Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md). 
 
-   * Click **Add a Dashboard**
-      * Type a descriptive name in the <!--**Quick link name**-->**Custom name** field
-      * Select a dashboard in the **Add a dashboard** field <!-- dropdown for existing or canvas dashboard, called "Choose a dashboard" now -->
+   * Click **Add a Dashboard**.
+      * Type a descriptive name in the **Quick link name** field.
+      * Select the dashboard type, then choose a dashboard.
       * Click **Add**.
 
 1. Repeat the previous step to pin any other pages.
 
-1. (Optional) To move a pin, hover over the pin and click the More menu icon ![More icon](assets/more-icon.png) next to the pin name, then click **Move left** or **Move right** to shift the pin in the chosen direction or click **Move to front** to shift the pin to the leftmost position.
+1. (Optional) To rename, reorder, and remove pinned pages:
 
-1. (Optional) To rename a pin, hover over the pin and click the More menu icon ![More icon](assets/more-icon.png) next to the pin name, then click **Rename pin**. Enter a new name, then click **Save**.
+   1. Click the More menu icon ![More icon](assets/more-icon.png) in the row of pins and select **Manage Pins**.
+   1. In the **Manage Pins** box, do one or more of the following:
 
-1. (Optional) To delete a pin, hover over the pin and click the More menu icon ![More icon](assets/more-icon.png) next to the pin name, then click **Remove pin**.
+      * Click the **Edit** icon to rename a pinned page. Type the new name and click the check mark icon to confirm.
+      * Drag and drop the pinned pages in the order you want them to appear.
+      * Click the **Delete** icon to remove a pinned page from the list.
 
 1. Continue customizing the layout template. You can click **Apply** at any time to save your progress.
 
