@@ -77,6 +77,10 @@ If you have access to more than one Fusion organization, you can switch organiza
 
 When you rebuild a scenario, we recommend using the Adobe Workfront Unified Review and Approvals connector. For more information, see [Adobe Workfront Unified Review and Approvals modules](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules) in the Workfront Fusion documentation.
 
+>[!NOTE]
+>
+>Sometimes the skill can't determine the next steps for a scenario. When that happens, contact Workfront Customer Support. Tell them that you used the Fusion migration assessment skill, and include the skill's findings for that scenario.
+
 ## Download the skill
 
 <!--
