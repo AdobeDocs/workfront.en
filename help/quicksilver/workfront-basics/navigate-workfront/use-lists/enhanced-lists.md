@@ -354,13 +354,15 @@ To apply or create a view:
 >
 >Not all enhanced lists have all the elements described in this section.
 
-In the **Views** dropdown, you may see three categories of views:
+In the **Views** dropdown, you may see views organized in three sections: 
 
 * **System Views**: Views that the system administrator assigned to you. You cannot share System views.
 * **Shared Views**: Views that have been shared with you by other users.
 * **My Views**: Views that you created and can share with others. You can share views with other users, teams, or groups.
 
 When you share a view, all of the view elements (columns, filters, and groupings) are included.
+
+You can also create custom sections. For information, see the [Create custom sections for views](#create-custom-sections-for-views) section in this article.
 
 To share a view:
 
@@ -389,7 +391,7 @@ To share a view:
 
 When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
 
-1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and which want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences** <!--<span class="preview">or **Copy with my changes**</span>-->.
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and which want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences** .
 
    A new view is created automatically. The name of the copied view follows the following pattern: `Original view name (copy)`and it displays in the **My Views** section of views.
    
@@ -397,7 +399,78 @@ When a view is shared with you to which you do not have permission to edit, you 
 
    >[!NOTE]
    >
-   >The **Copy with preferences** <!--<span class="preview">or **Copy with my changes**</span>--> option is only available when you have made changes to a view that was shared with you.
+   >The **Copy with preferences**  option is only available when you have made changes to a view that was shared with you.
+
+<!--
+At release, replace "Copy a view" section above with this:
+
+### Copy a view
+
+Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
+
+#### Copy a view in the Production environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
+
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
+
+   >[!NOTE]
+   >
+   >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
+
+<div class="preview">
+
+#### Copy a view in the Preview environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+There are two ways to copy a view:
+
+* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option removes any settings that you changed in the view and copies the original settings.
+
+* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option copies all modifications that you have made to the view settings.
+
+To copy a view with its original settings:
+
+1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy** option is available on all views.
+
+To copy a view with your modifications:
+
+1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
+
+</div>
+
+-->
 
 ### Reset a view
 
@@ -612,6 +685,34 @@ You can export some of the information in an enhanced list to a .CSV or an Excel
    * XLSX
 1. Browse for a place to save the file, then save it. 
 
+<!--
 
+<div class="preview">
+
+## Create custom sections for views
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+In addition to the default sections that list views are organized by, you can add custom sections.
+
+1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+
+   Or
+
+   Click **New section** to create a section.
+
+   The **New section** box opens.
+1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+
+
+   The view you selected is placed under the new section. You can move views between sections any time.
+   Sections you create are visible only to you. Other users can create their own sections.
+
+1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+
+</div>
+-->
 
 
