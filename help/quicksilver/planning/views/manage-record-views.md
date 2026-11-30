@@ -229,7 +229,24 @@ Old:
     >[!TIP]
     >
     >Some view elements are not be available to all views.
-    
+
+<!--    
+<div class="preview">
+
+* Record views are organized in the following sections, by default: 
+
+    * **My views**: Views you created. 
+    * **Shared views**: Views shared with you by others. 
+    * **System views**: Views created by the system. System views are available only for list views. 
+
+    You cannot rename of modify default view sections. 
+
+* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+
+</div>
+--> 
+
+<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## Similarities and differences between record views
 
@@ -295,7 +312,9 @@ For information about list views, see [Manage the list view](/help/quicksilver/p
     * Timeline
     * Calendar
 
-1. Choose a view type, then click **Create**. A new view is added to the drop-down menu.   
+1. Choose a view type, then click **Create**. A new view is added to the drop-down menu <!--<span class="preview">in the **My views** section</span>-->.  
+
+    <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>--> 
 
     >[!TIP]
     >
@@ -308,6 +327,17 @@ For information about list views, see [Manage the list view](/help/quicksilver/p
 
     ![Create view box](assets/create-view-box.png)   
 
+    <!--
+    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
+        <span class="preview">Or</span>
+        <span class="preview">Click **New section** to create a section.</span>
+        <span class="preview">The **New section** box opens.</span>
+    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
+        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
+        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
+        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
+    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
+    -->
 1. (Optional) To edit an existing view, click the drop-down menu to the right of the current view's name, then type the name of a view in the **Search** field and press Enter on your keyboard.
 
     >[!TIP]

@@ -254,7 +254,7 @@ You can share views you created or views you have Manage permissions to with use
 
 1. Click **Save**. 
 
-   The users you shared the view with receive both an in-app and email notification about having permissions to it.
+   The users you shared the view with receive both an in-app and email notification about having permissions to it. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
 
 1. Share the copied link with others. Users who receive the link must be active users and log in to Workfront to be able to access the record type page and display it in the selected view.
 
