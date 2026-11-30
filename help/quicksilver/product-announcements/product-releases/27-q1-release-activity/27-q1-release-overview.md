@@ -188,6 +188,16 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><strong>Fast release</strong></td>
             <td><strong>Quarterly</strong></td>
         </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Assess Workfront Fusion scenarios for Adobe cloud storage and unified review and approval</a></p>
+                <p>You can now use the Fusion migration assessment skill to find out which of your Workfront Fusion scenarios need updates before you move to a version of Workfront that supports Adobe cloud storage and unified review and approval. </p>
+                <p>Important: The skill is a migration tool and doesn't change Workfront or your scenarios.</p>
+            </td>
+            <td><p>N/A</p></td>
+            <td><p>N/A</p></td>
+            <td><p>N/A</p></td>
+        </tr>
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">New features in Adobe Cloud Drive v1.2.0</a></p>
