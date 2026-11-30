@@ -83,11 +83,7 @@ When you rebuild a scenario, we recommend using the Adobe Workfront Unified Revi
 
 ## Download the skill
 
-<!--
-TODO: Replace with the final link to the skill file once it's published on the help site.
--->
-
-[Download the Fusion migration assessment skill](PLACEHOLDER-LINK)
+[Download the Fusion migration assessment skill](assets/fusion-acs-ura-migration.zip)
 
 ## Related articles
 
