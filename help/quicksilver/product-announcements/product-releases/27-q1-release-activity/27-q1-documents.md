@@ -12,6 +12,21 @@ This page describes Documents enhancements made with the First Quarter 2027 rele
 
 For a list of all changes available at this point in the First Quarter 2027 release cycle, see [First Quarter 2027 release overview](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
 
+## Assess Workfront Fusion scenarios for Adobe cloud storage and unified review and approval
+
+>[!NOTE]
+>
+>This is a self-service migration assessment tool. It isn't released Workfront functionality and doesn't change Workfront or your scenarios.
+
+
+You can now use the Fusion migration assessment skill to find out which of your Workfront Fusion scenarios need updates before you move to a version of Workfront that supports Adobe cloud storage and unified review and approval. 
+
+The skill runs in a supported AI agentic platform, such as Claude, ChatGPT, or Copilot, and reads your scenarios through the Adobe Workfront Fusion MCP server. For each affected scenario, it explains what needs to change and what to do next. 
+
+Important: The skill is a migration tool and doesn't change Workfront or your scenarios.
+
+For more information, see [Update Workfront Fusion scenarios for unified review and approval](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).
+
 ## New features in Adobe Cloud Drive v1.2.0
 
 >[!NOTE]
