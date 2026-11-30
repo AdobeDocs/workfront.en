@@ -33,7 +33,7 @@ topic_v2:
 ---
 # Remind approvers about submitted approvals
 
-You can remind approvers about pending approvals for the following objects:&nbsp;
+You can remind approvers about pending approvals for the following objects:
 
 * Access Requests
 * Documents

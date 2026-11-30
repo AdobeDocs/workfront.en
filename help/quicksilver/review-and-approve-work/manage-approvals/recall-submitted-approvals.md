@@ -59,7 +59,7 @@ You can recall any of the following objects submitted for approval:
   <tr> 
    <td role="rowheader">Adobe Workfront license</td> 
    <td>
-   <p>Contribute or higher</p>
+   <p>Light or higher</p>
    <p>Request or higher</p>
    </td> 
   </tr> 
