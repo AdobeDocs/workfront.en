@@ -96,8 +96,18 @@ Below are some types of Workfront object lists that use the enhanced list format
 | Documents on Adobe cloud storage | Project, task, issue, portfolio, program, template, template task > Documents |
 | Lists of scenario plans <!--and initiatives--> | Main Menu > Scenarios |
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
-
-
+<!--
+| <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
+| <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
+| <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
+| <span class="preview">List of group schedules</span> | <span class="preview">Setup > Groups > Group > Schedules</span> |
+| <span class="preview">List of access levels</span> | <span class="preview">Setup > Access Levels</span> |
+| <span class="preview">List of Email Templates</span> | <span class="preview">Setup > Email > Notifications > Email Templates</span> |
+| <span class="preview">List of Reminder Notifications</span> | <span class="preview">Setup > Email > Notifications > Reminder Notifications</span> |
+| <span class="preview">List of Expense Types</span> | <span class="preview">Setup > Expense Types</span> |
+| <span class="preview">List of Billing records for a project</span> | <span class="preview">Project > Billing records</span> |
+| <span class="preview">List of Milestone Paths</span> | <span class="preview">Setup > Processes > Milestone Paths</span> |
+-->
 <!--
 | List of expense types | Setup > Expense Types |
 | List of rate cards | Setup > Rate Cards |
@@ -118,11 +128,15 @@ Last, under Scenario Planner
 
 ## Add items to an enhanced list
 
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
 Depending on which enhanced list you are viewing, do one of the following:
 
-1. Click the blue button on the upper right of the list. This option opens a dialog where you can enter information. The data is saved as a new row in the table.
+1. Click the **New** or **Add** blue button on the upper right of the list. This option opens a dialog where you can enter information. The data is saved as a new row in the table.
 
-   OR
+   Or
 
 1. Click **New row** at the bottom of the list. This option adds a new row to the table. Double-click in a cell to enter information in it. Each cell represents a field for the list item. Fields must exist before you see them in the list.
 
@@ -323,14 +337,14 @@ To apply or create a view:
 
 1. Click the **Views** dropdown and select an existing view to apply it to the list
    
-   OR
+   Or
 
    Click **New view** to create one.
 
 1. (Conditional) For adding a new view, enter a name for the view, then click **Create**.
 1. (Optional) Hide, show, or rearrange the columns. For more information, see [Customize columns in an enhanced list](#customize-columns-in-an-enhanced-list).
 1. (Optional) Filter the list. For more information, see [Filter items in an enhanced list](#filter-items-in-an-enhanced-list).
-1. (Optional) Group the items in the list. For more information, see [Group items in an enhanced list](#group-items-in-an-enhanced-list).
+1. (Optional) Group the items in the list. For more information, see the section [Group items in an enhanced list](#group-items-in-an-enhanced-list) in this article.
 
    Changes to views are saved automatically. The next time you apply this view, the column and filter settings remain the way you set them.
 
@@ -565,7 +579,7 @@ To sort individual columns:
    >
    >The sorting order differs based on the field type you sort by. 
 
-### Search in an enhanced list
+## Search in an enhanced list
 
 >[!NOTE]
 >
@@ -582,5 +596,22 @@ To sort individual columns:
    >[!NOTE]
    >
    >The search looks at all columns in all list items. If the list is long, the search includes items that you may need to scroll to see. When the list is filtered, the search only looks at what is currently displayed.
+
+## Export an enhanced list
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+You can export some of the information in an enhanced list to a .CSV or an Excel file.
+
+1. From an enhanced list, click **Export** in the upper-right corner of the page.
+1. Select one of the following options: 
+
+   * CSV
+   * XLSX
+1. Browse for a place to save the file, then save it. 
+
+
 
 

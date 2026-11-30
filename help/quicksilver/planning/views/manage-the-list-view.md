@@ -177,6 +177,7 @@ Removed - more direct steps below:
         >[!TIP]
         >
         >Views are shared throughout the system. If you create a Projects view for one record type, you can view it on other record types that display connected projects. 
+        ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
 
     1. Hover over the name of an existing view and click the **More** menu ![More menu](assets/more-menu.png), then click one of the following:
         * **Rename**, to give the view a new name
