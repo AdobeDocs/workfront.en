@@ -74,7 +74,7 @@ You cannot delegate timesheet, document, or proof approvals.
   <tr> 
    <td role="rowheader"><p>Adobe Workfront license</p></td> 
    <td>
-   <p>Contribute or higher</p>
+   <p>Light or higher</p>
    <p>Review or higher</p> 
    </td> 
   </tr> 

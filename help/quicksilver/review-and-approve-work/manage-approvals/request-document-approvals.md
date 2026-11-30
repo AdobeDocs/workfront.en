@@ -57,7 +57,7 @@ You can request approval from managers or other users for a document in Adobe Wo
   <tr> 
    <td role="rowheader">Adobe Workfront license</td> 
    <td>
-   <p>Contrbute or higher</p>
+   <p>Light or higher</p>
    <p>Review or higher</p>
    </td> 
   </tr> 
