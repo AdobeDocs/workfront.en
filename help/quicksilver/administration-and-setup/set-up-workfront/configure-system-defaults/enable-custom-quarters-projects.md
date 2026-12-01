@@ -32,6 +32,8 @@ topic_v2:
 
 <!--Audited: 03/2026-->
 
+<!-- NEW NOTE IN DECEMBER 2026: LEAVE THIS JUST AS A WORKFRONT ARTICLE, TAKE PLANNING OUT! AND LINK THE PLANNING ARTICLE TO IT-->
+
 <!--remove Production and Preview references at release-->
 
 <!--
