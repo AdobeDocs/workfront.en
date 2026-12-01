@@ -49,3 +49,4 @@ This section contains the following articles:
 * [Notifications: Miscellaneous information](../../workfront-basics/using-notifications/notifications-misc-information.md)
 * [Notifications: Requests I have made](../../workfront-basics/using-notifications/notifications-requests-i-have-made.md)
 * [Notifications: Delegation](../../workfront-basics/using-notifications/notifications-delegation.md)
+ * [Notifications: Unified approvals](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
