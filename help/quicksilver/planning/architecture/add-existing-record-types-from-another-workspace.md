@@ -183,6 +183,17 @@ And
       >You cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
       >
 
+      <!--
+      At release, change the note above with this:
+      >[!NOTE]
+      >
+      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
+      >
+      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
+      >
+      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+      -->
+
 1. (Optional) Hover over the global record type icon ![Global record icon on the secondary workspace](assets/global-icon-secondary-workspace.png) to view the name of the original workspace where the record type was added from. 
 1. (Optional) Click, then drag and drop the newly added record type to any section within the workspace. 
 1. (Optional) Click the **More** menu on the new record type's card or to the right of the record type name on its page, then click one of the following: 

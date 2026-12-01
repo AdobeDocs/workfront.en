@@ -243,6 +243,13 @@ For information, see [Import fields from Workfront](/help/quicksilver/planning/f
 
     The workspace opens and the record types display. 
 
+    >[!TIP]
+    >
+    >You cannot create fields for global record types in their secondary workspaces <!--in the Production environment-->. 
+    >
+    ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
+
 1. Click the card of a record type. 
 
     All existing records associated with the record type display in the rows of the table view. 
