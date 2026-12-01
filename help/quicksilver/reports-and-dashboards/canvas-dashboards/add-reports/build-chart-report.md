@@ -194,11 +194,13 @@ Follow the steps below to configure the **Drilldown Column Settings** section:
 
 ### Drilldown group settings
 
-In the left panel, click the **Drilldown Group Settings** ![Group Settings](assets/drilldown-group-icon.png) icon, then add groupings for the drilldown table.
+1. In the left panel, click the **Drilldown Group Settings** ![Group Settings](assets/drilldown-group-icon.png) icon, then add groupings for the drilldown table.
 
-For more information, see [Configure drilldown groupings in chart and KPI reports](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) in [Group report data in a Canvas Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+1. <span class="preview">(Optional) To group a date field by a specific time period, click **Group by** and select the desired option.</span>
 
-Click **Save** to create the report and add it to the dashboard.
+    For more information, see [Configure drilldown groupings in chart and KPI reports](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) in [Group report data in a Canvas Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+
+1. Click **Save** to create the report and add it to the dashboard.
  
 ## Build a chart report example
 

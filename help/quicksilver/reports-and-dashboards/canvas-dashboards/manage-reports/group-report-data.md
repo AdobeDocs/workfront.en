@@ -24,6 +24,8 @@ topic_v2:
 ---
 # Group report data in a Canvas Dashboard
 
+{{highlighted-preview}}
+
 >[!IMPORTANT]
 >
 >The Canvas Dashboards feature is currently only available for users participating in the beta stage. Parts of the feature may not be complete or work as intended during this stage. Please submit any feedback regarding your experience by following the instructions in the [Provide feedback](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) section in the Canvas Dashboards beta overview article.<br>
@@ -84,6 +86,8 @@ In a table report, grouping organizes the rows of the report itself.
 
 1. Click **Add grouping**, then select the field you want to group by. The grouping appears in the preview on the right.
 
+1. <span class="preview">(Optional) To group a date field by a specific time period, click **Group by** and select the desired option.</span>
+
 1. (Optional) Repeat to add more groupings.
 
 ## Configure drilldown groupings in chart and KPI reports
@@ -93,6 +97,8 @@ In chart and KPI reports, you don't group the main visualization. Instead, you c
 1. In the **Configure** dialog box, click the **Drilldown Group Settings** icon in the left panel.
 
 1. Click **Add grouping**, then select the field you want to group the drilldown table by.
+
+1. <span class="preview">(Optional) To group a date field by a specific time period, click **Group by** and select the desired option.</span>
 
 ## Configure segments in a pivot table report
 
