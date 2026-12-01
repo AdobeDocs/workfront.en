@@ -37,11 +37,11 @@ topic_v2:
 there are several mentions on how to share public links for global record types in secondary workspaces in this articel; you have to update all of these mentions when something changes
 -->
 
-<!--
+
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 {{planning-important-intro}}
 
@@ -195,6 +195,7 @@ Old:
 
 
 * People outside your organization who have access to a view cannot create other views, edit the shared view, or add, delete, or edit record information in the view. 
+* <span class="preview"> Views that contain local fields from the secondary workspace of a global record type are not going to be accessible in any other workspace. Local global record fields are visible only in the workspace where they were created.</span>
 
 ## Share permissions to a view internally
 

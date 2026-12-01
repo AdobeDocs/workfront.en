@@ -74,6 +74,8 @@ The following table shows the limits for how many objects you can create in Work
 |<span class="preview">Number of lookup fields per record type</span>| 40 |
 |<span class="preview">Number of long-text lookup fields per record type</span>| 5 |
 |<span class="preview">Number of characters in the value of a single long-text lookup field cell (in the table view)</span>| 50,000 characters |
+|<span class="preview">Number of workspaces a global record type can be imported into </span>| 100 |
+|<span class="preview">Number of fields a global record type can have </span>| <span class="preview">500 in the primary original workspace <br> 100 local fields in all other secondary workspaces</span> |
 
 *We recommend to not have too many workspaces, as they could become hard to manage and your workflows might be too fragmented.
 

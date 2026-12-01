@@ -155,7 +155,7 @@ The record type configured to be global has the following properties:
     
     Secondary workspace managers cannot modify the field settings for fields configured in the original workspace. Only the workspace managers of the original workspace can modify field settings in the original workspace.  
 
-    <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>--> 
+    <span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>
 
 ### Considerations about global record types in a secondary workspace
 
@@ -189,10 +189,6 @@ The record type configured to be global has the following properties:
 
         Business rules added to a record type in the secondary workspace apply only to records in this workspace. 
     
-    </div>
-
-    <!--
-    move the second div below this bullet at release: 
     * Add new fields
 
         The fields exist only in the secondary workspace and they are not visible in any other workspace. 
@@ -200,7 +196,10 @@ The record type configured to be global has the following properties:
         A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
         
         Only fields created in the primary workspace are visible in other workspaces. 
-    -->
+
+        A global record type can have up to 100 local fields created in a secondary workspace. 
+    
+    </div>
 
 
         
