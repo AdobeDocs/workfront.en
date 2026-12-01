@@ -1024,6 +1024,7 @@ feature-set: Workfront
     * [Notifications: Information about work assigned to me](workfront-basics/using-notifications/notifications-information-about-work-assigned-to-me.md)
     * [Notifications: Miscellaneous information](workfront-basics/using-notifications/notifications-misc-information.md)
     * [Notifications: Requests I have made](workfront-basics/using-notifications/notifications-requests-i-have-made.md)
+    * [Notifications: Unified approvals](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
   * Grant and request permissions to objects {#grant-request-object-permissions}
     * [Grant and request permissions to objects: article index](workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
     * [Overview of sharing permissions on objects](workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md)
