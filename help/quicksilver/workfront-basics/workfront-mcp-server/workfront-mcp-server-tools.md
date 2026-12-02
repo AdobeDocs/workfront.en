@@ -365,6 +365,8 @@ Product requirement: Workfront Workflow or Workfront Planning.
 
 Product requirement: All customers
 
+<!--
+
 ### Boards
 
 | Title | Tool name | What it does | Action |
@@ -383,6 +385,7 @@ Product requirement: All customers
 | Delete column | `boards_delete_column` | Deletes a board column, moving cards first if needed. | Write |
 | Create board | `boards_create_board` | Creates a new basic board, optionally inside a workspace. | Write |
 
+-->
 
 ### Canvas Dashboards
 
