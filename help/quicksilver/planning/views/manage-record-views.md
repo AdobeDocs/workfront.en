@@ -235,9 +235,9 @@ Old:
 
 * Record views are organized in the following sections, by default: 
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+    * **My Views**: Views you created. 
+    * **Shared Views**: Views shared with you by others. 
+    * **System Views**: Views created by the system. System views are available only for list views. 
 
     You cannot rename of modify default view sections. 
 
@@ -245,8 +245,6 @@ Old:
 
 </div>
 --> 
-
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## Similarities and differences between record views
 
