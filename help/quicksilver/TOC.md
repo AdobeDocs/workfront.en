@@ -19,8 +19,9 @@ feature-set: Workfront
       * [First Quarter 2027 Agile enhancements](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-agile.md)
       * [First Quarter 2027 AI enhancements](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md)
       * [First Quarter 2027 Documents enhancements](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md)
-      * {hide-from-toc} [First Quarter 2027 Financial Management enhancements](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
+      * [First Quarter 2027 Financial Management enhancements](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
       * [First Quarter 2027 Project enhancements](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md)
+      * [First Quarter 2027 Reporting enhancements](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md)
       * [First Quarter 2027 Other enhancements](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md)
     * 2026 Q4 Release {#release-26-q4}
       * [Fourth Quarter 2026 release overview](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md)

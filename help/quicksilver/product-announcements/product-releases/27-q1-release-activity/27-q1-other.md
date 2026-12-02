@@ -12,6 +12,88 @@ This page describes enhancements made with the First Quarter 2027 release to the
 
 For a list of all changes available at this point in the First Quarter 2027 release cycle, see [First Quarter 2027 release overview](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
 
+## Redesigned New and Export buttons and Is active column in enhanced lists
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+The following improvements have been made in all enhanced lists:
+
+* The New, Add, and Export button text and icons have been adjusted to match, to achieve a more consistent user experience across Workfront. A new blue button is now available for New and Add functions, and a new Export button with a label is available next to it.
+* The Is active, Active, or Status columns in enhanced lists have been changed to match across the different lists where they are available. The columns show an Active label with a green dot or an Inactive label with a gray dot.
+
+The following areas have been updated to the enhanced list, and these features have also been added to them:
+
+* Team > Iterations
+* Project > Risks
+* Setup > Schedules
+* Setup > Groups > Group > Schedules
+* Setup > Access Levels
+* Setup > Email > Notifications > Email Templates
+* Setup > Email > Notifications > Reminder Notifications
+* Setup > Expense Types
+* Project > Billing records
+* Setup > Processes > Milestone Paths
+
+For information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
+## Add custom sections to organize enhanced views
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+To help you organize your enhanced lists more efficiently, we have added the following sections to them:
+
+* **My views** to display views you create yourself
+* **Shared views** for views shared with you
+* **System views** for views created by the system
+
+In addition, you can create custom sections where you can move your views or views shared with you. System views cannot be moved.
+
+This enhancement is available in the following areas:
+
+* Requests
+* Home
+* Priorities in Home or the Main menu
+
+For information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
+## Changes to copying a view in an enhanced list
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+We have made the following updates to the functionality for copying a view in an enhanced list:
+
+* A new option, **Copy**, allows you to copy views that you do not have permission to edit. These can include system views or views shared with you. The Copy option always copies the original view settings and does not include any changes you have made to the view. The copied view is saved in My Views.
+* The option to **Copy with preferences** has been renamed **Copy with my changes**. This option is only available on system views or views shared with you that you have changed. The copied view is saved in My Views.
+* You can now copy views that you manage. This was previously not possible.
+
+For more information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
+## Filter date fields by relative dates in enhanced lists
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now filter date fields by relative dates, such as "Is today," "Is yesterday," "Is tomorrow," "Is this month," "Is last month," and "Is next month" in enhanced lists. These options appear in a new "Relative dates" section of the filter condition dropdown, and the filter updates each time the view loads.
+
+Relative dates are available for enhanced lists where you can apply a filter.
+
+For information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
 ## Updated look and feel for the summary panel for tasks, issues, and documents
 
 >[!NOTE]
@@ -26,22 +108,6 @@ For more information, see:
 
 * [Summary overview](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md)
 * [Summary for documents overview](/help/quicksilver/documents/managing-documents/summary-for-documents.md)
-
-<!--
-
-## Enhanced list button and icon improvements
-
->[!NOTE]
->
->Preview: November 5, 2026
->Production fast release: December 17, 2026
->Production for everyone: January 21, 2027
-
-Button text and icons in all enhanced lists have been adjusted to match, to achieve a more consistent user interface across Workfront.
-
-For information, see [Enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
-
--->
 
 ## See the total record count in enhanced lists
 
@@ -68,26 +134,6 @@ When you use quick search in an enhanced list to find an item, the list eliminat
 Prior to this enhancement, all items were displayed with the ones that match the search results highlighted.
 
 For information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
-
-<!--
-
-## Add sections to organize enhanced views
-
-NOTE FROM CSV: Check whether the areas affected listed below are complete or if there are others. Confirm whether this belongs in the general Workfront release notes.
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now create sections in the View dropdown menu of an enhanced list to organize related views as your list grows. You can name each section when you create it, then move views from My Views and Shared with Me into your custom sections. System views stay fixed in the System section.
-
-This enhancement is available in the following areas: Requests, Home, Priorities in the Main Menu.
-
-For information, see [Use enhanced lists](https://experienceleague.adobe.com/en/docs/workfront/using/basics/navigate/lists-in-adobe-workfront/enhanced-lists).
-
--->
 
 ## Updates to enhanced lists
 
