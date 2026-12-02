@@ -115,18 +115,21 @@ After the approval delegation stops or is canceled, the user designated as the a
 
 During the delegation period, the user who you delegate to can do the following for your document approvals:
 
-* Approve, reject, or mark complete existing requests that no one has acted on yet.
-* Approve, reject, or mark complete new requests that you receive during the delegation period.
-* Get View access to the documents that are awaiting your approval.
+* Make decisions on existing document approval and review requests assigned to you, including requests that you already made a decision on.
+* Make decisions on new document approval and review requests that you receive during the delegation period.
+* View the documents that are awaiting your approval.
 * Take action from the My Approvals widget, the document details page, or the summary panel.
 
-The user who you delegate to can take only the actions available to your role. For example, if you're a reviewer on a document, they can mark the review complete, but they can't approve or reject the document.
+They can take only the actions available to your role:
 
-When the user who you delegate to makes a decision, it counts as your decision. It doesn't add a separate decision to the approval stage. You can still view and make decisions on your delegated document approvals. After one of you makes a decision, the request no longer needs action from the other.
+* If you're an approver, they can select Approve, Approve with changes, or Needs work.
+* If you're a reviewer, they can select Complete review. They can't make approval decisions on the document.
 
-In the approval workflow and the document's system activity, delegated decisions show both names. This shows who made the decision on your behalf.
+Decisions that the user makes count as your decisions, so your document approvals keep moving while you're away. When you return, you can review their decisions and change or revoke any of them if needed. 
 
-After the delegation stops, the user who you delegated to can no longer make decisions on your document approvals. This includes reviews they already have open. They keep View access to the documents that they received access to through the delegation. To remove this access, remove it from the document directly.
+In the approval workflow, delegated decisions show both names, so you can see who made each decision on your behalf.
+
+After the delegation stops, the user who you delegated to can no longer make or change decisions on your document approvals, including reviews they already have open. They keep View access to the documents that they received access to through the delegation. To remove this access, remove it from each document.
 
 </div>
 
