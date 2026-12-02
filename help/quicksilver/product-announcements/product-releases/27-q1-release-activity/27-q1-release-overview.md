@@ -455,6 +455,15 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Include connected Planning records in Workfront object reports in Canvas Dashboards</a></p>
+                <p>You can now include data from Planning records that are connected to a Workfront object in your Canvas Dashboards reports.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Group date fields by time segment in tables and drilldowns</a></p>
                 <p>When you group by a date field in a table or drilldown, you can now select the time segment to group by, such as day, week, month, or year.</p>
             </td>

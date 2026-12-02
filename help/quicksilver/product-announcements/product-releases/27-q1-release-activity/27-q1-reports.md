@@ -12,6 +12,18 @@ This page describes Reporting enhancements made with the First Quarter 2027 rele
 
 For a list of all changes available at this point in the First Quarter 2027 release cycle, see [First Quarter 2027 release overview](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
 
+## Include connected Planning records in Workfront object reports in Canvas Dashboards
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+When you build a Canvas Dashboards report about a Workfront object, such as a project or task, you can now include data from Workfront Planning records that are connected to that object. You can use fields from connected Planning records in charts, tables, filters, and groupings, so you can report on Workfront and Planning data together without building a separate Planning report.
+
+<!-- NEEDS HELP LINK: the CSV release note has a placeholder "For more information, see [Article title](...)." Add the article before publishing. -->
+
 ## Group date fields by time segment in tables and drilldowns
 
 >[!NOTE]
