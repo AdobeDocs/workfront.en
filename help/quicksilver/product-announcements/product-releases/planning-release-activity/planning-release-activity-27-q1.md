@@ -246,6 +246,24 @@ In addition, you can now create custom sections where you can move your views or
 
 For information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md).
 
+## Changes to copying a list view
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+We have made the following updates to the functionality for copying a view in a list view:
+
+* A new option, **Copy**, allows you to copy views that you do not have permission to edit. These can include system views or views shared with you. The Copy option always copies the original view settings and does not include any changes you have made to the view. The copied view is saved in My Views.
+* The option to **Copy with preferences** has been renamed **Copy with my changes**. This option is only available on system views that you have changed, or views shared with you that you have changed. The copied view is saved in My Views.
+* You can now copy views that you manage. This was previously not possible.
+
+This functionality is available on a record's projects connected page in Planning.
+
+For more information, see [Manage the list view in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+
 ## Filter date fields by relative dates in Planning list views
 
 >[!NOTE]

@@ -154,6 +154,8 @@ When sharing a custom form, you can now set permissions for users with Manage ac
 
 For more information, see [Share a custom form](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/share-access-to-a-custom-form.md).
 
+<!--
+
 ## Mark a custom field as a featured field
 
 >[!NOTE]
@@ -167,6 +169,8 @@ You can now mark a custom field as a featured field, either in the field list or
 Fields marked as featured also appear at the top of the field library in the form designer.
 
 For more information, see [Create a custom form](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+
+-->
 
 ## Values verified on custom fields when changing the format
 

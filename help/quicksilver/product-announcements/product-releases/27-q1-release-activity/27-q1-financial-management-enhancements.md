@@ -49,6 +49,8 @@ Administrators can add expense types, with markup, to a rate card. When the rate
 
 For more information, see [Overview of billable expenses, revenue, and markup](/help/quicksilver/manage-work/projects/project-finances/expense-markup-overview.md), [Manage project expenses](/help/quicksilver/manage-work/projects/project-finances/manage-project-expenses.md), and [Manage rate cards](/help/quicksilver/administration-and-setup/manage-enterprise-operations/manage-rate-cards.md).
 
+<!--
+
 ## Deactivate exchange rates
 
 >[!NOTE]
@@ -64,3 +66,5 @@ Deactivating a currency instead of deleting it allows you to activate it again l
 Deactivated currencies are not shown as list options. For example, a deactivated currency cannot be set as the default currency on a project. If a project is set with that currency and exchange rate before the deactivation, the currency remains on the project.
 
 For information, see [Set up exchange rates](/help/quicksilver/administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md).
+
+-->

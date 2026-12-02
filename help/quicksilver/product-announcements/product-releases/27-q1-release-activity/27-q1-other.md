@@ -14,6 +14,8 @@ For a list of all changes available at this point in the First Quarter 2027 rele
 
 ## Redesigned New and Export buttons and Is active column in enhanced lists
 
+<!-- SUGGESTION: Per Alina (Dec 2), the scope of this story was narrowed, so this note needs to be rewritten. Confirm the new scope and update the body and the overview row. -->
+
 >[!NOTE]
 >
 >Preview: December 3, 2026
