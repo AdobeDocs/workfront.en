@@ -131,6 +131,11 @@ In the approval workflow, delegated decisions show both names, so you can see wh
 
 After the delegation stops, the user who you delegated to can no longer make or change decisions on your document approvals, including reviews they already have open. They keep View access to the documents that they received access to through the delegation. To remove this access, remove it from each document.
 
+>[!IMPORTANT]
+>
+>This does not apply to proof approvals. Proof approvals cannot be delegated, and users who are delegated document approvals do not have access to proof approvals.
+
+
 </div>
 
 ## Delegate your approvals to another user {#delegate-your-approvals-to-another-user}
@@ -151,7 +156,7 @@ Consider the following when delegating approvals:
   All approvals for all projects, tasks, issues, and <span class="preview">documents</span> are delegated to the user who you designate. 
 * A maximum of 5 users can delegate approvals to the same user at the same time. In other words, a single user cannot be designated as a temporary approver for more than 5 users at the same time.
 * Activity regarding approvals displays on the Updates > System activity tab. Both the user delegating the approval and the user to whom approvals are being delegated receive an email notification regarding approval activity. 
-* <span class="preview">If the user who you delegate to also delegates their approvals to someone else, that person can't act on your document approvals.</span>
+
 
 ### Delegate approvals from the Home area
 
