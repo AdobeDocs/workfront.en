@@ -195,7 +195,7 @@ Old:
 
 
 * People outside your organization who have access to a view cannot create other views, edit the shared view, or add, delete, or edit record information in the view. 
-* <span class="preview"> Views that contain local fields from the secondary workspace of a global record type are not going to be accessible in any other workspace. Local global record fields are visible only in the workspace where they were created.</span>
+* <span class="preview"> Views that contain local fields from the secondary workspace of a global record type are not accessible in any other workspace. Local global record fields are visible only in the workspace where they were created.</span>
 
 ## Share permissions to a view internally
 

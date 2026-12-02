@@ -47,7 +47,8 @@ The following table shows the limits for how many objects you can create in Work
 |     Number of workspaces for one Workfront instance                                      |   Unlimited*                                                                                                        |
 |     Number of sections for one workspace                                      |   50                                                                                                         |
 |     Number of record types for one workspace                                            |   100 (this includes record types from all sections and those that are created when using a workspace template)  |
-|     Number of records for one record type                                               |   25,000                                                                                                        |
+|     Number of records for one record type in Production                                               |   25,000                                                                                                        |
+|     <span class="preview">Number of records for one record type in Preview</span>                                               |   <span class="preview">Planning Select: 25,000 <br> Planning Prime: 50,000 <br> Planning Ultimate: 100,000</span>                                                      |
 |     Number of records for one workspace                                               |   Planning Select: 25,000 <br> Planning Prime: 500,000 <br> Planning Ultimate: 1,000,000                                                      |
 |     Number of total records for one instance of Workfront Planning                                               |   Planning Select: 500,000 <br> Planning Prime: 2,000,000 <br> Planning Ultimate: Unlimited                                                                                                       |
 |     Number of fields for one record type or taxonomy                            |   500                                                                                                           |
@@ -76,6 +77,8 @@ The following table shows the limits for how many objects you can create in Work
 |<span class="preview">Number of characters in the value of a single long-text lookup field cell (in the table view)</span>| 50,000 characters |
 |<span class="preview">Number of workspaces a global record type can be imported into </span>| 100 |
 |<span class="preview">Number of fields a global record type can have </span>| <span class="preview">500 in the primary original workspace <br> 100 local fields in all other secondary workspaces</span> |
+
+
 
 *We recommend to not have too many workspaces, as they could become hard to manage and your workflows might be too fragmented.
 
