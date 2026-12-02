@@ -54,10 +54,11 @@ The articles in the following sections describe how you can configure the Adobe 
 * [Configure the Settings area of a record type](/help/quicksilver/planning/architecture/configure-record-type-settings.md)
 * [Hierarchy and breadcrumb overview](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)
 * [Create workspace hierarchies](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)
+* [Manage dependent connections](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
+* [Configure record type business rules](/help/quicksilver/planning/architecture/configure-business-rules.md)
 
 <div class="preview">
 
-* [Manage dependent connections](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
-* [Configure record type business rules](/help/quicksilver/planning/architecture/configure-business-rules.md)
+* [Configure Custom Quarters for Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)
 
 </div>
