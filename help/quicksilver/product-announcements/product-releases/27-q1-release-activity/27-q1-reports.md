@@ -84,12 +84,12 @@ You can now find Planning records by the content of their rich-text (Paragraph) 
 
 When you add an existing classic report to a Canvas Dashboard, the report list now gives you more ways to find the right report without opening each one to confirm it. You can now do the following:
 
-* **Display report details as columns:** By default, the list shows Name, Description, Type, Entered By, Last Viewed By, and Last Viewed Date. You can also add Last Updated By, Last Updated Date, Shareable Folder, and Report Type (List, Matrix, or Aggregate). You can show, hide, and reorder any column except Name, which is always displayed.
+* **Display report details as columns:** By default, the list shows Name, Description, Type, Entered By, Last Viewed By, and Last Viewed Date. You can show, hide, and reorder any column except Name, which is always displayed.
 * **Search by any visible column:** The search box matches your text against all visible columns, not only the report name. Hidden columns aren't searched.
 * **Sort by any column:** Click a column header to sort the full list by that column, then click it again to reverse the direction. The list is sorted by Name, in ascending order, by default. If you hide a column that you sorted by, the list stays sorted by that column.
 * **Adjust row height:** Select Short, Standard, Medium, or Tall. Medium and Tall rows wrap text so you can read long descriptions and folder paths. The default is Standard.
 
-Workfront remembers your column, sort, and row height choices the next time you open the list. Your choices don't affect other users.
+For more information, see [Add an existing report to a Canvas Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/add-reports/add-existing-report.md).
 
 ## Rich-text formatting preserved in PDF exports of legacy reports and lists
 
