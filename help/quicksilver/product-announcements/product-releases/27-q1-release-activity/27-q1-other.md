@@ -12,9 +12,7 @@ This page describes enhancements made with the First Quarter 2027 release to the
 
 For a list of all changes available at this point in the First Quarter 2027 release cycle, see [First Quarter 2027 release overview](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
 
-## Redesigned New and Export buttons and Is active column in enhanced lists
-
-<!-- SUGGESTION: Per Alina (Dec 2), the scope of this story was narrowed, so this note needs to be rewritten. Confirm the new scope and update the body and the overview row. -->
+## Redesigned New and Export buttons in enhanced lists
 
 >[!NOTE]
 >
@@ -22,23 +20,7 @@ For a list of all changes available at this point in the First Quarter 2027 rele
 >Production fast release: December 17, 2026
 >Production for everyone: January 21, 2027
 
-The following improvements have been made in all enhanced lists:
-
-* The New, Add, and Export button text and icons have been adjusted to match, to achieve a more consistent user experience across Workfront. A new blue button is now available for New and Add functions, and a new Export button with a label is available next to it.
-* The Is active, Active, or Status columns in enhanced lists have been changed to match across the different lists where they are available. The columns show an Active label with a green dot or an Inactive label with a gray dot.
-
-The following areas have been updated to the enhanced list, and these features have also been added to them:
-
-* Team > Iterations
-* Project > Risks
-* Setup > Schedules
-* Setup > Groups > Group > Schedules
-* Setup > Access Levels
-* Setup > Email > Notifications > Email Templates
-* Setup > Email > Notifications > Reminder Notifications
-* Setup > Expense Types
-* Project > Billing records
-* Setup > Processes > Milestone Paths
+The New, Add, and Export button text and icons have been adjusted to match, to achieve a more consistent user experience across Workfront. A new blue button is now available for New and Add functions to add or create items in a list, and a new Export button with a label in addition to an icon is available next to it.
 
 For information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 

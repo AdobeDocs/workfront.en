@@ -137,7 +137,6 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><p>November 12, 2026</p></td>
             <td><p>January 21, 2027</p></td>
         </tr>
-<!--
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Mark a custom field as a featured field</a></p>
@@ -147,7 +146,6 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
         </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Values verified on custom fields when changing the format</a></p>
@@ -368,7 +366,6 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
         </tr>
-<!--
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Deactivate exchange rates</a></p>
@@ -378,7 +375,6 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
         </tr>
--->
     </tbody>
 </table>
 
@@ -532,8 +528,8 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Redesigned New and Export buttons and Is active column in enhanced lists</a></p>
-                <p>Button text and icons and the Active and Status columns in enhanced lists now match, and more areas use enhanced lists.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Redesigned New and Export buttons in enhanced lists</a></p>
+                <p>The New, Add, and Export buttons in enhanced lists now match, with a new blue button for New and Add and a labeled Export button.</p>
             </td>
             <td><p>December 3, 2026</p></td>
             <td><p>December 17, 2026</p></td>
