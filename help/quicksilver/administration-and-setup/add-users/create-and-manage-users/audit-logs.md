@@ -278,6 +278,8 @@ For more information about configuring job roles, see [Create and manage job rol
 <!--Delete me October 2026-->
 
 <!--
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+-->
 
 The system generates a Login Attempt audit log entry when a user does one of the following actions:
 
@@ -287,11 +289,14 @@ The system generates a Login Attempt audit log entry when a user does one of the
 
 Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
 
--->
+<!--
+
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again (above) and I hid this note because they said this is inaccurate: 
 
 >[!NOTE]
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
+-->
 
 ### Priority {#priority}
 
