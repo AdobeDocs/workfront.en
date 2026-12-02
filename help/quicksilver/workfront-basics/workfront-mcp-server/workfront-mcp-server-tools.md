@@ -38,6 +38,47 @@ If your organization is not entitled to a product area, the related tools do not
 
 The following tables identify the product area each tool belongs to.
 
+## Toolsets in the Workfront MCP server
+
+>[!IMPORTANT]
+>
+>Toolsets are selected when you configure your connection to the Workfront MCP server. 
+>For information and instructions, see [Configure the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)
+
+Toolsets let you select the Workfront capabilities your AI client needs instead of exposing the full MCP catalog. This is useful for clients that load all tool definitions up front, need to stay within tool-count limits, or benefit from a more focused tool list.
+
+You can specify toolsets by adding the `toolsets` query parameter to the Workfront MCP server URL.
+
+>[!BEGINSHADEBOX]
+
+Example:
+
+```
+https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
+```
+
+This example exposes the `core` and `comment-stream` capabilities. The `core` group is automatically included whenever a subset is selected.
+
+>[!ENDSHADEBOX]
+
+Available toolsets include:
+
+* `core`: The base Workfront toolset that is included automatically when you select a subset of toolsets.
+* `comment-stream`: Tools for comment and discussion workflows.
+* `planning`: Tools for Workfront Planning capabilities.
+* `approvals`: Tools for approval workflows.
+* `reporting`: Tools for reporting.
+
+To expose the full authorized catalog, omit the parameter or use `toolsets=all`. 
+
+You can Combine optional groups with commas, such as `toolsets=core,planning,approvals`.
+
+Selection applies to tools, resources and resource templates, prompts, and MCP apps that surface Workfront tools in their UI. Backend-specific server instructions follow the selected toolset configuration as well. 
+
+Toolsets do not change permissions. Your Workfront access level and object permissions continue to be enforced. 
+
+If you want the AI client to access a different domain, update the connection configuration to select the appropriate toolset.
+
 
 ## Read and write actions
 
@@ -67,9 +108,7 @@ There are currently no entitlement limitations on approvals tools.
 | Find document version by name | `approvals_find_document_version_by_name` | Looks up a document's current version ID by filename. Supports partial matches. | Read |
 | Get document by version ID | `approvals_get_document_by_version_id` | Fetches document details (name, size, upload date, uploader) for a known document version ID. | Read |
 | Resolve document scope | `approvals_resolve_document_scope` | Expands a project or folder into the list of document version IDs it contains. Supports project, folder, and folder-by-name scopes. | Read |
-| Get documents by scope | `approvals_get_documents_by_scope` | Deprecated. Use `insights_find_workfront_data` instead. This tool listed documents inside a project or folder. | Read |
 | List AEM-linked folders* | `approvals_list_aem_linked_folders` | Lists Workfront document folders that are linked to Adobe Experience Manager. | Read |
-| Find a document | `approvals_find_document` | Deprecated. Use `insights_find_workfront_data` instead. This tool looked up a document by filename or document version ID. | Read |
 | Send documents to AEM folder* | `approvals_send_documents_to_aem_folder` | Moves one or more Workfront documents to an AEM-linked folder. | Write |
 
 *You must have a native [!DNL Adobe Experience Manager] integration configured in your Workfront instance to use these tools. For more information, see [Overview of Adobe Experience Manager Assets integrations](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/aem-asset-integrations.md).
@@ -77,10 +116,6 @@ There are currently no entitlement limitations on approvals tools.
 
 *Sending documents to an AEM folder is not yet supported for projects on Adobe cloud storage. Support is expected in a future release.
 **This tool opens an interactive upload panel in the chat, so it only works in tools that support MCP Apps. Currently, only Claude is supported for this tool. It appears under "Interactive tools" in the tool permissions and asks for approval by default.
-
-<!--
-| List AEM-linked folders* | `approvals_list_aem_linked_folders` | Lists Workfront document folders that are linked to Adobe Experience Manager. | Read |
--->
 
 ### Approval workflows
 
@@ -96,13 +131,6 @@ There are currently no entitlement limitations on approvals tools.
 | <span class="preview">Remove stage from path</span> | <span class="preview">`approvals_remove_stage_from_path`</span> | <span class="preview">Removes a not-started stage from a specific path in a parallel approval workflow. Each path must keep at least one stage.</span> | <span class="preview">Write</span> |
 | <span class="preview">Reorder stages in path</span> | <span class="preview">`approvals_reorder_stages_in_path`</span> | <span class="preview">Changes the order of stages within a single path of a parallel approval workflow.</span> | <span class="preview">Write</span> |
 
-<!--
-| Add and remove participants for an approval in bulk | `approvals_bulk_update_approval_participants`<br>`approvals__submit_bulk_update_approval_participants` | Adds or removes participants to or from multiple approvals at the same time. Currently, bulk updates can be applied only across a single project. Bulk updates across multiple projects will be available in the near future. | Write |
--->
-
-<!--
-| Request document approval | `approvals_request_document_approval` | Opens a guided form for requesting approval on a document version (title, approvers/reviewers, optional due date and message). | Write |
--->
 
 ### Reminders
 
@@ -131,9 +159,6 @@ There are currently no entitlement limitations on approvals tools.
 | Find project by name | `approvals_find_project_by_name` | Removed August 13, 2026. Use `insights_find_id_by_name` instead. This tool looked up Workfront projects by partial name match across the system. | Read |
 | Get projects by owner | `approvals_get_projects_by_owner` | Removed August 13, 2026. Use `insights_find_workfront_data` instead. This tool listed Workfront projects where the calling user was the owner. | Read |
 | Get current user | `approvals_get_current_user` | Removed August 13, 2026. This tool returned the calling user's Workfront identity, including name, user ID, home team name, and home team ID. For similar functionality, see [Get current user](#insights-tools) under Insights tools. | Read |
-| Find user by name | `approvals_find_user_by_name` | Deprecated. Use `insights_search_users` instead. This tool looked up a Workfront user's ID by name (fuzzy or partial match), returning name, ID, email, title, and avatar URL. | Read |
-| Find team by name | `approvals_find_team_by_name` | Deprecated. Use `insights_find_id_by_name` instead. This tool looked up a Workfront team's ID by name (fuzzy or partial match). | Read |
-| Find projects | `approvals_find_projects` | Deprecated. Use `insights_find_workfront_data` instead. This tool looked up Workfront projects, optionally filtered by name and/or restricted to projects the calling user owns. | Read |
 
 ## Planning tools
 
@@ -231,11 +256,9 @@ Workflow tools are the general-purpose actions the AI agentic platform uses to w
 
 | Title | Tool name | What it does | Action |
 | --- | --- | --- | --- |
-| Search objects | `workflow_search_any_object` | Searches for Workfront objects with flexible filter parameters, ordering, and pagination. | Read |
 | Create object | `workflow_create_any_object` | Creates a new Workfront object such as a project, task, issue, hour, assignment, program, or portfolio. | Write |
 | Update object | `workflow_update_any_object` | Updates an existing object's fields. Also supports moving a task or issue to another project, converting a task or issue into a new project (or an issue into a task), and setting task predecessors (dependencies). | Write |
 | Delete object | `workflow_delete_any_object` | Deletes a Workfront object by ID. Requires explicit user confirmation before the action is performed. | Write |
-| Resolve field names | `workflow_resolve_field_names_any_object` | Converts user-provided field names or labels to the underlying Workfront API field names so the AI agentic platform can build accurate requests. | Read |
 | Read Workflow docs | `workflow_read_workflow_docs` | Loads the Workfront Workflow documentation, including tool usage guides and object-specific operations playbooks. This is the required first step before performing Workflow actions. | Read |
 
 ### Update object tool abilities
@@ -342,20 +365,45 @@ Product requirement: Workfront Workflow or Workfront Planning.
 
 Product requirement: All customers
 
-Reporting tools let you build and manage Canvas Dashboards through chat. Describe the report you want in plain language, and the AI agentic platform creates the dashboard and widgets for you using your Workfront data.
+### Boards
+
+| Title | Tool name | What it does | Action |
+| --- | --- | --- | --- |
+| Get board | `boards_get_board` | Fetches board data at varying detail levels. | Read |
+| Get card | `boards_get_card` | Fetches a single card by board ID and card ID. | Read |
+| Create card | `boards_create_card` | Creates a new card on a board in a given column. | Write |
+| Update card | `boards_update_card` | Updates a card, including scalar fields, moves, archive state, tags, members, or disconnecting it from Workfront. | Write |
+| Connect card | `boards_connect_card` | Creates a Workfront task or issue and links it to a card. | Write |
+| Create board tag | `boards_create_board_tag` | Creates a new tag in a board's tag catalog. | Write |
+| Create checklist item | `boards_create_checklist_item` | Adds a checklist item or subtask to a card. | Write |
+| Update checklist item | `boards_update_checklist_item` | Updates a checklist item's name, description, due date, status, or estimate. | Write |
+| Delete checklist item | `boards_delete_checklist_item` | Deletes a checklist item from its parent card. | Write |
+| Create column | `boards_create_column` | Adds a new plain column to a board. | Write |
+| Update column | `boards_update_column` | Renames a board column. | Write |
+| Delete column | `boards_delete_column` | Deletes a board column, moving cards first if needed. | Write |
+| Create board | `boards_create_board` | Creates a new basic board, optionally inside a workspace. | Write |
 
 
 ### Canvas Dashboards
 
+Canvas Dashboards tools let you build and manage Canvas Dashboards through chat. Describe the report you want in plain language, and the AI agentic platform creates the dashboard and widgets for you using your Workfront data.
+
 | Title | Tool name | What it does | Action |
 | --- | --- | --- | --- |
-| Read | `read` | Reads Reporting data in three modes selected by the IDs passed: lists the dashboards visible to you, fetches a single dashboard's structure, or fetches one widget's full configuration. | Read |
-| Create Dashboard | `create_dashboard` | Creates a new, empty Reporting dashboard and returns it, with a link to open it. | Write |
-| Update Dashboard | `update_dashboard` | Partially updates a dashboard's metadata, prompt, filter, and per-widget placement. Omitted fields are left unchanged. | Write |
-| Create Widget | `create_widget` | Creates a widget and its report configuration on a dashboard. One tool handles all three widget types: chart, KPI, and table. | Write |
-| Update Widget | `update_widget` | Partially updates an existing widget's configuration. The widget type is inferred automatically, so you only send the fields you want to change. | Write |
-| Copy Object | `copy_object` | Copies a whole dashboard, including its widgets, prompt, and filter, onto a new dashboard, or copies a single widget within or across dashboards. | Write |
-| Delete Object | `delete_object` | Permanently deletes a Reporting dashboard, and all its widgets, or a single widget. This action cannot be undone. | Write |
+| List Dashboards | `reporting_relist_dashboards` | Lists the Reporting dashboards visible to you. Supports the `view` values `"my"`, `"shared"`, `"all"`, and `"favorites"`. Returns dashboard metadata only, including a URL to open each dashboard. | Read |
+| Get Dashboard | `reporting_get_dashboard` | Fetches a Canvas Dashboard by ID, including metadata, layout, prompts, filter, and widget IDs. Widget data is not hydrated. | Read |
+| Get Widget | `reporting_get_widget` | Fetches a widget shell and its flattened content configuration. Field references are returned as `{id, label, dataType}` so they can be reused directly in the `reporting_update_*_widget` tools. Supported content types are Table, KPI, and MultiSeries. | Read |
+| Create Dashboard | `reporting_create_dashboard` | Creates an empty Reporting dashboard. Returns the full created dashboard, including its ID, title, description, currency, creator ID, create date, and empty widget, prompt, and filter collections. | Write |
+| Update Dashboard | `reporting_update_dashboard` | Partially updates a dashboard's title, description, currency, prompt, filter, and per-widget `ignoreDashboardFilters` and layout settings. Omitted fields are left unchanged, and prompt and filter are fully replaced when provided. | Write |
+| Create Table Widget | `reporting_create_table_widget` | Creates a Table widget and its report configuration on a dashboard. Returns the full created widget in the flattened `get_widget` shape. | Write |
+| Update Table Widget | `reporting_update_table_widget` | Updates an existing Table widget and its report configuration. Replaces the stored table configuration, including columns, buckets, row limit, caption, description, condition, and run-as-user settings. | Write |
+| Create KPI Widget | `reporting_create_kpi_widget` | Creates a KPI widget and its report configuration on a dashboard. Returns the full created widget in the flattened `get_widget` shape. | Write |
+| Update KPI Widget | `reporting_update_kpi_widget` | Updates an existing KPI widget and its report configuration. `fieldId` and `aggregation` are required, and the underlying report is fully replaced. | Write |
+| Create Chart Widget | `reporting_create_chart_widget` | Creates a Chart widget and its report configuration. Supported chart types are BAR, COLUMN, LINE, and PIE, including SIMPLE, MULTI_SERIES, and STACKED variants where supported. | Write |
+| Update Chart Widget | `reporting_update_chart_widget` | Updates an existing Chart widget and its report configuration. `aggregationFieldId`, `aggregationType`, `groupByFields`, and `chartType` are required, and the underlying report is fully replaced. | Write |
+| Copy Widget | `reporting_copy_widget` | Copies an existing widget to the same dashboard or to a different dashboard, duplicating the widget and its report configuration. | Write |
+| Copy Dashboard | `reporting_copy_dashboard` | Copies a dashboard to a new dashboard, including its widgets and report configurations. You can optionally copy only a subset of widgets and choose whether to include the prompt and filter. | Write |
+| Delete Object | `reporting_delete_object` | Permanently deletes a Reporting dashboard, and all its widgets, or a single widget. This action cannot be undone. | Write |
 
 ## How tools are updated
 
@@ -372,8 +420,3 @@ Workfront MCP server tracks user intent for customers. Intent data gathered is g
 Users can disable telemetry collection by reaching out to customer support to file a request.
 
 
-## Additional tools coming soon
-
-We are working on adding the following tools to the Workfront MCP server in the future:
-
-* Boards

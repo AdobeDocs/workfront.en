@@ -1,5 +1,5 @@
 ---
-title: CX Enterprise Coworker skills
+title: Workfront skills in CX Enterprise Coworker 
 content-type: reference
 description: Learn about the skills available for Coworker in Adobe Workfront.
 author: Becky
@@ -11,9 +11,7 @@ feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
 ---
-# CX Enterprise Coworker skills
-
-{{preview-fast-release-general}}
+# Workfront skills in CX Enterprise Coworker 
 
 >[!IMPORTANT]
 >
@@ -55,6 +53,31 @@ This skill queries and manages Workfront Planning objects such as:
 * Fields
 * Views
 * Records
+* Business rules
+
+### Ideation space (beta) skills
+
+>[!NOTE]
+>
+>Ideation space is currently available in beta as an additional capability from Workfront Planning. 
+>
+>For more information about Ideation space, see [Get started with Ideation space for Adobe Workfront Planning ](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).
+
+Ideation space is Adobe's AI-powered strategic ideation capability, built directly into Workfront Planning. It gives marketing teams a structured, data-informed starting point for campaign strategy, replacing manual research and guesswork with AI-generated briefs grounded in an organization's real performance history.
+
+Coworker has a variety of skills to work with Workfront Planning Ideation space. These cover actions such as:
+
+<!--list duplicated in: help/quicksilver/workfront-basics/coworker-in-workfront/coworker-prompts-and-best-practices.md-->
+
+* Campaign ideation — Brainstorm and generate idea cards on the canvas for campaigns and other topics, using your attached source documents and other sources. This is the main starting point for ideation.
+* Campaign conversation — Work through campaign ideas conversationally within the Ideation Space app.
+* Campaign brief — Build and refine a structured campaign brief, with guardrails to keep it complete and on-track.
+* Document Q&A — Ask questions against documents you've attached to your ideation session.
+* Research — Pull in research to inform your ideation on the canvas.
+* Starter prompts — Get suggested prompts to kick off or expand your ideation.
+* Open canvas — Launch or jump into an Ideation Space canvas (used when starting from a regular chat outside the app).
+
+## Workfront skills
 
 ### Manage Workfront Objects
 
@@ -71,13 +94,12 @@ This skill creates and updates Workfront projects, tasks, issues, portfolios, an
 
 Name: `query-workfront-data`
 
-This skill finds, lists, and reports on Workfront objects such as:
+This skill finds, lists, and reports on Workfront objects. The following are some examples of such Workfront objects, but the list is not complete: 
 
 * Projects
 * Tasks
 * Issues
 * Users
 * Portfolios
-* and more
 
 

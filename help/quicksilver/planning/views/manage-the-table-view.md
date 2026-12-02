@@ -38,6 +38,7 @@ topic_v2:
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 
+
 {{planning-important-intro}}
 
 You can display records and their fields in a table view, when accessing the record type page in Adobe Workfront Planning. 
@@ -189,21 +190,19 @@ In a table view, all records of the selected record type display in a table form
 
 The following display in a table view by default: 
 
-* All fields and all records for the selected record type. 
+* In the Production environment, all fields and all records for the selected record type. 
 
-<!--
 <div class="preview">
 
-* 500 records upload by default. Additional records display as you scroll the view. 
+* In the Preview environment, 500 records display by default. Additional records display as you scroll the page. 
 
 </div>
--->
 
 To manage a table view: 
 
 1. Create a table view, as described in the article [Manage record views](/help/quicksilver/planning/views/manage-record-views.md).
 
-    ![Table view example](assets/table-view-example-g-list.png)
+    ![Table view example](assets/table-view-example.png)
 
 1. (Optional) Click **Row height**, then select from the following options to modify the height of the table rows: 
     * Short
@@ -238,6 +237,10 @@ You can add up to 500 fields (or columns) in a table view.
 1. Start adding fields (or columns), as described in the article [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
 
     The columns you add are visible to all users who access the record type and are added as new fields on the record's page.
+
+    In the Production environment, newly added fields are added and are visible from all views.
+    
+    <span class="preview">In the Preview environment, newly added fields are added as hidden fields in all views, except for the view where you are adding them. </span>
 
 1. (Optional) Click the **Fields** icon ![Fields icon](assets/fields-icon.png) in the toolbar, search for a field, then unselect the toggle to the right of the field name to hide the field. 
    
@@ -295,11 +298,11 @@ You can add up to 500 fields (or columns) in a table view.
     >By default, hidden fields do not display in the record's **Details** preview box. All fields display in the record's Details page. For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
 
 
-1. Click the **Fields** icon and select the toggle associated with the fields you want to display in the columns of the table. All fields display by default.
+1. Click the **Fields** icon and turn on the toggle associated with the fields you want to display in the columns of the table. All fields display by default.
 
 1. Do the following to quickly find records that match a keyword:
 
-    1. In the **Search** box ![Search icon](assets/search-icon.png) start typing a keyword associated with any field of a record that displays on the screen. The number of correct matches displays next to the search item and the field with the correct match is highlighted. 
+    1. In the **Search** box ![Search icon](assets/search-icon.png) start typing a keyword associated with any field of a record that displays on the screen. The number of correct matches displays next to the search item and the field with the correct match is highlighted. <span class="preview">The total number of records displayed to the left of the search box is replaced by the number of records found in the search. The table is filtered to display only the items that match the search. </span>
 
         ![Search box with results blue outline in table view](assets/search-box-with-results-blue-outline-g-table.png)
 
@@ -307,12 +310,10 @@ You can add up to 500 fields (or columns) in a table view.
     
         You cannot use keywords that are associated with fields that are hidden in the table view. 
 
-        <!--
-        this might change at the release of table lazy loading:
         >[!TIP]
         >
-        ><span class="preview">Search only works for records that are currently loaded on the page. 500 records load by default. More records load, as you scroll. </span> 
-        -->    
+        ><span class="preview">Quick search works for all records, not just the ones that display in the current view. More records load, as you scroll. </span> 
+
 
     1. Press **Enter** on your keyboard to go to the next found field. 
 
@@ -323,15 +324,13 @@ You can add up to 500 fields (or columns) in a table view.
 
 1. (Conditional) Depending on the types of fields you are viewing, do one of the following; 
 
-    * For number, currency, percentage, and formula fields that are formatted as any of these field types, expand the aggregator dropdown menu at the bottom of the columns, and select from the following options:
+    * For number, currency, percentage, and formula fields that are formatted as any of these field types, expand the aggregator dropdown menu at the bottom of the columns <!--<span class="preview">or at the bottom of a grouping</span>-->, and select from the following options:
 
         * **SUM**: Displays the total of all cells in the column.
         * **MIN**: Displays the lowest value from all the cells in the column.
         * **MAX**: Displays the highest value from all the cells in the column.
         * **AVG**: Displays the average value of all the cells in the column.
-        * <span class="preview">**NONE**: The values of the column are not aggregated. This is the default option.</span> 
-   
-    <div class="preview">
+        * **NONE**: The values of the column are not aggregated. This is the default option.
 
     * For date fields, expand the aggregator dropdown menu at the bottom of the columns, and select from the following options:
 
@@ -346,8 +345,6 @@ You can add up to 500 fields (or columns) in a table view.
         * **NONE**: The values of the column are not aggregated. This is the default option.
         * **EMPTY**: Displays a count of the fields that have no values. 
         * **NOT EMPTY**: Displays a count of the fields that have values.  
-
-    </div>
         
     Consider the following when working with aggregators: 
     
@@ -355,17 +352,15 @@ You can add up to 500 fields (or columns) in a table view.
     * As a View manager, you can choose the aggregator, and it will be shared with the view when you share the view with others. 
     * As a viewer, you can modify the aggregator, but it does not save with the view. 
     * Public shared views are shared with the saved aggregators which cannot be modified. 
-
-    <div class="preview">
-
     * The following field types do not have an aggregator: 
 
         * Created by
         * Last modified by
         * Record ID
     * Formula fields and look up fields have the aggregators that correspond to their field format. 
+    * The <!--column-level <span class="preview">or group-level</span>--> aggregators show the results when computing all the records loaded on the screen, and not all available records. 
 
-    </div> 
+     
 
 <!--
 
@@ -397,7 +392,8 @@ FROM LISA: This is the old section. I commented it out vs deleting.
 
 The rows of a table view display individual records of the selected record type. Adding rows is identical to creating records. 
 
-You can have up to 50,000 records (or rows) for a record type. 
+You can have up to 50,000 records (or rows) for a record type. <span class="preview">Only 500 rows display by default. More load as you scroll the page.</span>
+<span class="preview">The total number of records displays to the left of the quick search box, in the upper-right corner of the table.</span>
 
 1. Go to a record type page and select a table view, or click **+ View** to add a new view, then choose **Table**. 
 
@@ -405,13 +401,14 @@ You can have up to 50,000 records (or rows) for a record type.
 
     The records you add in the table view are saved immediately and are visible to all users who have View or higher permissions to the workspace. 
 
-    A default thumbnail image <span class="preview">and color</span> are also added to the new record.
+    A default thumbnail image and color are also added to the new record.
 
     >[!TIP]
     >
-    ><span class="preview">When a record has unread comments, a **New comment** indicator displays in the upper-right corner of the record's primary field.</span>
+    >When a record has unread comments, a **New comment** indicator displays in the upper-right corner of the record's primary field.
     >
     >![New comment icon in table view](assets/new-comment-icon-in-table-view-highlighted.png)
+
     
 1. (Optional) Select one or multiple records or rows, then drag and drop the **handle** icon ![Handle icon](assets/handle-icon.png) to the left of the record to reorder the rows. 
 
@@ -421,32 +418,20 @@ You can have up to 50,000 records (or rows) for a record type.
     >
     >The changes you make to the row order are visible to all users who access the record type in the same view. 
     >
-    ><span class="preview">In the drag and drop line, a number indicator displays the number of records selected, if more than one. </span>
+    >In the drag and drop line, a number indicator displays the number of records selected, if more than one. 
 
 1. (Optional) Click the **More** menu ![More menu](assets/more-menu.png) to the right of the record, then click **Edit thumbnail** to edit the thumbnail. 
-1. Click **Fields** at the top of the table in the Production environment
-
-    Or 
-    
-    <span class="preview">Hover over the primary field header</span>, then select the toggle for the **Thumbnail** field to display it to the left of the primary field. It is deselected by default. 
+1. Hover over the primary field header, then select the toggle for the **Thumbnail** field to display it to the left of the primary field. It is deselected by default. 
 
     For information, see [Add a thumbnail to a record](/help/quicksilver/planning/records/add-thumbnails-to-records.md).
 
-1. <span class="preview">Click **Fields** at the top of the table</span>
-   
-   Or 
-   <span class="preview">Hover over the primary field header, then select the toggle for the **Color** field to display it to the left of the primary field. It is deselected by default. </span>
+1. Hover over the primary field header, then select the toggle for the **Color** field to display it to the left of the primary field. It is deselected by default. 
 
-1. <span class="preview"> (Optional and conditional) If you turned on the **Color** setting, click the color bar to the left of the record's primary field and select a color from the **Swatches** or **Custom** tabs, then click outside the box to close it. The color is applied immediately.</span>
-
-<div class="preview">
+1. (Optional and conditional) If you turned on the **Color** setting, click the color bar to the left of the record's primary field and select a color from the **Swatches** or **Custom** tabs, then click outside the box to close it. The color is applied immediately.
 
 ![Record color coding color picker box](assets/color-picker-for-record-color-coding.png)
 
 For more information, see [Create records](/help/quicksilver/planning/records/create-records.md).
-
-</div>
-
 
 ### Add filters {#add-filters-1}
 
@@ -510,10 +495,10 @@ To add a filter to a table view:
         </tr>
         <tr>
             <td>Multi-select, People</td>
-            <td><p>Has any of</p> or <span class="preview"><p>Is any of</p></span>
+            <td><p>Is any of</p>
             <p>Has all of</p>
             <p>Is exactly</p>
-            <p>Has none of</p> or <span class="preview"><p>Is none of</p></span>
+            <p>Is none of</p>
             <p>Is empty</p>
             <p>Is not empty</p></td>
         </tr>

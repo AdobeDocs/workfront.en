@@ -3,6 +3,7 @@ title: Get Started with the Adobe Workfront Planning Free Trial
 description: Adobe Workfront is offering a 60-day free trial of Adobe Workfront Planning. This trial is your opportunity to see how Planning connects big-picture strategy with the day-to-day work that makes it happen. Planning provides centralized visibility into your marketing lifecycle, enabling better collaboration across teams, real-time tracking of campaigns, and automated workflows. You can create custom workspaces and visualize work with interactive timelines and calendars. With this trial, you will see firsthand how Planning helps align daily work with strategic objectives, streamline execution, and drive measurable results for your organization.
 author: Alina
 feature: Workfront Planning
+recommendations: noDisplay, noCatalog
 role: User, Admin
 exl-id: fcad60b2-05e8-4774-8135-129bc1d3f9ce
 last-update: 2026-04-01T18:03:50.000Z
@@ -249,7 +250,7 @@ You can review sample Planning workspaces and their objects, as well as create y
 1. (Conditional and required) As a Workfront administrator, sign the free trial agreement. 
 
     For information, see the section [Enroll in the Adobe Workfront Planning free trial](#enroll-in-the-adobe-workfront-planning-free-trial) in this article.
-1. (Conditional) After the trial agreement was signed by a Workfront administrator, click the **Main Menu** icon ![](assets/main-menu-shell.png), then click one of the following to access the **Planning** area: 
+1. (Conditional) After the trial agreement was signed by a Workfront administrator, click the **Main Menu** icon ![Main menu](assets/main-menu-shell.png), then click one of the following to access the **Planning** area: 
 
     * **Planning**. The icon displays a **Trial** label next to it. 
     * **Projects**, **Requests**, **Calendars**, then click **Explore campaign calendars**

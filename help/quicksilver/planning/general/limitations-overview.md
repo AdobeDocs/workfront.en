@@ -31,11 +31,9 @@ topic_v2:
 
 # Adobe Workfront Planning object limitations overview
 
-<!--
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases.</span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
 
 {{planning-important-intro}}
 
@@ -63,6 +61,7 @@ The following table shows the limits for how many objects you can create in Work
 | Size of CSV of Excel file you can import to create record types | 5MB |
 | Number of rows you can import in a CSV or Excel file to create record types | 25,000 |
 | Number of columns you can import in a CSV or Excel file to create record types | 500 |
+| Number of rows you can import in a CSV or Excel file using CX Enterprise Coworker to create records | more than 10,000 |
 | Number of formula fields for one record type | 20 |
 | Number of connection fields for one record type | 30 |
 | Number of characters in a formula field expression | 50,000 |
@@ -72,6 +71,9 @@ The following table shows the limits for how many objects you can create in Work
 | Number of hierarchies in a workspace | 5 |
 | Number of records from a parent record type connected to one record from a child record type, inside a hierarchy | 10 |
 | Number of records connected to one record in a multi-select connection type, without a hierarchy configured between the records | 500 |
+|<span class="preview">Number of lookup fields per record type</span>| 40 |
+|<span class="preview">Number of long-text lookup fields per record type</span>| 5 |
+|<span class="preview">Number of characters in the value of a single long-text lookup field cell (in the table view)</span>| 50,000 characters |
 
 *We recommend to not have too many workspaces, as they could become hard to manage and your workflows might be too fragmented.
 

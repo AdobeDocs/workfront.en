@@ -37,7 +37,7 @@ topic_v2:
 ---
 # Create a custom form
 
-{{highlighted-preview}}
+{{preview-fast-release-general}}
 
 <!-- Audited: 6/2025 -->
 
@@ -139,6 +139,11 @@ Custom forms are limited to 500 fields. A counter on the bottom left displays ho
 ### Reuse an existing field or widget already used in another custom form
 
 1. In the upper-left side of the screen, click **Field library**.
+1. Search for the field you want to add to the form.
+
+   >[!TIP]
+   >
+   ><span class="preview">Fields marked as favorites appear in the **Suggested** section at the top of the field library.</span>
 
 1. Drag and drop the desired field or widget onto the canvas. Repeat this step to add any other fields or widgets.
 
@@ -330,6 +335,15 @@ To add a text field:
     <td><ul><li>Descriptive text</li></ul></td>
     </tr>
     <tr>
+     <td>Mark as favorite</td>
+     <td><p><span class="preview">Select this option to have the field appear as a Suggested field when building filters, views, and groupings in lists and reports, and at the top of the field library in the form designer.</span></td>
+     <td><ul>
+     <li>Single line text</li>
+     <li>Paragraph</li>
+     <li>Rich text</li>
+     <li>Descriptive text</li></ul></td>
+    </tr>
+    <tr>
      <td>Active</td>
      <td><p>This option is turned on by default.<p><p>When you set a field as Inactive, it is excluded from reports, filters, and views, and is no longer available in the custom forms field library.</p></td>
      <td><ul>
@@ -483,33 +497,8 @@ To add radio buttons, checkbox groups, and drop-downs:
     </ul></td>
     </tr>
     <tr>
-    <td role="rowheader">Choices </td> 
-    <td> 
-    <p>Select any of the following options:</p> 
-    <ul> 
-    <li><strong>Show Values</strong>: Shows the values of each choice in the field. The label of each choice shows by default.</li>
-   <li><strong>Sort Choices A-Z</strong>: Sorts the choices you add alphabetically in the field.</li>
-    </ul>
-     <p>For each choice you add for the user, click the gear icon <img src="assets/gear-icon-settings.png">, then select one of the following options:</p> 
-    <ul> 
-    <li><strong>Select by Default</strong>: Select the choice by default in the field.</li> 
-    <li> <p><strong>Hide Choice</strong>: Hide the choice in the field. Hidden choices remain accessible in reports.</p> </li> 
-    <li> <p><strong>Remove Choice</strong>: Remove the choice from the field.</p> <p><b>Warning</b>:  If you have current objects using this choice, do not remove it from the field. Removing it will cause historic data to be lost. Instead, select the option to hide it, which prevents users from selecting it in the future.</p> </li> 
-    </ul>   
-    <p><b>Note:</b> There is no limit for how many choices you can select. </p>    
-    </td> 
-    <td><ul>
-    <li>Radio buttons</li>
-    <li>Checkbox group</li>
-    <li>Single-select dropdown</li>
-    <li>Multi-select dropdown</li>
-    </ul>
-    </td>
-     </tr>
-    <tr>
-    <td role="rowheader"><span class="preview">Choices</span></td> 
+    <td role="rowheader">Choices</td> 
     <td>
-    <div class="preview">
     <p>Click <strong>Edit choices</strong> to add or edit choices for the field.</p>
     <p>To add a new choice in the Edit choices dialog:</p>
     <ol>
@@ -526,15 +515,23 @@ To add radio buttons, checkbox groups, and drop-downs:
     <li>Click <strong>Sort Choices A-Z</strong> to sorts the choices alphabetically in the field.</li>
     </ul>
     <p>Click <strong>Save</strong> when you are finished editing choices.</p>
-    </div>
     </td> 
     <td><ul>
-    <li><span class="preview">Radio buttons</span></li>
-    <li><span class="preview">Checkbox group</span></li>
-    <li><span class="preview">Single-select dropdown</span></li>
-    <li><span class="preview">Multi-select dropdown</span></li>
+    <li>Radio buttons</span></li>
+    <li>Checkbox group</span></li>
+    <li>Single-select dropdown</span></li>
+    <li>Multi-select dropdown</span></li>
     </ul>
     </td>
+    </tr>
+    <tr>
+     <td>Mark as favorite</td>
+     <td><span class="preview">Select this option to have the field appear as a Suggested field when building filters, views, and groupings in lists and reports, and at the top of the field library in the form designer.</span></td>
+     <td><ul>
+     <li>Radio buttons</li>
+     <li>Checkbox group</li>
+     <li>Single-select dropdown</li>
+     <li>Multi-select dropdown</li></ul></td>
     </tr> 
     <tr>
      <td>Active</td>
@@ -572,6 +569,37 @@ To add radio buttons, checkbox groups, and drop-downs:
     Or
 
     Click **Save and Close**.
+
+
+<!--
+
+    <tr>
+    <td role="rowheader">Choices </td> 
+    <td> 
+    <p>Select any of the following options:</p> 
+    <ul> 
+    <li><strong>Show Values</strong>: Shows the values of each choice in the field. The label of each choice shows by default.</li>
+   <li><strong>Sort Choices A-Z</strong>: Sorts the choices you add alphabetically in the field.</li>
+    </ul>
+     <p>For each choice you add for the user, click the gear icon <img src="assets/gear-icon-settings.png">, then select one of the following options:</p> 
+    <ul> 
+    <li><strong>Select by Default</strong>: Select the choice by default in the field.</li> 
+    <li> <p><strong>Hide Choice</strong>: Hide the choice in the field. Hidden choices remain accessible in reports.</p> </li> 
+    <li> <p><strong>Remove Choice</strong>: Remove the choice from the field.</p> <p><b>Warning</b>:  If you have current objects using this choice, do not remove it from the field. Removing it will cause historic data to be lost. Instead, select the option to hide it, which prevents users from selecting it in the future.</p> </li> 
+    </ul>   
+    <p><b>Note:</b> There is no limit for how many choices you can select. </p>    
+    </td> 
+    <td><ul>
+    <li>Radio buttons</li>
+    <li>Checkbox group</li>
+    <li>Single-select dropdown</li>
+    <li>Multi-select dropdown</li>
+    </ul>
+    </td>
+    </tr>
+
+-->
+
 
 <!--
 
@@ -747,6 +775,10 @@ To add date fields:
       <td><p>Select this option if you want to show the time of day along with the date in the field.</p></td>
      </tr> 
      <tr>
+      <td>Mark as favorite</td>
+      <td><span class="preview">Select this option to have the field appear as a Suggested field when building filters, views, and groupings in lists and reports, and at the top of the field library in the form designer.</span></td>
+     </tr>
+     <tr>
       <td>Active</td>
       <td><p>This option is turned on by default.<p><p>When you set a field as Inactive, it is excluded from reports, filters, and views, and is no longer available in the custom forms field library.</p></td>
      </tr>
@@ -863,6 +895,10 @@ To add an external lookup:
       <td><p>Select this option to allow the user to select more than one value in the drop-down.</p></td>
      </tr>
      <tr>
+      <td>Mark as favorite</td>
+      <td><span class="preview">Select this option to have the field appear as a Suggested field when building filters, views, and groupings in lists and reports, and at the top of the field library in the form designer.</span></td>
+     </tr>
+     <tr>
       <td>Active</td>
       <td><p>This option is turned on by default.<p><p>When you set a field as Inactive, it is excluded from reports, filters, and views, and is no longer available in the custom forms field library.</p></td>
      </tr>
@@ -964,6 +1000,10 @@ To add an internal lookup:
       <td><p>Select this option to allow the user to select more than one value in the drop-down.</p></td>
      </tr>
      <tr>
+      <td>Mark as favorite</td>
+      <td><span class="preview">Select this option to have the field appear as a Suggested field when building filters, views, and groupings in lists and reports, and at the top of the field library in the form designer.</span></td>
+     </tr>
+     <tr>
       <td>Active</td>
       <td><p>This option is turned on by default.<p><p>When you set a field as Inactive, it is excluded from reports, filters, and views, and is no longer available in the custom forms field library.</p></td>
      </tr>
@@ -1047,7 +1087,11 @@ The Workfront Mobile app
      <tr> 
       <td role="rowheader">Instructions</td> 
       <td> <p>Type any additional information about the widget. When users fill out the custom form, they can hover over the question mark icon to view a tooltip containing the information you type here.</p> </td> 
-     </tr> 
+     </tr>
+     <tr>
+      <td>Mark as favorite</td>
+      <td><span class="preview">Select this option to have the field appear as a Suggested field when building filters, views, and groupings in lists and reports, and at the top of the field library in the form designer.</span></td>
+     </tr>
      <tr>
       <td>Active</td>
       <td><p>This option is turned on by default.<p><p>When you set a field as Inactive, it is excluded from reports, filters, and views, and is no longer available in the custom forms field library.</p></td>
@@ -1211,6 +1255,10 @@ Staffing Plan Resource: Total Estimated Cost, Total Estimated Revenue fields
       <td>
      </tr>
      <tr>
+      <td>Mark as favorite</td>
+      <td><span class="preview">Select this option to have the field appear as a Suggested field when building filters, views, and groupings in lists and reports, and at the top of the field library in the form designer.</span></td>
+     </tr>
+     <tr>
       <td>Active</td>
       <td><p>This option is turned on by default.<p><p>When you set a field as Inactive, it is excluded from reports, filters, and views, and is no longer available in the custom forms field library.</p></td>
      </tr>
@@ -1266,6 +1314,10 @@ Staffing Plan Resource: Total Estimated Cost, Total Estimated Revenue fields
       <td role="rowheader">Instructions</td> 
       <td> <p>Type any additional information about the widget. When users fill out the custom form, they can hover over the question mark icon to view a tooltip containing the information you type here.
     <img src="assets/instructions-form-designer.png"></p> </td> 
+     </tr>
+     <tr>
+      <td>Mark as favorite</td>
+      <td><span class="preview">Select this option to have the field appear as a Suggested field when building filters, views, and groupings in lists and reports, and at the top of the field library in the form designer.</span></td>
      </tr>
      <tr>
       <td>Active</td>
@@ -1362,6 +1414,10 @@ To add a Planning connection field:
       <td role="rowheader">Record type fields</td> 
       <td><p>(Optional) Select up to 7 lookup fields from the connected record type to display in the custom form. The primary field is selected by default and cannot be edited. </p> <p> The connected record's fields that you select display in a table view on the custom form. When the form is attached to a Workfront object, the table view is read-only. </p>  
     <img src="assets/planning-connections-field-with-table-on-form-preview.png"></td> 
+     </tr>
+     <tr>
+      <td>Mark as favorite</td>
+      <td><span class="preview">Select this option to have the field appear as a Suggested field when building filters, views, and groupings in lists and reports, and at the top of the field library in the form designer.</span></td>
      </tr>
      <tr>
       <td>Active</td>

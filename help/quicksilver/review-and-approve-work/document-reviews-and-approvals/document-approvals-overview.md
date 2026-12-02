@@ -30,8 +30,6 @@ topic_v2:
 ---
 # Unified review and approval overview
 
-{{highlighted-preview}}
-
 Unified review and approval brings together Adobe Workfront and Adobe Frame.io into a single, deeply connected experience--closing the gaps between marketing management, creative review, and content delivery. 
 Project coordinators manage work in Workfront while creatives, marketers, and stakeholders review and approve assets in the professional-grade Frame.io viewer, all without moving files between disconnected tools.
 
@@ -80,7 +78,7 @@ Use the Frame.io viewer to review and approve assets. The Frame.io viewer provid
 * Markup and commenting tools
 * Version history and comparison
 * Time-stamped comments for video reviews
-* Mobile access for on-the-go reviews and approvals
+* Mobile access for on-the-go review and approval with the [Frame.io iOS app](https://help.frame.io/en/collections/9679120-ios-app)
 
 For more information, see [Get started with unified review and approval](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md).
 
@@ -106,9 +104,9 @@ Workfront Proofing functionality is not available with this integration.
 
 ## Complete audit trail
 
-<span class="preview">Unified review and approval includes comprehensive audit logging that creates a complete governance trail across Workfront and Frame.io. Change tracking logs capture approval decisions made in the Frame.io viewer and document lifecycle. Each log entry includes source system attribution (Workfront or Frame.io) alongside the standard Workfront audit fields: date and time, log type, user name, action, and object name. Frame.io viewer comments are not included in audit logs.</span>
+Unified review and approval includes comprehensive audit logging that creates a complete governance trail across Workfront and Frame.io. Change tracking logs capture approval decisions made in the Frame.io viewer and document lifecycle. Each log entry includes source system attribution (Workfront or Frame.io) alongside the standard Workfront audit fields: date and time, log type, user name, action, and object name. Frame.io viewer comments are not included in audit logs.
 
-<span class="preview">Change tracking logs appear in Workfront's Setup area and are available for export. For more information, see [View and manage change history](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/view-and-manage-change-history.md).</span>
+Change tracking logs appear in Workfront's Setup area and are available for export. For more information, see [View and manage change history](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/view-and-manage-change-history.md).
 
 ## Powerful project management in Workfront
 
@@ -356,17 +354,11 @@ The Frame.io viewer includes a full set of visual markup tools, including freeha
 
 Comments and annotations remain within the Frame.io viewer so that they retain their full context, including timestamps and visual markups. This may evolve in future releases.
 
-<span class="preview">
-
-In preview, the Comments panel in Workfront displays a message letting you know when new comments are available in Frame.io.</span>
-
-<div class="preview">
+The Comments panel in Workfront displays a message letting you know when new comments are available in Frame.io.
 
 **Who can see the Frame.io comment indicator in Workfront?**
 
 Only users who could already see those comments in Frame.io can see the indicator. If you have a Frame.io Enterprise license, you see it for any comments on the document. If you don't have a Frame.io Enterprise license, you see it only once an approval exists for the document. Approvals make all prior comments on the document visible to you as well.
-
-</div>
 
 **Is it possible to add comments to a downloaded version of an asset (e.g., a PDF)?**
 
@@ -584,6 +576,10 @@ you can work with your Adobe account team to determine the appropriate number of
 Partially. Approval workflows can be tested in a Workfront sandbox environment. However, the Frame.io viewer experience is not available in sandbox. Testing the review surface itself requires a production environment.
 
 To limit exposure during rollout, you can enable unified review and approval for a specific group within your Workfront production environment. This allows you to run a targeted pilot with a smaller set of users before rolling out more broadly.
+
+**Why don't my Adobe cloud storage projects and documents appear in the sandbox after a refresh?**
+
+This is expected behavior. When a sandbox is refreshed from production, no Adobe cloud storage data is copied to the sandbox. Adobe cloud storage projects, their documents, and associated data are not included in the refresh. Legacy Workfront storage projects and documents continue to copy to the sandbox as usual. To test Adobe cloud storage in a sandbox, create new Adobe cloud storage projects and upload documents directly in that environment. For more information, see [Adobe cloud storage overview](/help/quicksilver/review-and-approve-work/esm-overview.md).
 
 <!--
 **How should we test future quarterly releases involving unified review and approval if the Frame.io viewer is not available in sandbox?**

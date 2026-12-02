@@ -1,5 +1,5 @@
 ---
-title: Create Planning Records from Ideation Space Briefs
+title: Create or Edit Planning Records from Ideation Space Briefs
 description: Using the Ideation Space, a new capability from Adobe Workfront Planning, you can turn briefs into Planning records. Exported briefs create new records or update existing ones. This article describes how you can create or edit exiting Planning records using the Ideation space.
 role: User, Admin
 author: Alina
@@ -13,7 +13,7 @@ role_v2:
     internal-label: Admin
 ---
 
-# Create Planning records from Ideation space briefs
+# Create or edit Planning records from Ideation space briefs
 
 <!--
 Will this release JUST to preview? If not - hide the preview portion below
@@ -30,9 +30,33 @@ THIS ARTICLE HAS 2 DRAFTS IN 2 SEPARATE AREAS FROM CLAUDE - THEY WERE CREATED AT
 
 <span class="preview">The information on this page refers to functionality not yet generally available. It is available only as part of the **Ideation space Beta** program. </span>   
 
-<span class="preview">For more information, see [Get started with the Ideation space for Adobe Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).</span>
+<span class="preview">For more information, see [Get started with Ideation space for Adobe Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).</span>
 
-{{planning-important-intro}}
+
+>[!IMPORTANT]
+>
+>The information in this article refers to functionality available only for Workfront customers who also have Adobe Workfront Planning. Your company must purchase an additional Planning package.
+>
+>The functionality described here is not available if your organization purchased Workfront Planning as a standalone product. 
+>
+>For general information about Workfront Planning, see [Get started with Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
+> 
+>
+
+<!--
+Future - when they make it available in Planning: replace the above with this OR ... insert the snippet:
+
+>[!IMPORTANT]
+>
+>The information in this article refers to Adobe Workfront Planning which your organization can purchase either as an Adobe Workfront package or a standalone product. 
+>
+>Not all capabilities included in the Planning package are available to Workfront Planning when it is purchased as a standalone product. 
+>
+>For general information about Workfront Planning, see [Get started with Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
+> 
+>For information about Workfront Planning as a standalone product, see [Get started with Adobe Workfront Planning as a standalone product](/help/quicksilver/planning/planning-sta/planning-sta-overview.md). 
+>
+-->
 
 Using the Ideation Space, a new capability from Adobe Workfront Planning, you can turn briefs into Planning records. Exported briefs create new records or update existing ones.
 
@@ -54,25 +78,41 @@ are there additional license restrictions or packages to be purchased to have ac
 <tbody> 
     <tr> 
 <tr> 
-</tr>   
+</tr> 
+<tr> 
+   <td role="rowheader"><p>Cloud provider requirements</p></td> 
+   <td><p>Amazon Web Services (AWS)</p>
+   <p><b>NOTE:</b></p>
+   <p>We do not support any other cloud providers.</p>
+   </td> 
+  </tr>
 <tr> 
    <td role="rowheader"><p>Adobe Workfront package</p></td> 
    <td> 
 <ul> 
-<li><p>Any Workfront or Workflow with a Planning package</p></li>
+<li><p>Any Workflow with a Planning package</p></li>
+<!--
+Add this at GA - not available in beta:
 Or
-<li><p>Any Planning package when purchased as a standalone product</p></li></ul>
+<li><p>Any Planning package when purchased as a standalone product</p></li>
+-->
+</ul>
    </td> 
-    <!--
-    <tr> 
-    <td role="rowheader"><p>Additional products</p></td> 
-    <td><ul>
-    <li><p>Adobe GenStudio for Performance Marketing</p></li>
-    <li><p>Adobe Customer Journey Analytics</p></li>
-    </ul>
-    </td> 
-    </tr> 
-    -->
+<!--
+<tr> 
+<td role="rowheader"><p>Additional products</p></td> 
+<td><ul>
+<li><p>Adobe GenStudio for Performance Marketing</p></li>
+<li><p>Adobe Customer Journey Analytics</p></li>
+</ul>
+</td> 
+</tr> 
+-->
+<tr> 
+   <td role="rowheader"><p>System requirements</p></td> 
+   <td><p>Coworker & MCP preferences settings in your System Preferences in the Setup area must be turned on</p>
+   </td> 
+  </tr> 
   <tr> 
    <td role="rowheader"><p>Adobe Workflow license</p></td> 
    <td><p>Standard</p>
@@ -82,20 +122,24 @@ Or
    <td role="rowheader"><p>Adobe Planning license</p></td> 
    <td><p>Standard</p>
    </td> 
-  </tr> 
+  </tr>  
 <tr> 
    <td role="rowheader"><p>Access level configuration</p></td> 
    <td> 
    <ul>
-   <li><p>You must add both a Workflow and a Planning license type to the access level when you have both a Workflow and a Planning package</p>   </li>
+   <li><p>You must add both a Workflow and a Planning license type to the access level <!--when you have both a Workflow and a Planning package--></p>   </li>
    <li><p>The Disable Ideation space setting in your access level must be deselected</p></li>
+   <li><p>The Disable the CX Coworker panel in Workfront setting in your access level must be deselected</p></li></ul>
 </td> 
   </tr>  
    <tr> 
    <td role="rowheader"><p>Object permissions</p></td> 
    <td> <p>Contribute or higher permissions to the workspace and record type where you want to add records </p>
       <p>System Administrators have permissions to all workspaces, including the ones they did not create</p>
-      <p>View permissions to Workfront objects to add them to briefs <!--not sure if this is available--></p>
+      <!--
+      not available right now:
+      <p>View permissions to Workfront objects to add them to briefs </p>
+      -->
       <p>Editor permissions on the Ideation space to create briefs</p>
    </td> 
   </tr>  
@@ -114,15 +158,17 @@ Or
 
 For more information about Workfront access requirements, see [Access requirements in Workfront documentation](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
-+++   
++++  
 
-## Considerations about using the Ideation space to create records
+## Considerations about using the Ideation space to create or edit Planning records
 
-* You can only launch the Ideation space from Workfront Planning or from the Main Menu of Workfront, as you create or edit records. The Ideation space does not exist outside of Workfront. 
-* To access the Ideation space, you must have a workspace and a record type in Workfront Planning.
+* You must launch the Ideation space from Workfront Planning to be able to create or edit a Planning record. Accessing the ideation space from the Workfront Main menu does not connect an ideation brief to a Planning record. 
+* When you launch Ideation space from a record, Workfront uses the record's structure and information to create and update the brief's fields. 
+* To use the Ideation space to create or edit records, you must have a workspace and a record type in Workfront Planning.
 * New records always start with placeholder content, regardless of how you create them. 
-* When you delete a Planning record linked to an Ideation brief, the brief remains in the Ideation space, and its associated canvas in the Ideation space is not deleted.
-* Synchronization of information happens only from the Ideation space to Workfront Planning. There is no reverse or automatic sync from a Planning record to the Ideation space brief. 
+* When you delete a Planning record linked to an Ideation brief, the brief remains in the Ideation space, and its associated space is not deleted.
+* Synchronization happens only from Ideation space to Workfront Planning. There is no reverse or automatic sync from a Planning record to an Ideation brief.
+* Exporting to Workfront Planning overwrites all existing field data in the connected Planning record.
 * The following scenarios exist when fields are created, edited or removed in Workfront Planning: 
 
     * New fields created on records linked to Ideation briefs are added daily to the brief. New fields appear empty in the Ideation brief. 
@@ -130,7 +176,7 @@ For more information about Workfront access requirements, see [Access requiremen
     * Renamed fields update their names in the brief. 
 * You can add documents as cards in the Ideation space. This also includes images.
 
-    The following file types are supported: PDF, Excel, CSV, PNG (and other image formats), Word, PowerPoint. Videos are not supported. 
+    You can add the following file types: PDF, Excel, CSV, PNG (and other image formats), Word, PowerPoint. Videos are not supported. 
 
     All uploaded documents are converted to PDF on the backend for processing.
 * You can drag and drop records directly from Workfront Planning onto the space, and they appear the same way as manually uploaded files.
@@ -141,8 +187,8 @@ For more information about Workfront access requirements, see [Access requiremen
 1. Click the card for a record type you can add records to. 
 1. Do one of the following to create a record:
 
-    * From any view of the record type page, click **New record** in the upper-right corner of the page and in the **Choose a way to add your records** box, click **Open the Ideation space**, then click **Continue**. 
-    * Scroll to the bottom of the record table and click **New row**, then click **Open the Ideation space**.
+    * From any view of the record type page, click **New record** in the upper-right corner of the page and in the **Choose a way to add your records** box, click **Start Ideation space**, then click **Continue**. 
+    * Scroll to the bottom of the record table and click **New row**, then click **Start Ideation space**.
 
         >[!TIP]
         >
@@ -150,54 +196,60 @@ For more information about Workfront access requirements, see [Access requiremen
 
     ![New record box with Open Ideation space button](assets/new-record-creation-picker-with-ideation.png)
 
-    The Ideation space opens in a new tab with an empty prompt. 
+    >[!TIP]
+    >
+    >You can also access Ideation space to create records from the Workfront Main Menu. For information, see [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).
 
-    The record is created immediately with placeholder text.
 
-1. (Optional) Click **Use existing brief** in the prompt box to browse and add an existing document which the Ideation space will use to create the brief and the future record. <!--CORRECT THIS PART: this is possible ONLY when you launch Ideation from the Main Menu, not from a record-->
+1. Read the beta agreement and click **Agree**. You must sign the agreement to use Ideation space. 
 
-    ![Empty ideation brief prompt](assets/empty-ideation-prompt.png)
+    The following things occur: 
 
-1. (Optional) Click the **Open previous canvases** <!--accurate??--> icon ![Open existing briefs icon](assets/open-existing-briefs-icon.png) in the upper-right corner of the prompt box, to open existing briefs
+    * The Ideation space canvas opens in a new tab.
 
-1. In the **What are you working on?** prompt box, describe what kind of record you want to create.
+    * Coworker opens in the right panel. 
+
+    * The record is created immediately with a placeholder name. 
+
+    * The ideation brief is created with a placeholder name. The ideation brief fields are the same as the fields of the record type you started from. 
+
+    <!--
+    1. (Optional) Click the **Open previous canvases** icon ![Open existing briefs icon](assets/open-existing-briefs-icon.png) in the upper-right corner of the prompt box, to open existing briefs
+    -->
+
+1. (Optional) Click the **Home** icon ![Ideation space Home icon](assets/ideation-space-home-icon.png) in the upper-left corner of the canvas to open the **Ideation space Home** area and access another canvas. 
+1. (Optional) Hover over the **Workfront Planning** tag in the upper-right corner of the Ideation space canvas to view the name of the record type, the workspace you are creating a record for, and the version number of the brief you are creating. 
+
+    ![Workfront Planning workspace and record type info tag inside canvas](assets/workfront-planning-with-ercord-type-and-workspace-name-tag-inside-canvas.png)
+
+1. Add a prompt in the **Coworker** dialog box, then press Enter. 
 
     The more details you share, the more useful the information provided by the ideation space will be. For example, type a description of the campaign you're planning: "back to school campaign for a marketing agency". 
 
-1. Click **Start ideating**.
+1. Continue creating the ideation brief as described in the article [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).
 
-    The Ideation space works through the following steps while it builds your idea: <!--check some of these in the UI - there might have been UI text changes-->
+    <!--
+    1. Click **Start ideating**.
+        The Ideation space works through the following steps while it builds your idea: 
+        1. Understand your goal and context
+        2. Review your space and selected materials
+        3. Gather evidence from documents, web, and data
+        4. Synthesize findings into a research summary
+        5. Create and refine cards with citations
+        During this process you'll see the Ideation space actively searching connected Workfront Planning data or information available on the web.
+        For example, it might search for existing programs, products, personas, or regions, as well as for similar concepts available online. 
+        When the ideation completes, the following things are added to the Ideation space:  
+        * A summary of the AI findings which is linked to several cards with detailed information about things to consider. The details cards display in a new section. A connector indicates which card section belongs to which summary.  
+        * A **Brief** file in the lower-left corner of the ideation space. The brief is a draft of the future record and it displays as a record's Details page. 
+        ![Ideation card with branches](assets/ideation-card-with-branched-off-additional-cards.png)      
+    1. Continue to add information to the ideation space to complete creating your brief. 
+    -->
 
-    1. Understand your goal and context
-    2. Review your space and selected materials
-    3. Gather evidence from documents, web, and data
-    4. Synthesize findings into a research summary
-    5. Create and refine cards with citations
-
-    During this process you'll see the Ideation space actively searching connected Workfront Planning data or information available on the web.
-    
-    For example, it might search for existing programs, products, personas, or regions, as well as for similar concepts available online. <!--check on this with Et-->    
-
-    When the ideation completes, the following things are added to the Ideation space: 
-    
-    * A summary of the AI findings which is linked to several cards with detailed information about things to consider. The details cards display in a new section. A connector indicates which card section belongs to which summary.  
-
-    * A **Brief** file in the lower-left corner of the ideation space. The brief is a draft of the future record and it displays as a record's Details page. 
-
-    ![Ideation card with branches](assets/ideation-card-with-branched-off-additional-cards.png)      
-
-1. Continue to add information to the ideation space to complete creating your brief. 
-
-1. (Conditional) When the brief is completed, click the preview image in the lower-left corner, then click one of the following: 
-
-    * **Export to file** to create a file
-    * **Export to Workfront Planning** to create a Planning record 
-
-    For information about adding items to the brief and exporting it, see [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md). 
+1. (Conditional) When the brief is completed, click the preview image in the lower-left corner, then click **Export to Workfront Planning** to create a Planning record.  
 
     This finishes creating the record with the additional information and it adds it to the record type you originally selected.
 
-## Edit existing records in Ideation space
+## Edit existing records using the Ideation space
 
 You can open the Ideation space from existing records to update them. 
 
@@ -205,27 +257,25 @@ You cannot bulk-edit records in the Ideation space.
 
 1. Go to an existing record in Workfront Planning and open its details page. 
 
-1. Click **Open in Ideation space**. This opens the Ideation space in a new tab.
+1. Click **Open in Ideation space** in the upper-right corner of the details page. This opens the Ideation space in a new tab.
 
     If an ideation for the record already exists, it opens that space.
     
     If no ideation exists, it creates an ideation space and a brief. 
 
+    The ideation brief contains the same fields as the record you started from. The field values are populated from the record into the brief.
+
     >[!TIP]
     >
-    >Bulk-editing records using the Ideation space is not available.
+    >You cannot bulk-edit records using the Ideation space. 
+
+1. Continue editing the brief as described in the section [Create records using the ideation space](#create-records-using-the-ideation-space) in this article. 
 
     <!-- 
     I don't think these steps are still valid but the environment was not available to test: 
     - If a record is already linked to a Catalyze canvas, a link appears beneath the record title; clicking it opens the associated canvas.
     - If a linked canvas hasn't been exported/pushed back yet, the record shows a placeholder message ("This record has active Canvas...") even if the canvas itself has a real name in Catalyze.
     -->
-
-1. Continue editing the brief as described in the section [Create records using the ideation space](#create-records-using-the-ideation-space) in this article. 
-
-
-
-
 
 
 <!--

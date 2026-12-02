@@ -33,6 +33,7 @@ topic_v2:
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md).</span>
 
+
 {{planning-important-intro}}
 
 You can enable cross-workspace capabilities for a record type in Adobe Workfront Planning. A cross-workspace record type can be referenced or accessible from more than one workspace. 
@@ -121,6 +122,7 @@ The record type configured to be global has the following properties:
     * Make it connectable from other workspaces
     * Create and manage request forms
     * Create and manage automations
+    * Create and manage business rules
 
 * The following records display in the Primary workspace of a global record type:
 
@@ -128,7 +130,7 @@ The record type configured to be global has the following properties:
     * Records added from global record types in the secondary workspaces where they were added 
         
         The records that you add from a secondary workspace roll up and display in the primary workspace. All members of the original primary workspace gain View permissions to them and the records are visible to them only from the Primary workspace, even when they do not have permissions to the secondary workspace.
-* The following scenarios exist for what kind of permissions you have to the records displayed in the primary workspace, depending on where they were added from: 
+* The following scenarios exist for the kind of permissions you have to the records displayed in the primary workspace, depending on where they were added from: 
 
     * You have the same permissions to the records created in the Primary workspace as you have to the workspace and to the original global record type. 
     * You have the same permissions to the records created in a secondary workspace as you have to the secondary workspace and to the global record type in that space. 
@@ -151,7 +153,9 @@ The record type configured to be global has the following properties:
     
     The settings of the fields created in the original workspace are read-only in the secondary workspaces for all members, regardless of their permissions on the secondary workspace. 
     
-    Secondary workspace managers cannot modify the field settings for fields configured in the original workspace. Only yhe workspace managers of the original workspace can modify field settings in the original workspace.  
+    Secondary workspace managers cannot modify the field settings for fields configured in the original workspace. Only the workspace managers of the original workspace can modify field settings in the original workspace.  
+
+    <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>--> 
 
 ### Considerations about global record types in a secondary workspace
 
@@ -163,7 +167,7 @@ The record type configured to be global has the following properties:
 
     * Delete it. 
 
-        Deleting the record type from a secondary workspace only removes it from the secondary workspace. The records and fields added to it from the secondary workspace are also deleted from the secondary space. The records added in the secondary space remain in the primary workspace. This does not delete the record type from its original workspace or from any other secondary workspaces where it has been added. 
+        Deleting the record type from a secondary workspace only removes it from the secondary workspace. The records added to it from the secondary workspace are also deleted from the secondary space. The records added in the secondary space remain in the primary workspace. This does not delete the record type from its original workspace or from any other secondary workspaces where it has been added. 
 
         For more information, see [Delete record types](/help/quicksilver/planning/architecture/delete-record-types.md).
 
@@ -179,16 +183,30 @@ The record type configured to be global has the following properties:
         
         For information, see [Share views](/help/quicksilver/planning/access/share-views.md).
 
+    <div class="preview">
 
-<!--
-when they will be able to add fields to the secondary space, this bullet will need this extra information: 
-After adding fields to the global record type in the secondary workspace, shared views might not open for other users in workspaces. The fields exist only in the secondary workspace and they would not be visible in any other workspace. Only fields created in the primary workspace are visible in all secondary workspaces where there the record type is added.
--->
+    * Create and manage business rules
+
+        Business rules added to a record type in the secondary workspace apply only to records in this workspace. 
+    
+    </div>
+
+    <!--
+    move the second div below this bullet at release: 
+    * Add new fields
+
+        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
+
+        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
+        
+        Only fields created in the primary workspace are visible in other workspaces. 
+    -->
+
+
         
 <!--
 These two capabilities will come later - and edit some of the bullets below after these capabilities are released:
-* Add new fields
-    Fields added to a global record from a secondary workspace are visible only from the secondary workspace. 
+ 
 * Add request forms to it
 * Add automations to it
 -->
@@ -201,8 +219,8 @@ These two capabilities will come later - and edit some of the bullets below afte
     * Create and manage automations
     * Create and manage request forms
        
-        <span class="preview">You can create records for a secondary record type using a request form from the secondary record type page or by specifically indicating which workspace the record should be saved to when filling out a request form created for the primary global record type and updating the Workspace field. 
-        For information, see [Submit Adobe Workfront Planning requests to create records](/help/quicksilver/planning/requests/submit-requests.md).</span>
+        You can create records for a secondary record type using a request form from the secondary record type page or by specifically indicating which workspace the record should be saved to when filling out a request form created for the primary global record type and updating the Workspace field. 
+        For information, see [Submit Adobe Workfront Planning requests to create records](/help/quicksilver/planning/requests/submit-requests.md).
        
 
 * Records added in a secondary workspace are visible from the following workspaces, when you have View or higher permissions to these workspaces: 
@@ -221,7 +239,15 @@ These two capabilities will come later - and edit some of the bullets below afte
 
 ### Access to the connections of a global record type
 
-Record types connected to the global record type in the original workspace become visible from other workspaces where the global record type is added and they are available for connections from the secondary workspaces where the global record type is added. 
+* Record types connected to the global record type in the original workspace become visible from other workspaces where the global record type is added and they are available for connections from the secondary workspaces where the global record type is added. 
+
+<div class="preview">
+
+* When two connected global record types are added to a secondary workspace, you can turn off cross-workspace connectivity and still link records locally. 
+
+    Each secondary record type displays only its own records for both record types and can connect them to each other. Records from the global workspace and other secondary workspaces are no longer shown.
+
+</div> 
 
 ### API access of a global record type
 

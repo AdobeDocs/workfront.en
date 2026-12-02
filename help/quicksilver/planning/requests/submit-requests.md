@@ -128,7 +128,7 @@ The following must be in place before you can submit a request to a Workfront Pl
 
 ## Considerations about submitting requests to Workfront Planning
 
-* you can edit a submitted request only before a record is created from it. After the record is created, you can no longer edit the submitted request.
+* You can edit a submitted request only before a record is created from it. After the record is created, you can no longer edit the submitted request.
 * Each submitted request creates a record for the record type associated with the form you use, if the form is not associated with an approval, or if the approval has been granted by all approvers.
 * Records created by submitting request forms are identical to records added through any other method in Workfront Planning. 
 
@@ -152,31 +152,25 @@ The following must be in place before you can submit a request to a Workfront Pl
 
 * When you submit a request form to create records from a global record type, the new records are saved either in the primary or the secondary record type, depending on where you submit them from.
 
-   Depending on which environment you use to submit requests and create records, the following scenarios exist when you submit forms for request forms associated with global record types: 
+   <!--
+   Depending on which environment you use to submit requests and create records,
+   -->
+   The following scenarios exist when you submit forms for request forms associated with global record types: 
+
+   * When you submit a request form from a secondary global record type's page, the record displays in the secondary record type page. Users will also see the new record on the primary record type's page, if they have access to view the secondary workspace. 
+   * When you submit a request form from the primary record type page or using any other method described in this article, the records display in the primary record type page.
+   * If the **Workspace** field is available in the request form and the user manually chooses a specific workspace to add the record to, the record is saved in that space, regardless of whether the form was selected from the primary or the secondary record type pages.
   
+  <!--
    * In the Production environment:
-   
-      * If you submit a request form associated with a global record type using any method described in this article, the records display in the primary record type's page. 
+        * If you submit a request form associated with a global record type using any method described in this article, the records display in the primary record type's page. 
+   -->
 
-   * <span class="preview"> In the Preview environment, the following scenarios exist: </span>
-   
-      <div class="preview">
-
-      * When you submit a request form from a secondary global record type's page, the record displays in the secondary record type page. Users will also see the new record on the primary record type's page, if they have access to view the secondary workspace. 
-      * When you submit a request form from the primary record type page or using any other method described in this article, the records display in the primary record type page.
-      * If the **Workspace** field is available in the request form and the user manually chooses a specific workspace to add the record to, the record is saved in that space, regardless of whether the form was selected from the primary or the secondary record type pages.
-
-      </div>
- 
    For more information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md). 
-
-<div class="preview">
 
 * You can share a request with others after it's been submitted. 
 
    For information, see [Share Planning requests](/help/quicksilver/planning/requests/share-requests.md).
-
-</div>
 
 
 <!--
@@ -216,7 +210,28 @@ Not sure how to change the request status, but dev also said: Changing the names
    >The **Name** field is unique to your organization and it might display a different label in your Workfront instance. The field is the primary field of the record. 
 
 1. Update the remaining fields in the request form. Fields with a red asterisk are required. 
-1. (Conditional) If your organization allows **Form Fill** powered by AI, you can upload documents as prompts. AI uses these documents to fill in the form, and you can accept or reject the AI suggestions before you submit the request.
+
+   >[!TIP]
+   >
+   >The values for dependent connected record fields are limited by the dependency rules between the records. For more information, see [Manage dependent connections](/help/quicksilver/planning/architecture/manage-dependent-connections.md). 
+   >
+   ><span class="preview">When there is a conflict in the selected values of a dependent field on the request form, you must resolve the conflict before you can save the form.</span>
+   
+1. (Optional and conditional) Click **Fill form** to attach a file and have AI fill out the form for you with information inside the file. <!--Workfront fills in the fields on the form based on information from previous requests.-->
+
+      >[!TIP]
+      >
+      >* Your organization must allow **AI Form Fill** in the System Preferences area, to be able to use the Fill form capability. 
+      >
+      >     For instructions, see [Use Form Fill powered by AI to fill in a request using prompts or documents](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+      >
+      >* <span class="preview">If the workspace manager added a default prompt to the request form, AI fills the form with information based on the rules established in the default prompt. 
+      >
+      >     For more information, see [Create and manage a request form in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md). 
+
+
+
+1. (Conditional) If your organization allows **AI Form Fill**, you can upload documents as prompts. AI uses these documents to fill in the form, and you can accept or reject the AI suggestions before you submit the request.
 
 
    For instructions, see [Use Form Fill powered by AI to fill in a request using prompts or documents](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
@@ -275,6 +290,7 @@ Not sure how to change the request status, but dev also said: Changing the names
    >* Editing a request is possible only when a record has not been created yet and the request is awaiting approval. 
    >* Some fields are read-only and you cannot edit them. 
    >* You can no longer edit a request after a record has been created from it. 
+   >* <span class="preview">When there is a conflict in the selected values of a dependent field on the request, you must resolve the conflict before you can save the request.</span>
    
 1. (Optional) After editing the request, click **Submit changes**.
 1. (Conditional) If the request form is not associated with an approval, or if the request has been approved, click the name of the request, then click the name of the record in the **Created object** field. 
@@ -335,7 +351,15 @@ You can submit a request when you add new records from a record type page.
    The request form opens. 
 1. Start entering all the information in all the available fields
 
-   Or click **Fill form** to have AI fill out the form for you. 
+   Or click **Fill form** to have AI fill out the form for you. Workfront fills in the fields on the form based on information from previous requests. 
+
+      >[!TIP]
+      >
+      >If your organization allows **AI Form Fill** in the System Preferences area, you can upload documents as prompts. AI uses these documents to fill in the form, and you can accept or reject the AI suggestions before you submit the request.
+      >
+      >For instructions, see [Use Form Fill powered by AI to fill in a request using prompts or documents](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+
+
 1. Click **Submit request**.
 
    The request is submitted. 

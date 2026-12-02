@@ -47,6 +47,7 @@ Do we need this for FORMULAS: when we release permissions to RECORDS and we rele
 
 # Create fields
 
+
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
@@ -177,6 +178,14 @@ Old:
 </table>
 -->
 
+
+## Considerations about record fields
+
+* You can create fields only from the table view. 
+* In the Production environment, newly added fields are added and are visible from all table views.
+    
+    <span class="preview">In the Preview environment, newly added fields are added as hidden fields in all table views that contain them. The new fields are visible in the view you use to add them. </span>
+
 ## Create fields by connecting record types 
 
 You can create linked record fields when you add a new connection between two record types, or a record type and an object types from other applications. 
@@ -233,6 +242,13 @@ For information, see [Import fields from Workfront](/help/quicksilver/planning/f
 1. Click the workspace whose records you want to create fields for.
 
     The workspace opens and the record types display. 
+
+    >[!TIP]
+    >
+    >You cannot create fields for global record types in their secondary workspaces <!--in the Production environment-->. 
+    >
+    ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
 
 1. Click the card of a record type. 
 
@@ -303,15 +319,10 @@ For information, see [Import fields from Workfront](/help/quicksilver/planning/f
 1. (Optional and conditional) After you add a field, hover over the field name in the table view column header and click the **More** drop-down menu, then **Delete** to delete the field. 
 
     For information, see [Delete fields](/help/quicksilver/planning/fields/delete-fields.md). 
-<!--
-1. <span class="preview">(Optional and conditional) After you add a field, hover over the field name in the table view column header and click the **More** drop-down menu, then **Share field** to share the field. </span>
 
-    </span>For information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). </span>
---> 
+1. (Optional and conditional) After you add a field, hover over the field name in the table view column header and click the **More** drop-down menu, then **Share field** to share the field.
 
-1. <span class="preview">(Optional and conditional) After you add a field, hover over the field name in the table view column header and click the **More** drop-down menu, then **Share field** to share the field. </span>
-
-    </span>For information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). </span>
+    For information, see [Share fields](/help/quicksilver/planning/access/share-fields.md).
 
 ### Single-line text {#single-line-text}
 
@@ -324,6 +335,10 @@ Single-line text fields capture limited alphanumeric information. For example,  
 1. Add the following information in the **New field** tab:
      * **Name**: The name of the field, as it will appear in a table or the Details page of the record. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
      * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column header in a table, or  when you click the information icon next to the field name in the record's details page.
+     
+    <!--
+    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
+    -->
 1. Click **Create**. 
 
     The new single-line field is added as a column to the record type, and its values can be associated with records. 
@@ -506,6 +521,9 @@ Number field types capture information in a number format.
 
     * **Name**: The name of the field, as it will appear in a table or the record page. 
     * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page. 
+    <!--
+    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
+    -->
     * **Precision**: The number of decimal places that you want to record for the field. You can display up to 6 decimal places.
     * **Allow negative numbers**: Select this option if you want to allow negative numbers in this field. This option is unselected by default. 
     

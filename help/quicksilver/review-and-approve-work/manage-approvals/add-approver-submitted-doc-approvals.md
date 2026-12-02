@@ -51,7 +51,7 @@ You can add additional approvers to a document approval directly from the Home a
   <tr> 
    <td role="rowheader">Adobe Workfront license</td> 
    <td> 
-   <p>Contributor or higher</p> 
+   <p>Light or higher</p> 
    <p>Review or higher</p> </td> 
   </tr> 
   <tr> 

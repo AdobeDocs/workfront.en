@@ -19,11 +19,11 @@ role_v2:
 ---
 # AI Collaborators
 
-{{preview-fast-release-general}}
-
 AI Collaborators are AI agents that you can assign to tasks the same way you'd assign a person. You can fit AI Collaborators into your existing workflows, freeing up your team to focus on what matters most. 
 
-Available AI Collaborator types include AI Reviwers and Work Agents.<!--<span class="preview">and Project Coordinators.</span>-->
+Available AI Collaborator types include AI Reviewer, Work Agents, and Project Coordinators.
+
+For Work Agents, you can connect an agent from a supported external platform, a prebuilt AI Collaborator, such as the Intake Coordinator, or, if your organization has Adobe CX Coworker enabled, the CX Enterprise Coworker collaborator. The Adobe Native option does not require external-platform credentials. For a list of the options, see [Configure prebuilt AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md).
 
 ## AI Collaborators at work
 

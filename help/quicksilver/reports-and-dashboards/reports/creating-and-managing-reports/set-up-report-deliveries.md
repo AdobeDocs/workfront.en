@@ -31,8 +31,6 @@ topic_v2:
 ---
 # Report delivery overview
 
-{{highlighted-preview}}
-
 <!-- Audited: 11/2024 -->
 
 <!--
@@ -173,6 +171,7 @@ The timestamp includes:
 * Time
 * Time zone when the report was sent
 
+<!--
 ### Branding {#branding}
 
 If your Workfront administrator has added customized branding to your Workfront instance, the reports sent in .pdf format also include your personalized logo.
@@ -180,6 +179,7 @@ If your Workfront administrator has added customized branding to your Workfront 
 Reports sent in all other formats cannot be personalized with your logo.
 
 For more information about branding your Workfront instance, see the article [Brand your Adobe Workfront instance](../../../administration-and-setup/customize-workfront/brand-workfront/brand-your-workfront-instance.md).
+-->
 
 ### Formatting {#formatting}
 
@@ -198,17 +198,13 @@ When you send a report from Workfront to PDF or Excel format, any working links 
 
 The name of the report in the email message is also a link.
 
-<div class="preview">
-
 ### Report expiration notices {#report-expiration-notices}
 
-In Preview, delivered report emails include the report's expiration date.
+Delivered report emails include the report's expiration date.
 
 If the delivery repeats daily, the email includes an expiration warning on every delivery once the expiration date is within 45 days.
 
 If the delivery repeats weekly or monthly, the email includes an expiration warning during the last four scheduled deliveries before the expiration date.
-
-</div>
 
 ## Report on scheduled reports
 

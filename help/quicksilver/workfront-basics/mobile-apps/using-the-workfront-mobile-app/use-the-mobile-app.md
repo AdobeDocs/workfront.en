@@ -20,6 +20,8 @@ role_v2:
 ---
 # Use the [!DNL Adobe Workfront] mobile app: article index
 
+{{mobile-maintenance-mode}}
+
 <!-- Audited: 2/2024 -->
 
 Accelerate engagement and streamline work for teams and individuals in your organization through [!DNL Adobe Workfront's] mobile app, available on any iOS or Android device. With the app, you can:
@@ -65,5 +67,4 @@ For more information on the [!DNL Adobe Workfront] mobile app, review the follow
 * [Share and download proofs in the [!DNL Adobe Workfront] mobile app](../../../workfront-basics/mobile-apps/using-the-workfront-mobile-app/share-proofs-mobile.md)
 * [Approvals in the [!DNL Adobe Workfront] mobile app](../../../workfront-basics/mobile-apps/using-the-workfront-mobile-app/approvals-in-mobile-app.md)
 * [[!DNL Adobe Workfront] for [!DNL Mobile Device Management] (MDM)](../../../workfront-basics/mobile-apps/using-the-workfront-mobile-app/wf-mdm.md)
-* [Configure [!DNL Adobe Workfront] for [!DNL MobileIron]](../../../workfront-basics/mobile-apps/using-the-workfront-mobile-app/wf-mobileiron-configs.md)
 

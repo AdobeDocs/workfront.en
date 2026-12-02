@@ -30,15 +30,14 @@ topic_v2:
 ---
 # Grant users administrative access to certain areas
 
-{{preview-fast-release-general}}
-
 <!--Linked in several places, do not rename or change URL.-->
 
 As an Adobe Workfront administrator, you can use an access level to grant users with a Standard or Plan license administrative access to certain areas of the system.
 
 >[!NOTE]
 >
->This is different from giving a user full administrative access to Workfront, which is explained in [Grant a user full administrative access](../../../administration-and-setup/add-users/configure-and-grant-access/grant-a-user-full-administrative-access.md).​
+>This is different from giving a user full administrative access to Workfront. Granting a user Administrator access is done through the Adobe Admin Console. For instructions on granting full administrator access in the Adobe Admin Console, see the section [Create system administrators in Workfront with the Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md#create-system-administrators-in-workfront-with-the-adobe-admin-console). in the article Manage users in the Adobe Admin Console..
+
 
 ## Access requirements
 
@@ -91,9 +90,9 @@ For more detail about the information in this table, see [Access requirements in
       <td><p>Create and manage approval processes for use throughout the system and for specific groups.</p><p>Without this access, users can create only ad-hoc approval processes on items they have access to manage.</p></td> 
      </tr> 
      <tr> 
-      <td role="rowheader"><span class="preview">Change history</span></td> 
-      <td><p><span class="preview">View the Workfront change history logs in Setup > Change Tracking > Change History List.</span></p>
-      <p><span class="preview">Without this access, users do not have this option in the Setup area.</span></p></td> 
+      <td role="rowheader">Change history</td> 
+      <td><p>View the Workfront change history logs in Setup > Change Tracking > Change History List.</p>
+      <p>Without this access, users do not have this option in the Setup area.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Companies</td> 

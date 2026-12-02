@@ -27,7 +27,7 @@ topic_v2:
 
 >[!IMPORTANT]
 >
->* Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. For information on Coworker, see [CX Enterprise Coworker overview](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>* Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 >* The Project Health feature is currently only available for users participating in the beta stage.
 
 Adobe Workfront's Project Health feature utilizes the power of AI Assistant to instantly give you an assessment of how your projects are performing, what areas need your attention, and how to avoid issues that can cost you time and money.  
@@ -89,9 +89,6 @@ Your organization must have AI Assistant enabled to be able to use Project Healt
 
 To enable AI Assistant and Project Health for your organization, all of the following must apply: 
 
-<!--Remove me October 2026-->
-
-* Your organization must have migrated to the Adobe Identity Management System (IMS). 
 * Your organization must have a Workfront or Workflow Select, Prime, or Ultimate package.
 * The Adobe Unified Experience must be enabled. 
 * Adobe must have a signed Adobe Gen AI agreement on file.
