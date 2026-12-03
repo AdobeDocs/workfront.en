@@ -58,6 +58,8 @@ Custom applications must be created separately before they become available as p
 
 For more information, see [Customize pinned pages using a layout template](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-pinned-pages.md) and [Create custom applications for Workfront with Adobe App Builder](/help/quicksilver/app-builder/app-builder.md).
 
+<!--
+
 ## Control MCP tools access by access level
 
 >[!NOTE]
@@ -87,6 +89,8 @@ You can now share companies in Adobe Workfront, the same way you share other obj
 Administrators can control who can share companies by enabling the Share option for companies in an access level.
 
 For more information, see [Share a company](/help/quicksilver/workfront-basics/grant-and-request-access-to-objects/share-a-company.md) and [Grant access to companies](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-companies.md).
+
+-->
 
 ## Custom quarters changes
 

@@ -12,6 +12,8 @@ This page describes Project enhancements made with the First Quarter 2027 releas
 
 For a list of all changes available at this point in the First Quarter 2027 release cycle, see [First Quarter 2027 release overview](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
 
+<!--
+
 ## Project hierarchy now available
 
 >[!NOTE]
@@ -22,7 +24,7 @@ For a list of all changes available at this point in the First Quarter 2027 rele
 
 To make it easier to see the relationships between your portfolios, programs, projects, associated projects, and tasks, we've introduced project hierarchy. In the new Hierarchy area of a project, program, or portfolio, you can see a collapsible list of all associated projects, tasks, and issues (and programs, in a portfolio). You can filter, sort, or apply a view to the list; add or remove columns for object properties or KPIs; view time-phased KPIs for each object; and edit objects inline.
 
-<!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see [View project hierarchy]()." Add the article path before publishing. -->
+For more information, see [View project hierarchy]().
 
 ## Associate projects with a parent project
 
@@ -44,6 +46,8 @@ On the Associated projects page of a parent project, you can:
 You can have up to three layers of associated projects, and each associated project can have only one parent project.
 
 For more information, see [Associated projects](/help/quicksilver/manage-work/projects/manage-projects/associated-projects.md).
+
+-->
 
 ## Resolve comment threads
 
