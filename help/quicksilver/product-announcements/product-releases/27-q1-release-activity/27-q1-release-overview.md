@@ -209,8 +209,6 @@ The enhancements on this page are available in the Preview environment. This pag
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">New Add Collaborator page for AI Collaborators</a></p>
                 <p>When you add an AI Collaborator, the new Add Collaborator page organizes custom, Adobe Native, and ready-to-use collaborators, and adds a Triggers area.</p>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Planning calendars and timeline events now available through the Workfront MCP server</a></p>
-                <p>You can now create and manage Workfront Planning calendars, holidays, and custom events using the Planning calendar tools in the Workfront MCP server.</p>
             </td>
             <td><p>December 3, 2026</p></td>
             <td><p>December 17, 2026</p></td>
@@ -220,8 +218,15 @@ The enhancements on this page are available in the Preview environment. This pag
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">New ready-to-use prebuilt AI Collaborators</a></p>
                 <p>You can now turn on the Metadata Manager, Production Specialist, Version Comparer, and Context Summarizer prebuilt AI Collaborators from the Add Collaborator page.</p>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configure the Production Specialist prebuilt AI Collaborator</a></p>
-                <p>Administrators can now configure the Production Specialist, a prebuilt AI Collaborator, as a Work Agent that produces images in every size you need.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Planning calendars and timeline events now available through the Workfront MCP server</a></p>
+                <p>You can now create and manage Workfront Planning calendars, holidays, and custom events using the Planning calendar tools in the Workfront MCP server.</p>
             </td>
             <td><p>December 3, 2026</p></td>
             <td><p>December 17, 2026</p></td>
