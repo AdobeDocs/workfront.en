@@ -607,13 +607,13 @@ Currency field types capture information in a number format preceded by a curren
         * **General**: If they have **View General Finance**, they can view the field; if the have **Edit General Finance**, they can edit the field values. 
         * **Billing**: If they have **View Billing Rates**, they can view the field; if the have **Edit Billing Rates**, they can edit the field values. 
         * **Cost**: If they have **View Cost Rates**, they can view the field; if the have **Edit Cost Rates**, they can edit the field values. 
-
-        >[!NOTE]
-        >
-        >Only Currency-type fields require permissions to Financial Data. For information, see [Grant access to financial data](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
-
-
+    
     </div>
+
+    >[!NOTE]
+    >
+    ><span class="preview">Only Currency-type fields require permissions to Financial Data. For information, see [Grant access to financial data](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).</span>
+   
 
      * **Allow negative numbers**: Select this option if you want to allow negative currency values in this field. This option is unselected by default. 
      * **Field access**: Indicate the permissions you want other users to have to this field.
@@ -711,6 +711,8 @@ For more information, see [Formula fields overview](/help/quicksilver/planning/f
         >[!WARNING]
         >
         >If the result of the formula does not match the selected format, the field will show an error message where it displays. 
+
+1. * Update the **Field access** field to indicate the permissions you want other users to have to this field.
 
 1. Click **Create**.
 

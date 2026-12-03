@@ -136,7 +136,7 @@ When we release fiscal weeks, replace the table above with this:
 
 1. In the Production environment, click **[!UICONTROL Custom Quarters]**.
 
-1. <span class="preview">(Conditional) In the Preview environment, click **[!UICONTROL Dates and events]**</span>
+1. <span class="preview">(Conditional) In the Preview environment, click **[!UICONTROL Dates and events]**.</span>
 
     <span class="preview">The **Custom quarters** page opens in the **Dates and events** section.</span>
 
@@ -153,7 +153,7 @@ When we release fiscal weeks, replace the table above with this:
       >
       > If your company purchased [!DNL Workfront Planning], you cannot save your custom quarters if there are gaps or overlaps between the quarters. 
       >![Custom quarters with overlap warning](assets/custom-quarters-with-overlap-warning.png)
-      >Gaps and overlaps between the quarters are allowed for [!DNL Workfront] only customers. 
+      >Gaps and overlaps between the quarters are allowed for [!DNL Workfront] only customers that do not have a Planning package. 
 
 1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
 

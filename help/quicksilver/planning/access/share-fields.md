@@ -131,12 +131,7 @@ Or
 
 * You can require users to have access to Financial Data in their access level before they can access a currency-type field. 
    
-   The following is a list of what access they will require to have to Financial Data and what permissions they will receive on the field: 
-
-   * **No permissions required**: They will need no Financial Data access to access the field. 
-   * **General**: If they have **View General Finance** access, they can view the field; if the have **Edit General Finance**, they can edit the field values. 
-   * **Billing**: If they have **View Billing Rates** access, they can view the field; if the have **Edit Billing Rates**, they can edit the field values. 
-   * **Cost**: If they have **View Cost Rates** access, they can view the field; if the have **Edit Cost Rates**, they can edit the field values. 
+   For information, see the "Currency" section in the [Create fields](/help/quicksilver/planning/fields/create-fields.md) article.  
 
    >[!NOTE]
    >
