@@ -284,6 +284,7 @@ For information about creating custom forms, see [Create a custom form](/help/qu
 Type the comment you want to send to the users and to the Updates area of their user profiles.
 
 <!--
+
    <table style="table-layout:auto"> 
     <col> 
     <col> 
@@ -428,5 +429,6 @@ Type the comment you want to send to the users and to the Updates area of their 
      </tr> 
     </tbody> 
    </table>
+
 -->
 
