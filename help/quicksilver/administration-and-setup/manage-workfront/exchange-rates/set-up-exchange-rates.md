@@ -28,6 +28,8 @@ topic_v2:
 ---
 # Set up exchange rates
 
+{{preview-fast-release-general}}
+
 <!--
 <p data-mc-conditions="QuicksilverOrClassic.Draft mode">*** DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH THE CONTEXT SENSITIVE HELP LINKS. **</p>
 -->
@@ -101,7 +103,13 @@ For information, see [Access requirements in Workfront documentation](/help/quic
      >
      >The default currency always appears first in the list, regardless of how the list is sorted.
 
-1. (Optional) To delete a currency, select the check box next to the currency name and select **Delete** in the action bar at the bottom of the screen. You cannot delete the default currency.
+1. <span class="preview">(Optional) To deactivate a currency from use in exchange rates, select the check box next to the currency name, select **Deactivate** in the action bar at the bottom of the screen, and click **Deactivate** in the confirmation box. You cannot deactivate the default currency.</span>
+
+   <span class="preview">Deactivating a currency instead of deleting it allows you to activate it again later. Deactivated currencies are not shown in lists, and a deactivated currency cannot be set as the default currency on a project. If a project is set with the currency and exchange rate before the deactivation, the currency remains on the project.</span>
+
+   <span class="preview">A deactivated currency shows the **Active** box as unchecked. To re-activate the currency, select the check box next to the currency name, select **Activate** in the action bar at the bottom of the screen, and click **Activate** in the confirmation box.</span>
+
+1. (Optional) To delete a currency, select the check box next to the currency name, select **Delete** in the action bar at the bottom of the screen, and click **Delete** in the confirmation box. You cannot delete the default currency.
 
 ## Set effective dates on a currency's exchange rates
 
