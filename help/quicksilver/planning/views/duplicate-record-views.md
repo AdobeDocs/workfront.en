@@ -174,4 +174,4 @@ Old:
 
       ![More menu on view with options](assets/more-menu-for-views-expanded-with-delete-option.png)
        
-      The view is duplicated and the new view's name follows the following pattern: `Original view's name (Copy)`. The new view tab displays at the end of all view tabs.
+      The view is duplicated and the new view's name follows the following pattern: `Original view's name (Copy)`. The new view displays in the <span class="preview">**My Views** section</span>.

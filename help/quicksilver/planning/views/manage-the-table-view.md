@@ -232,7 +232,7 @@ Adding columns to a view is identical to adding fields to a record type.
 
 You can add up to 500 fields (or columns) in a table view. 
 
-1. Go to a record type page and click a table view tab, or click **+ View** to add a new view, then choose **Table**. 
+1. Go to a record type page and click a table view name from the view drop-down menu, or add a new view, then choose **Table**. 
 
 1. Start adding fields (or columns), as described in the article [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
 
@@ -324,7 +324,7 @@ You can add up to 500 fields (or columns) in a table view.
 
 1. (Conditional) Depending on the types of fields you are viewing, do one of the following; 
 
-    * For number, currency, percentage, and formula fields that are formatted as any of these field types, expand the aggregator dropdown menu at the bottom of the columns <!--<span class="preview">or at the bottom of a grouping</span>-->, and select from the following options:
+    * For number, currency, percentage, and formula fields that are formatted as any of these field types, expand the aggregator dropdown menu at the bottom of the columns, and select from the following options:
 
         * **SUM**: Displays the total of all cells in the column.
         * **MIN**: Displays the lowest value from all the cells in the column.
@@ -358,7 +358,8 @@ You can add up to 500 fields (or columns) in a table view.
         * Last modified by
         * Record ID
     * Formula fields and look up fields have the aggregators that correspond to their field format. 
-    * The <!--column-level <span class="preview">or group-level</span>--> aggregators show the results when computing all the records loaded on the screen, and not all available records. 
+    * <span class="preview"> After you apply an aggregator at the bottom of a column, the aggregator applies for the entire column values (at the bottom of the table) and at the bottom of each grouping, if a grouping is applied. </span>
+    * The column-level <span class="preview">or group-level</span> aggregators show the results when computing all the records loaded on the screen, and not all available records. 
 
      
 
@@ -671,13 +672,12 @@ To add a grouping:
 
     The grouping is applied automatically to the table and records display under the grouping separation line.
 
-    <!--
     <div class="preview">
 
     500 records display by default. There might be more records that belong to the visible groupings that are not uploaded by default. Continue to scroll to upload all records. 
 
     </div>
-    --> 
+    
     
 1. (Optional) Click **Add condition** and repeat the above steps to add up to 3 groupings. 
 

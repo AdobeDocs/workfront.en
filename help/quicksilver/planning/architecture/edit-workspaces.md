@@ -33,11 +33,11 @@ topic_v2:
 ---
 # Edit workspaces
 
-<!--
+
 <span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 
 {{planning-important-intro}}
@@ -181,6 +181,12 @@ Old:
    >You cannot edit the workspaces on the **Sample workspaces** tab. We recommend using the multi-workspace template bundle to create workspaces similar to those on the Sample workspace tab and edit your own. For information, see [Create workspaces](/help/quicksilver/planning/architecture/create-workspaces.md).
 1. (Optional) Click **Show all** to display additional workspaces. The **Show all** link displays only when you have more than two rows of workspace cards.
 1. (Optional) ClicK **Show less** to limit the number of workspaces that display on the screen. 
+1. <span class="preview">(Optional and conditional) On the **Workspaces I'm on** tab, hover over a workspace card, click the **More** menu, then click **Pin**.</span>
+
+   <span class="preview">The workspace is pinned at the top of the tab. All other workspaces display after the pinned workspaces, in alphabetical order.</span>
+
+1. <span class="preview">(Optional and conditional) Click the **Pin** icon ![](assets/pin-icon.png) on a pinned workspace or the **More** menu, then **Unpin** to remove a workspace from the pinned workspaces area at the top of the tab.</span>
+
 1. To edit a workspace, do one of the following:
 
    * Hover over the workspace card, then click the **More** menu ![More menu](assets/more-menu.png) in the upper-right corner of the card

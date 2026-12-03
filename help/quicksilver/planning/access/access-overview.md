@@ -36,11 +36,11 @@ topic_v2:
 <!--do not use the snippet for IMPORTANT , as it links to this article-->
 
 
-<!--
+
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 >[!IMPORTANT]
 >
@@ -124,11 +124,17 @@ You must have the following access to use Workfront Planning:
    <tr>
    <td role="rowheader"><p>Layout template</p></td>
    <td> 
-   <p>Planning Standard users and Administrators have the Planning areas enabled by default.</p>
-   <p> Users with a Workflow Light or Planning Contributor license must be assigned a layout template that includes the Planning option  in the following areas:</p>
-   <ul><li>Main Menu</li>
-   <li>Left panel of projects, portfolios, and programs</li>
-   </ul>   
+   <p>In the Production environment:</p>
+   <ul><li>Workflow Standard users and Administrators have the Planning areas enabled by default</li>
+   <li><p> Users with a Workflow Light or Contributor license must be assigned a layout template that includes the Planning option in the Main Menu and the left panel of projects, portfolios, and programs</li></ul>
+
+  <div class="preview">
+  
+  <p>In the Preview environment:</p>
+   <ul><li>Planning Standard users and Administrators have the Planning areas enabled by default</li>
+   <li><p> Users with a Planning Light or Contributor license must be assigned a layout template that includes the Planning option in the Main Menu and the left panel of projects, portfolios, and programs</li></ul>
+
+   </div>
    </td>
   </tr>
  </tbody>
@@ -205,19 +211,43 @@ For information about how license types affect permission levels for Workfront P
 
 <!--First, contact your account manager to obtain access to the current Workfront Planning program.--> 
 
-Standard users and System Administrators have the Planning areas enabled by default in the following areas:
+The following scenarios exist: 
 
-* Main Menu
-* Left panel of projects, portfolios, or programs
+* In the Production environment:
+    
+    * Users with a Workflow Standard or System Administrator license have the Planning areas enabled by default in the following areas:
 
-Your system administrator must add the Planning areas to you, if you have any other Workfront license and you need to contribute to Workfront Planning work. 
+      * Main Menu
+      * Left panel of projects, portfolios, or programs
 
-The administrator can add the Planning option to the following areas by modifying and assigning you to a layout template:
+    * For all other Workflow licensed-users, your Workfront administrator can add the Planning option to the following areas by modifying and assigning you to a layout template:
 
-* Main menu
-* Landing page
-* Left panel for projects, portfolios, and programs
-* Pins
+      * Main menu
+      * Landing page
+      * Left panel for projects, portfolios, and programs
+      * Pins
+
+<div class="preview">
+
+* In the Preview environment, your Workflow license does not determine your access to Planning. Instead, the following users might have the following access to Planning, depending on their Planning license and their assigned layout templates:
+
+  * All users' access to Planning is determined by their assigned layout template. If they have Planning areas included in their assigned layout template, they will access Planning, regardless of their Planning license. 
+  * If users don't have a layout template assigned, then Workfront determines who has access to the Planning areas based on their Planning license: 
+
+    * Users with a Planning Standard or System Administrator license have the Planning areas enabled by default in the following areas:
+
+      * Main Menu
+      * Left panel of projects, portfolios, or programs
+
+    * All other Planning-licensed users don't have Planning access by default. They will need to be assigned to a layout template that includes access to the following areas: 
+
+      * Main menu
+      * Landing page
+      * Left panel for projects, portfolios, and programs
+      * Pins
+  
+
+</div>
 
 To add or remove Workfront Planning areas from users of your Workfront instance: 
 

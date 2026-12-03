@@ -123,6 +123,10 @@ For more information about Workfront access requirements, see [Access requiremen
 
 ## Manage a list view {#manage-a-list-view}
 
+>[!NOTE]
+>
+>Not all areas that display using a list view have all the elements described in this section.
+
 Workfront Planning list views are similar to Workfront's enhanced lists. Most elements from enhanced views also exist on list views in Workfront Planning. 
 
 For more information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
@@ -177,14 +181,17 @@ Removed - more direct steps below:
         >[!TIP]
         >
         >Views are shared throughout the system. If you create a Projects view for one record type, you can view it on other record types that display connected projects. 
-        ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+        ><span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>
 
-    1. Hover over the name of an existing view and click the **More** menu ![More menu](assets/more-menu.png), then click one of the following:
-        * **Rename**, to give the view a new name
-        * **Share**, to share the view with others. When someone shares a view with you, it displays in the **Shared Views** area of the views drop-down menu. 
-        * **Delete**, to delete the view. 
-        * **Copy with preferences** <span class="preview"><!--or **Copy with my changes**</span>-->, to copy the view with the changes you made instead of copying the original view that was shared with you. This is available only on System Views and Shared Views. 
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->    
+    1. Hover over the name of an existing view and click the **More** menu ![More menu](assets/more-menu.png), then, depending on the kind of views you are accessing, click one of the following:
+        * **Rename**, to give the view a new name. This is available only for **My Views**.
+        * **Share**, to share the view with others. When someone shares a view with you, it displays in the **Shared Views** area of the views drop-down menu. Available for **My Views** and **Shared Views**.
+        * **Delete**, to delete the view. Not available for **System Views**.
+        * <span class="preview">**Copy**, to copy the view.</span>
+        * **Copy with preferences** <span class="preview">or **Copy with my changes**</span>, to copy the view with the changes you made instead of copying the original view that was shared with you. This is available only on **System Views** and **Shared Views**. 
+        * <span class="preview">Move to section to move the view to an existing or a new section you create. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>
+
+        
 
         >[!NOTE]
         >

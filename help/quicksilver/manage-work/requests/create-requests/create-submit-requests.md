@@ -48,6 +48,10 @@ topic_v2:
 <p>(NOTE: this article is linked from Submitting Workfront Requests from Salesforce) </p>
 -->
 
+<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 Planned work is represented in Adobe Workfront by projects and tasks. However, you might work in an environment where unplanned work, in the form of requests, can come in at any time. Workfront provides a workflow to accommodate this type of environment through the use of Request Queues. 
 
 After you create a request in a Request Queue, you can either assign it to be completed or you can convert it to a task or a project.   
@@ -165,13 +169,17 @@ To create a request in the Workfront web app:
 
     The **New request** box opens.
 
-1. (Conditional) If you switched to the new experience, select one of the Workfront request queue paths or forms, or click the search bar. 
+1. (Conditional) If you switched to the new experience, do one of the following:
 
-   When you click the search bar, a dropdown appears showing the most recently used queues and forms first. Select one from the list, or begin typing and select the queue or form when it appears.
+    * Select one of the Workfront request queue paths or forms
+    * Click the conversation box at the top of the page
+    * <span class="preview">In the Preview environment, click **Request** in the conversation box.</span>
 
-    >[!TIP]
-    >
-    >The list includes both Workfront request queues and Workfront Planning request forms
+      When you click the conversation box, a dropdown appears showing the most recently used queues and forms first. Select one from the list, or begin typing and select the queue or form when it appears.
+
+      >[!TIP]
+      >
+      >The list includes both Workfront request queues and Workfront Planning request forms.
 
 1. (Conditional) If you switched to the new experience, select your topic groups and queue topics and continue updating the form.
 

@@ -33,11 +33,11 @@ topic_v2:
 ---
 # Edit records
 
-<!--
+
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 {{planning-important-intro}}
 
@@ -187,13 +187,17 @@ Old:
     * [Edit a record in the calendar view of a record type](#edit-a-record-in-the-calendar-view-of-a-record-type)
     * [Edit a record in the timeline view of a record type](#edit-a-record-in-the-timeline-view-of-a-record-type)
 
-<!--
 <div class="preview">
 
-* Single-line text and number fields can be set to have unique values. Any duplicate values are highlighted with a warning. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
+* Single-line text and number fields can be set to have unique values. Any duplicate values are highlighted with a warning and are not saved. 
+
+    Empty values are ignored. 
+    
+    Duplicates are not highlighted in the record's Details page. 
+
+    For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
 
 </div>
--->
 
 ## Edit records
 
@@ -245,8 +249,6 @@ For information, see [Create records](/help/quicksilver/planning/records/create-
 
 1. Click inside the row of a record to start editing information about the record inline.
 
-    ![Edit record paragraph field with formatting table view](assets/edit-record-paragraph-field-with-formatting-table-view.png)
-
     >[!TIP]
     >
     >  You cannot edit information for the following fields, as they are read-only and Workfront updates them automatically: 
@@ -263,13 +265,11 @@ For information, see [Create records](/help/quicksilver/planning/records/create-
     * Add a bulleted list
     * Add a numbered list
 
-    <!--update screen shot at release of new rich test box and move it below the next step-->
-
     ![Rich text toolbar on paragraph field](assets/rich-text-toolbar-on-paragraph-field.png)
 
-    <!--
-    1. <span class="preview">(Optional) Click the **Expand** icon ![Expand icon](assets/expand-icon.png) in the upper-right corner of the rich-text editing box to enlarge it, add your changes, then click **Save**.</span>
-    -->
+    
+1. <span class="preview">(Optional) Click the **Expand editor** icon ![Expand icon](assets/expand-icon.png) in the upper-right corner of the rich-text editing box to enlarge it, add your changes, then click **Save**.</span>
+   
 
 1. (Optional) Double-click a connected record field to add connected records or objects to another record. For more information, see [Connect records](/help/quicksilver/planning/records/connect-records.md). 
 1. Press **Enter** on your keyboard or click outside of a row to save your changes. The changes are saved automatically. A **Saved** indicator displays briefly in the upper-right corner of the table view to show that the changes were saved. 
