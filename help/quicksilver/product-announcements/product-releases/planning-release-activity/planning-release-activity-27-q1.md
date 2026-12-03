@@ -25,6 +25,43 @@ This article describes the features that are releasing for Workfront Planning du
 
 For a list of all features released for Adobe Workfront Planning, see [Adobe Workfront Planning release activity: article index](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
 
+## Edit request form title and description right in the form builder
+
+>[!NOTE]
+>
+>Preview: December 2, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now edit a request form's title and description directly in the form builder, so there's no separate Edit box to open from the More menu of the form's title.
+
+For information, see [Create and manage a request form in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+
+## Clearer feedback when an approved request can't create a Planning record
+
+>[!NOTE]
+>
+>Preview: December 2, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+When an approved request can't create its Planning record because a one-to-one connected item is already used by another record, Workfront now notifies the requester and explains why. The Planning reference fields that caused the conflict are highlighted on the request, so the requester can edit the request and choose different options.
+
+## Redesigned Requests landing page for the new requests experience
+
+>[!NOTE]
+>
+>Preview: December 2, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+We have made the following improvements to the Requests landing page, when you use the new requests experience:
+
+* Redesigned look and feel of the page header
+* The search box for finding your request form now has a **+ Request** button
+
+For more information, see [Submit Adobe Workfront Planning requests to create records](/help/quicksilver/planning/requests/submit-requests.md).
+
 ## Native Brand connection field in GenStudio activations
 
 >[!NOTE]

@@ -40,6 +40,7 @@ The enhancements on this page are available in the Preview environment. This pag
 * [Financial Management enhancements](#financial-management-enhancements)
 * [Project enhancements](#project-enhancements)
 * [Reporting enhancements](#reporting-enhancements)
+* [Requesting enhancements](#requesting-enhancements)
 * [Other enhancements](#other-enhancements)
 
 ### Administrator enhancements
@@ -509,6 +510,29 @@ The enhancements on this page are available in the Preview environment. This pag
                 <p>Formatting that you applied in rich-text custom fields now appears when you export a legacy report or list to PDF.</p>
             </td>
             <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+    </tbody>
+</table>
+
+### Requesting enhancements
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Feature</strong>
+            </td>
+            <td><strong>Preview</strong></td>
+            <td><strong>Fast release</strong></td>
+            <td><strong>Quarterly</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md">Redesigned Requests landing page for the new requests experience</a></p>
+                <p>The Requests landing page has a redesigned page header, and the search box for finding your request queue now has a + Request button.</p>
+            </td>
+            <td><p>December 2, 2026</p></td>
             <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
         </tr>
