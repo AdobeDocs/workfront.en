@@ -82,6 +82,12 @@ Or
    <td><p>Planning Standard</p>
    </td> 
   </tr> 
+
+  <tr> 
+   <td role="rowheader"><p>Adobe Workfront license configuration</p></td> 
+   <td><p><span class="preview">You must have Edit access to Financial Data to edit currency-type fields</span></p>
+   </td> 
+  </tr> 
   <tr> 
    <td role="rowheader"><p>Object permissions</p></td> 
    <td>   <p>Contribute or higher permissions to a workspace, record type, and manage permissions to a record</p>  

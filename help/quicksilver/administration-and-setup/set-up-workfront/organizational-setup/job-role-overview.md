@@ -35,6 +35,11 @@ topic_v2:
 ---
 # Job role overview
 
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
+
+
 A job role represents a functional capacity or a skill set a user might fill. This article describes the various uses of job roles in [!DNL Adobe Workfront].
 
 For more information about managing job roles, see the following articles:
@@ -46,6 +51,9 @@ For more information about managing job roles, see the following articles:
 You can use job roles for the following purposes:
 
 * You can associate a user with job roles to indicate the skills they are able to perform. You can associate a user with multiple job roles. For information, see [Add users](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md) and [Edit a user's profile](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+<!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
+
+* <span class="preview">You can give a user different job roles for different time periods. Workfront then uses the job role that is valid on the date of the work when it calculates cost and revenue. For information, see [Edit a user's profile](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).</span>
 * You must associate users with job roles when using the [!DNL Workfront] resource management tools. In some cases, this is a prerequisite to managing your resources in [!DNL Workfront]. For information, see [Get started with Resource Management](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md).
 * You can add job roles to Resource Pools. All users associated with the roles added become part of the resource pool. For information, see [Create resource pools](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)
 * You can use job roles as place-holders for assigning them to work items when you don't know yet who might be able to complete the work.

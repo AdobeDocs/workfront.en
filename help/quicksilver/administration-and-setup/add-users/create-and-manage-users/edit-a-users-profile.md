@@ -33,6 +33,11 @@ topic_v2:
 ---
 # Edit a user's profile
 
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
+
+
 As an Adobe Workfront administrator, you can create users and manage the profiles of existing ones. For information about creating users, see [Add users](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md).
 
 For information about users updating their own profiles, see [Configure my settings](/help/quicksilver/workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
@@ -272,10 +277,36 @@ For more information, see [Configure event notifications for everyone in the sys
   For information about configuring Resource Management preferences, see [Configure Resource Management preferences](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md).
 
 <!--
-<span class="preview">(Optional) Date effective job role assignments are used in financial calculations if the user's job role changes during a project.</span>
-
-  <span class="preview">Click **Define roles by date**, select the **Primary Role** and **Other Roles**, and enter the allocation percentage for each role. The roles could be the same as the existing roles (using different percentages), or new roles. Select the Start date when these roles become active. This can be a future date. When the newest roles become active, you can click **Show previous roles** to see the previous, inactive roles.</span>
+becky check me: Replaced the commented-out date effective job roles text with the content below, based on the feature flag overview for date-effective-user-job-roles. Please check:
+1. The UI labels: Define roles by date, Remove date definition, Show previous roles, and the Start date field. Confirm where the section appears relative to Primary Role and Other Roles.
+2. The source says roles are saved with dates only when the feature is on. When it is off, Job Roles shows without dates. Confirm that nothing else needs to be said about the off state.
+3. Confirm that the allocation percentages for each dated set of roles must also total 100%, as they do for the undated roles.
+4. Confirm the rule that a rate set directly on the user always overrides a role rate, and the list of areas that use the dated roles (actual cost and revenue, planned cost and revenue, staffing plans, Resource Planner).
+5. The example below (Junior Designer, Senior Designer, Art Director) comes from the source. Confirm the dates and wording.
 -->
+
+<div class="preview">
+
+(Optional) **Define roles by date**: If a user's job roles change over time, you can give the user different job roles for different time periods. Workfront uses the job roles that are active on the date of the work when it calculates financial information, instead of only the user's current roles.
+
+Click **Define roles by date**, select the **Primary Role** and **Other Roles**, and enter the allocation percentage for each role. The roles can be the same as the existing roles (using different percentages), or new roles. Select the **Start date** when these roles become active. This can be a future date.
+
+Roles that have not started display in an upcoming block, and roles that have ended display as expired. When the newest roles become active, you can click **Show previous roles** to see the previous, inactive roles. To remove the dates, click **Remove date definition**.
+
+For example, a user is a Junior Designer from January to March, a Senior Designer from April to December, and an Art Director the following year. Hours logged in February are costed and billed at the Junior Designer rate, and hours logged in May at the Senior Designer rate, even after the user becomes an Art Director. Work planned for the next year uses the Art Director rate.
+
+Workfront uses the date effective job roles in the following areas:
+
+* Actual cost and revenue, based on the user's role on the date the hours were logged
+* Planned cost and revenue on tasks and assignments. If the user's roles change during the planned dates, the rates are averaged.
+* Staffing plans
+* The cost per hour in the Resource Planner, which is the average rate of the user's dated roles
+
+>[!NOTE]
+>
+>A cost rate or billing rate that is set directly on the user's profile always takes priority over a job role rate. The dates on job roles affect the rate only when the user does not have a rate set on their profile.
+
+</div>
 
 * **Schedule**: Associate a schedule with the user. The schedule of the user calculates the timeline of the tasks the user is assigned to.
 

@@ -33,6 +33,9 @@ topic_v2:
 ---
 # Edit user profiles in bulk
 
+<div class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
+
+
 You can edit user accounts in bulk. When bulk editing users, only the fields you specifically select are updated with the same information for all users selected. All other fields that you leave unselected stay the same for each individual user, even if they are different for each user.
 
 >[!NOTE]
@@ -190,6 +193,8 @@ For more information, see [Configure event notifications for everyone in the sys
 
   For more information about setting up users with administrative user access, see [Grant access to users](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
 
+  <div class="preview">If users have job roles that are defined by date, the dates are kept when you edit the users in bulk. To define job roles by date, edit the user's profile. For more information, see <a href="/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md">Edit a user's profile</a>.</div>
+
 * (Conditional) If you selected one or multiple **Other Roles**, the **Percentage of FTE Availability** field displays for each role. Specify what percentage of time of the users' schedules is allocated to each job role. The default value for the Percentage of FTE Availability for the Other Roles is 0%.
 
   If Other Roles have a 0% FTE Availability, they do not display in the Resource Planner, unless the users are assigned to tasks in these roles.
@@ -275,6 +280,7 @@ For information about creating custom forms, see [Create a custom form](/help/qu
 Type the comment you want to send to the users and to the Updates area of their user profiles.
 
 <!--
+
    <table style="table-layout:auto"> 
     <col> 
     <col> 
@@ -419,5 +425,6 @@ Type the comment you want to send to the users and to the Updates area of their 
      </tr> 
     </tbody> 
    </table>
+
 -->
 

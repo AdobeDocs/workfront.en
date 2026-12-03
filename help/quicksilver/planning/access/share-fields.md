@@ -25,11 +25,11 @@ role_v2:
 
 {{planning-important-intro}}
 
-<!--
+
 <span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 You can share the field of a Workfront Planning record with others to ensure collaboration when using Adobe Workfront Planning.
 
@@ -126,6 +126,25 @@ Or
 * Permission changes for fields don't trigger notifications.
 * For global record types, field permissions apply across all secondary workspaces and can't be adjusted locally.
 * When someone adds a field to a global record typ in the main workspace, this creates a private view.  This view is not accessible from the secondary global record workspace. You must open the global record in the secondary workspace with a new view where the added field, if the permissions are not restricted, displays as a hidden field. 
+
+<div class="preview">
+
+* You can require users to have access to Financial Data in their access level before they can access a currency-type field. 
+   
+   The following is a list of what access they will require to have to Financial Data and what permissions they will receive on the field: 
+
+   * **No permissions required**: They will need no Financial Data access to access the field. 
+   * **General**: If they have **View General Finance** access, they can view the field; if the have **Edit General Finance**, they can edit the field values. 
+   * **Billing**: If they have **View Billing Rates** access, they can view the field; if the have **Edit Billing Rates**, they can edit the field values. 
+   * **Cost**: If they have **View Cost Rates** access, they can view the field; if the have **Edit Cost Rates**, they can edit the field values. 
+
+   >[!NOTE]
+   >
+   >Only Currency-type fields require permissions to Financial Data. For information, see [Grant access to financial data](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+   For more information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
+
+    </div>
 
 
 <!--

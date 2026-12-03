@@ -35,11 +35,11 @@ topic_v2:
 
 {{planning-important-intro}} 
 
-<!--
+
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 As a workspace manager, you can add a record type that exists in another workspace to a workspace that you manage in Adobe Workfront Planning. 
 
@@ -163,36 +163,31 @@ And
 1. Click **Continue**.
 1. (Conditional) In the **Choose the record type** box, click the card for the record type that you want to add from an existing workspace, then click **Add**. 
 
-  If you are using the Preview environment, you can click to select multiple record types, then click **Add**. All global record types from all workspaces where they are available display in the list.
+    Click to select multiple record types, then click **Add**. All global record types from all workspaces where they are available display in the list.
 
-   The record type is added to the secondary workspace that you selected and the **global record type** icon ![Global record icon on the secondary workspace](assets/global-icon-secondary-workspace.png) displays on the record type's card. 
-   The global record type icon includes an arrow when displayed on a record type in the secondary workspace, to indicate that the record type was added from an existing record type.
-    
-   The following things occur:
+    The record type is added to the secondary workspace that you selected and the **global record type** icon ![Global record icon on the secondary workspace](assets/global-icon-secondary-workspace.png) displays on the record type's card. 
 
-   * The following information is also added from the existing global record type:
+    >[!TIP]
+    >
+    >The global record type icon includes an arrow when displayed on a record type in the secondary workspace, to indicate that the record type was added from an existing record type.
+      
 
-      * All original fields
-      * All record connections
-   * You cannot view records added from the original workspace of the record type from the secondary workspace.
-   * You can view records added from the original workspace of the record type in that workspace, only in the original workspace, if you have at least View permissions to that workspace.
-   * The read-only **Workspace** field is added to the new record type table view. The field displays the workspace where each record was created. 
+    The following things occur:
+
+    * The following information is also added from the existing global record type:
+
+        * All original fields
+        * All record connections
+    * You cannot view records added from the original workspace of the record type from the secondary workspace.
+    * You can view records added from the original workspace of the record type in that workspace, only in the original workspace, if you have at least View permissions to that workspace.
+    * The read-only **Workspace** field is added to the global record type in both workspaces in the table view. The field displays the workspace where each record was created. 
    
       >[!NOTE]
       >
-      >You cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
+      >In the Production environment, you cannot edit the imported record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
       >
-
-      <!--
-      At release, change the note above with this:
-      >[!NOTE]
-      >
-      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
-      >
-      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
-      >
-      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
-      -->
+      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. The new fields are local to the secondary workspace. </span>
+      >      
 
 1. (Optional) Hover over the global record type icon ![Global record icon on the secondary workspace](assets/global-icon-secondary-workspace.png) to view the name of the original workspace where the record type was added from. 
 1. (Optional) Click, then drag and drop the newly added record type to any section within the workspace. 
@@ -205,13 +200,16 @@ And
 
    For more information, see the section "Delete global record types" in the article [Delete record types](/help/quicksilver/planning/architecture/delete-record-types.md).
 
+1. <span class="preview">In the table view, click the **+** icon in the upper-right corner to add new fields. </span>
+
+    <span class="preview">You can add up to 100 fields to a secondary workspace. Local fields are visible only from their own workspace. </span>
+
+    <span class="preview">For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).</span>
+
 <!--
-This will be released later with another epic: 
-1. In the table view, click the **+** icon in the upper-right corner to add new fields. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
-1. (Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the new record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.
+1. <span class="preview">(Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the imported record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.</span>
 -->
 
-<!--checking with Lilit if we can add automations or request forms to secondary global RTs??--add step with links to those articles if/ when yes-->
 
 
 
