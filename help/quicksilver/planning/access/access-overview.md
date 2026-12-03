@@ -229,14 +229,17 @@ The following scenarios exist:
 
 <div class="preview">
 
-* In the Preview environment, your Workflow license does not determine your access to Planning. Instead, the following users might have the following access to Planning, depending on their Planning license:
+* In the Preview environment, your Workflow license does not determine your access to Planning. Instead, the following users might have the following access to Planning, depending on their Planning license and their assigned layout templates:
+
+  * All users' access to Planning is determined by their assigned layout template. If they have Planning areas included in their assigned layout template, they will access Planning, regardless of their Planning license. 
+  * If users don't have a layout template assigned, then Workfront determines who has access to the Planning areas based on their Planning license: 
 
     * Users with a Planning Standard or System Administrator license have the Planning areas enabled by default in the following areas:
 
       * Main Menu
       * Left panel of projects, portfolios, or programs
 
-    * For all other Planning licenses, your Workfront administrator can add the Planning option to the following areas by modifying and assigning you to a layout template:
+    * All other Planning-licensed users don't have Planning access by default. They will need to be assigned to a layout template that includes access to the following areas: 
 
       * Main menu
       * Landing page

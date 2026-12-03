@@ -33,13 +33,10 @@ topic_v2:
 ---
 # Manage record views
 
-<!--
-
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
--->
 
 {{planning-important-intro}}
 
@@ -230,7 +227,6 @@ Old:
     >
     >Some view elements are not be available to all views.
 
-<!--    
 <div class="preview">
 
 * Record views are organized in the following sections, by default: 
@@ -244,7 +240,7 @@ Old:
 * You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
 
 </div>
---> 
+ 
 
 ## Similarities and differences between record views
 
@@ -278,6 +274,8 @@ The following table shows the similarities and differences between the table, ti
 |Display in full screen                  | ✓         |   ✓            | ✓   ||
 |Create records in the view                  | ✓         |   ✓            | ✓   |✓|
 |Break records down by their connections                  |          |   ✓            |    ||
+|Copy or duplicate view                  |  ✓        |   ✓            | ✓   |✓|
+|<span class="preview">View custom sections</span>                 |    ✓      |   ✓            |  ✓  |✓|
 
 ## Create or edit views {#create-or-edit-views}
 
@@ -310,9 +308,9 @@ For information about list views, see [Manage the list view](/help/quicksilver/p
     * Timeline
     * Calendar
 
-1. Choose a view type, then click **Create**. A new view is added to the drop-down menu <!--<span class="preview">in the **My views** section</span>-->.  
+1. Choose a view type, then click **Create**. A new view is added to the drop-down menu <span class="preview">in the **My views** section</span>.  
 
-    <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>--> 
+    <span class="preview">Shared views are listed under the **Shared views** section. </span>
 
     >[!TIP]
     >
@@ -325,17 +323,25 @@ For information about list views, see [Manage the list view](/help/quicksilver/p
 
     ![Create view box](assets/create-view-box.png)   
 
-    <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+    
+1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
+
+    <span class="preview">Or</span>
+
+    <span class="preview">Click **New section** to create a section.</span>
+
+    <span class="preview">The **New section** box opens.</span>
+
+1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
+
+    <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
+
+    <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
+
+    <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
+
+1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
+    
 1. (Optional) To edit an existing view, click the drop-down menu to the right of the current view's name, then type the name of a view in the **Search** field and press Enter on your keyboard.
 
     >[!TIP]
@@ -376,7 +382,6 @@ For information about list views, see [Manage the list view](/help/quicksilver/p
     The view displays as a new tab. Views display in the chronological order from when they were created or shared with you. 
 1. (Optional) Click the **More** menu ![More caret down icon views](assets/more-caret-down-icon-views.png) next to the last view to display all views for the selected record type. 
 
-    Additional views display under the **More** menu after the last view tab. The number next to the **More** menu shows the number of additional views.
 1. (Optional) To rename a view after it is created, click the view drop-down menu, then click the **More** menu ![More menu](assets/more-menu.png) > **Rename** to update the view name
 
     Or

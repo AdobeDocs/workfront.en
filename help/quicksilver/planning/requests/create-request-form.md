@@ -167,6 +167,11 @@ To create a request form, you must complete the following:
    The **Create request form** box opens.
 
 1. In the **Create request form** box, update the name of the request form. By default, the name of the form is **Untitled form**. <!--check this; you logged a bug to rename it to 'Untitled request form' but was it fixed?--> 
+1. (Recommended) Click the **More** menu next to the name of the request form, then click **Rename** to update its name
+
+   Or
+
+   <span class="preview">In the Preview environment, click inside the form name field on the request form to update the name.</span>
 1. (Optional) Add a **Description** for the request form. 
 
    <!--Not possible yet: The Description is visible when you access the request form from the Requests area of Workfront.-->
