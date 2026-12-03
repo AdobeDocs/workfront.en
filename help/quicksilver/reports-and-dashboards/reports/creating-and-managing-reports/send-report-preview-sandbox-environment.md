@@ -84,15 +84,12 @@ For more detail about the information in this table, see [Access requirements in
 
 ## Schedule reports in the Preview environment
 
-* [Schedule reports in the Preview environment](#schedule-reports-in-the-preview-environment)
-
-### Schedule reports in the Preview environment
 
 Scheduling reports for delivery in the Preview environment is identical to scheduling reports in the Production environment. For information about scheduling a report for delivery, see [Report delivery overview](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
 
 >[!IMPORTANT]
 >
->When you schedule a report for delivery in the Preview environment, the system does not send an email to the user who is receiving the report and no file is produced. This is still the case even if the Receive emails from this test environment setting is enabled for the user who is receiving the report.
+>When you schedule a report for delivery in the Preview environment, the system does not send an email to the user who is receiving the report and no file is produced, even if the Receive emails from this test environment setting is enabled.
 
 
 ## Schedule reports in the Custom Refresh Sandbox environment
