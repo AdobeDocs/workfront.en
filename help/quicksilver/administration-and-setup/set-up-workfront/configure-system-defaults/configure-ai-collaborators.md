@@ -20,6 +20,12 @@ role_v2:
 ---
 # Configure AI Collaborators
 
+<!--
+becky check me: Added the Preview notice below because this article now has highlighted content for the new Add Collaborator page. Confirm the Preview and release dates and remove the notice and the preview highlighting when the feature is GA.
+-->
+
+<div class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
+
 AI Collaborators are a way to onboard AI agents into your projects, tasks, and issues. You can configure an AI Collaborator, then assign it as you would a user.
 
 For example, you can configure a reviewer-type AI Collaborator with brand guidelines, then assign that collaborator to review a document.
@@ -41,6 +47,27 @@ Licenses used by AI Collaborators are not billed. If your organization has 200 W
 * Project Coordinator: An out-of-the-box collaborator that monitors project status and sends project updates, without needing to configure an external agent.
 
    For more information, see [Use the Project Coordinator collaborator](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md).
+
+<!--
+becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
+1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
+2. The card names: Review agent, Project coordinator, Intake coordinator, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
+3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
+4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
+-->
+
+<div class="preview">
+
+In the Preview environment, the **Add Collaborator** page replaces the selection of a collaborator type (Reviewer, Work agents, or Project coordinator) followed by **Continue** that is used in the Production environment. The page organizes the options into the following areas:
+
+* **Custom Collaborators**: Connect an agent from another platform (**Connect a third party agent**) or connect an agent that you built in Adobe Agent Builder (**Connect a custom agent**).
+* **Adobe Native Collaborators**: Select one of the collaborators that Adobe provides: **Review agent**, **Project coordinator**, **Intake coordinator**, or **CX Coworker**. Each card shows the type of work the collaborator does, such as Reviews, Projects, or Tasks/issues.
+* **Ready to use**: Turn on a prebuilt collaborator, such as Metadata Manager, Production Specialist, Version Comparer, or Context Summarizer, with a toggle.
+
+For descriptions of the prebuilt collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md).
+
+</div>
 
 
 ## Access requirements
@@ -110,7 +137,12 @@ AI Reviewers can be configured to use Workfront brands, or Adobe Brand Intellige
 
 1. In the left navigation, click **AI Collaborators**.
 1. Click **New Collaborator** in the upper-right corner of the screen.
-1. Click **Reviewer**, then click **Continue**.
+1. In the Production environment, click **Reviewer**, then click **Continue**.
+
+   Or
+
+   <span class="preview">In the Preview environment, on the **Add Collaborator** page, under **Adobe Native Collaborators**, click **Review agent**.</span>
+
 1. In the Collaborator Name field, enter a name for the collaborator. This is the name that appears in the list of available assignees on a task.
 1. Select whether the collaborator will use a brand or Adobe Brand Intelligence for its reviews.
 1. (Conditional) If the AI Collaborator will use a Brand, select the brand and brand guideline that it will use.
@@ -128,10 +160,11 @@ Licenses used by work agents are not billed. If your organization has 200 Workfr
 
 For a list of best practices when creating an agent to work as a Work Agent, see [Best practices for creating an agent for a Work Agent](#best-practices-for-creating-an-agent-for-a-work-agent).
 
-* [Configure a Work Agent in Workfront](#configure-a-work-agent-in-workfront)
+* [Configure a Work Agent in the Production environment](#configure-a-work-agent-in-workfront)
+* [Configure a collaborator in the Preview environment](#configure-a-collaborator-in-the-preview-environment)
 * [Best practices for creating an agent for a Work Agent](#best-practices-for-creating-an-agent-for-a-work-agent)
 
-### Configure a Work Agent in Workfront
+### Configure a Work Agent in the Production environment {#configure-a-work-agent-in-workfront}
 
 {{step-1-to-setup}}
 
@@ -153,7 +186,7 @@ For a list of best practices when creating an agent to work as a Work Agent, see
    >[!NOTE]
    >
    >After you turn on a prebuilt AI Collaborator, it takes about 30 seconds to be provisioned. A spinner displays until the Collaborator is ready.
-   
+
 1. (Conditional) If you are using an agent from a common platform, enter authentication details for the agent's platform:
 
    |Platform|Required authentication|
@@ -166,7 +199,7 @@ For a list of best practices when creating an agent to work as a Work Agent, see
 
 1. Click **Test connection**. This lets you know whether the connection was set up correctly.
 1. In the **After the Collaborator is finished with its work, it can** area, toggle on the actions that you want the collaborator to take. 
-   
+
    * Send notification: The Agent makes a comment in the update stream, tagging the user that requested the work, assigned the Agent, or that owns the project. 
    * Upload text-based documents
    * Mark task complete
@@ -174,6 +207,59 @@ For a list of best practices when creating an agent to work as a Work Agent, see
    * Write project fields: Select the forms and fields that the Agent can write to. 
 
 1. Click **Save**.
+
+### Configure a collaborator in the Preview environment {#configure-a-collaborator-in-the-preview-environment}
+
+<div class="preview">
+
+{{step-1-to-setup}}
+
+1. In the left navigation, click **AI Collaborators**.
+1. Click **New Collaborator** in the upper-right corner of the screen.
+1. On the **Add Collaborator** page, click the type of collaborator you want to configure:
+
+   * To connect an agent from a platform such as Copilot Studio, Claude, OpenAI, IBM, or Writer, under **Custom Collaborators**, click **Connect a third party agent**.
+   * To connect an agent that you built in Adobe Agent Builder, under **Custom Collaborators**, click **Connect a custom agent**.
+   * To use a collaborator that Adobe provides, under **Adobe Native Collaborators**, click **CX Coworker** or **Intake coordinator**.
+
+1. In the AI Collaborator Name field, enter a name for the collaborator. This is the name that appears in the list of available assignees on a task.
+1. In the AI Collaborator description field, enter a description of the collaborator's purpose or the actions it performs.
+1. In the Access Level field, select an access level for this collaborator. This access level controls what the collaborator can do, in the same way an access level controls what a user can do.
+1. (Optional) In the Groups field, select the groups that the collaborator will be associated with.
+
+   >[!NOTE]
+   >
+   >If you are a group administrator, this field displays only groups that you are an administrator for. Group administrators must select at least one group.
+
+1. (Conditional) If you selected an Adobe Native collaborator, you do not need to provide external-platform credentials. For more information about the Adobe Native collaborators, including descriptions, see [Configure prebuilt AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md).
+
+   >[!NOTE]
+   >
+   >After you turn on a prebuilt AI Collaborator, it takes about 30 seconds to be provisioned. A spinner displays until the Collaborator is ready.
+
+1. (Conditional) If you selected **Connect a third party agent**, enter authentication details for the agent's platform:
+
+   |Platform|Required authentication|
+   |---|---|
+   |Claude Managed Agents|Anthropic API key<br>Agent ID<br>Environment ID|
+   |Copilot Studio|Web channel secret|
+   |IBM watsonx Orchestrate|Service URL<br>API Key<br> Agent ID|
+   |OpenAI Agents|API key <br>Agent ID|
+   |Writer Playbooks|API Key </br>Playbook ID|
+
+1. (Conditional) If you selected **Connect a third party agent** or **Connect a custom agent**, click **Test connection**. This lets you know whether the connection was set up correctly.
+1. In the **Triggers** area, review when the collaborator starts on the tasks or issues it is assigned to. By default, the collaborator starts when it is assigned and the work is ready to start. To change this, click the **Edit** icon and select a trigger. For more information, click **How these triggers work**.
+1. (Conditional) If you selected a third party or custom agent, in the **After the Collaborator is finished with its work, it can** area, toggle on the actions that you want the collaborator to take. 
+
+   * Send notification: The Agent makes a comment in the update stream, tagging the user that requested the work, assigned the Agent, or that owns the project. 
+   * Upload text-based documents
+   * Mark task complete
+   * Write task fields: Select the forms and fields that the Agent can write to. 
+   * Write project fields: Select the forms and fields that the Agent can write to. 
+
+1. Click **Save**.
+
+</div>
 
 For more information on Work Agents, including how to assign them to tasks, see [Use Work Agents](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md).
 
@@ -219,11 +305,17 @@ You may find the following best practices helpful when creating an agent to use 
 
 The Project Coordinator is an out-of-the-box collaborator that monitors project status and helps keep work on track. Unlike Work Agents, the Project Coordinator does not require you to configure an external agent.
 
+
 {{step-1-to-setup}}
 
 1. In the left navigation, click **AI Collaborators**.
 1. Click **New Collaborator** in the upper-right corner of the screen.
-1. Select **Project coordinator**, then click **Continue**.
+1. In the Production environment, select **Project coordinator**, then click **Continue**.
+
+   Or
+
+   <span class="preview">In the Preview environment, on the **Add Collaborator** page, under **Adobe Native Collaborators**, click **Project coordinator**.</span>
+
 1. In the **AI Collaborator Name** field, enter a name for the Project Coordinator. This is the name that appears as the collaborator in your project.
 1. (Optional) In the **AI Collaborator Description** field, enter a description of what the Project Coordinator does or its purpose.
 1. In the **Access Level** field, select an access level for the Project Coordinator. This access level controls what the collaborator can do on projects, in the same way an access level controls what a user can do.
