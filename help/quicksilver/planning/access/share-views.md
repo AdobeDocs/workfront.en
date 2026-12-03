@@ -37,11 +37,11 @@ topic_v2:
 there are several mentions on how to share public links for global record types in secondary workspaces in this articel; you have to update all of these mentions when something changes
 -->
 
-<!--
+
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 {{planning-important-intro}}
 
@@ -195,6 +195,7 @@ Old:
 
 
 * People outside your organization who have access to a view cannot create other views, edit the shared view, or add, delete, or edit record information in the view. 
+* <span class="preview"> Views that contain local fields from the secondary workspace of a global record type are not accessible in any other workspace. Local global record fields are visible only in the workspace where they were created.</span>
 
 ## Share permissions to a view internally
 
@@ -254,7 +255,7 @@ You can share views you created or views you have Manage permissions to with use
 
 1. Click **Save**. 
 
-   The users you shared the view with receive both an in-app and email notification about having permissions to it. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
+   The users you shared the view with receive both an in-app and email notification about having permissions to it. <!--<span class="preview">Shared views display in users' **Shared Views** section. </span>-->
 
 1. Share the copied link with others. Users who receive the link must be active users and log in to Workfront to be able to access the record type page and display it in the selected view.
 
@@ -288,9 +289,9 @@ To share a view publicly in Workfront Planning:
 
    This opens the record type page.
 
-1. From the view tab, do one of the following: 
+1. From the view drop-down menu, do one of the following: 
 
-   * Hover over the tab name of the view you want to share and click the **More** menu ![More menu](assets/more-menu.png) to the right of the view name, then click **Share**. 
+   * Hover over the view name of the view you want to share and click the **More** menu ![More menu](assets/more-menu.png) to the right of the view name, then click **Share**. 
 
    ![More menu for views expanded with share option](assets/more-menu-for-views-expanded-with-share-option.png)
    * Click **Share** > **Share the current view**
@@ -385,9 +386,9 @@ Users who access a link to a view to which they do not have permissions can requ
 {{step1-to-planning}}
 
 1. Open the workspace whose view you want to stop sharing, then click a record type card. This opens the record type page.
-1. From the view tab, do one of the following:
+1. From the view drop-down menu, do one of the following:
 
-   * Hover over the tab name of the view you want to share and click the **More** menu ![More menu](assets/more-menu.png) to the right of the view name, then click **Share**. 
+   * Hover over the view name that you want to share and click the **More** menu ![More menu](assets/more-menu.png) to the right of the view name, then click **Share**. 
 
    * Click **Share** > **Share the current view**
 

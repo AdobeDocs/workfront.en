@@ -35,10 +35,10 @@ topic_v2:
 
 # Share records
 
-<!--
+
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 {{planning-important-intro}}
 
@@ -147,18 +147,17 @@ maybe use the Share record types as example here and touch on the same points: h
 * You cannot share a record with a user that does not have permissions to the workspace or the record type.
 
    If you share a record with someone who is not in the workspace, they are automatically added to the workspace. 
+* When someone shares the link to a record with a user and the user does not gave permissions to view the record, they can request permissions to view it. If the user is a member of the workspace the record is on, the request goes to the record owner. If the user is not a member of the workspace the record is on, their permission request goes to the workspace manager.
+* Users get email and in-app notifications when their permission to a record is changed, not only when a record is first shared with them.
 * A user's access to the record is determined through the combination of the following 3 settings: 
 
    * Their permissions inherited from the record type and workspace
    * Permissions individually added in the record sharing box 
-   * The **Everyone in the workspace can view** setting. 
-   
-      This makes the record viewable by everyone in the workspace 
+   * The **Everyone in the workspace can view** (which is selected by default) setting which makes the record viewable by everyone in the workspace  
 
-      <!--
-      Cannot do this on a record: 
-      * **Only invited people can access**: This is selected by default and allows restricting access to the record to specific people. 
-      -->
+      Or
+
+      <span class="preview">The **Only invited people can access** which allows restricting access to the record to specific people. Users must be in the workspace to be invited to share records.  </span>
 
 * When you share a record with a user, they are added with the same permission as they have on the record type, by default. 
 
@@ -176,6 +175,14 @@ maybe use the Share record types as example here and touch on the same points: h
    For example, if a record is shared with a user with View permissions, and their group with Manage access, they receive Manage permissions to the record.
 
 * If a formula field or a lookup field from a connected record is based on a field on a record on which you have no permissions, you will see the correct calculation which factors in the record you cannot otherwise access.
+
+* When users don't have permissions to a record, the following also occur: 
+
+   * <span class="preview">If permission inheritance is off for the record and the setting **Only invited people can access** is selected, and the user isn't added individually, they have no access.</span>
+   * In connection fields, restricted records don't appear in the picker, and only records the user can view are listed.
+   * If someone else already connected a restricted record, the user doesn't see it. Clicking the field shows an icon with a message that restricted items are connected.
+   * A filter that uses a restricted record shows "Restricted record" instead of its name.
+   * Grouping by a connection field shows "Restricted record" in the group header.
 
    <!--
    Not possible: 
@@ -230,15 +237,10 @@ As a workspace manager, you can adjust permissions to individual records.
       >
       >You cannot share permissions to records that are added in different workspaces. When you share records in bulk, the records must all be created in the same workspace. 
 
-1. (Optional) The **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace. 
-
-   <!--
-   Replace the point above with this at record-level permissions re-release: 
-   1. (Optional and conditional) In the Production environment, the **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace.
-   1. <span class="preview">(Optional and conditional) In the Preview environment, expand the **Everyone in the workspace can view** drop-down menu (which is selected by default), and select **Only invited people can access**, then add the names of people, teams, roles, groups, or companies in the **Grant access to this record** box  and specify the level of access. </span>
-      <span class="preview">No one in the workspace will have access the record by default, and only the people you specify here will have access to the record. </span>
-      <span class="preview">Users you share a record with must have permissions to the workspace and the record type. </span>
-   -->
+1. (Optional and conditional) In the Production environment, the **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace.
+1. <span class="preview">(Optional and conditional) In the Preview environment, expand the **Everyone in the workspace can view** drop-down menu (which is selected by default), and select **Only invited people can access**, then add the names of people, teams, roles, groups, or companies in the **Grant access to this record** box  and specify the level of access. </span>
+   <span class="preview">No one in the workspace will have access the record by default, and only the people you specify here will have access to the record. </span>
+   <span class="preview">Users you share a record with must have permissions to the workspace and the record type. </span>
    
 1. (Optional) Click the avatars of users under the **Inherited permissions from** option to view users, teams, groups, companies, or job roles that inherit permissions from the workspace. <!--logged bug to move "Permissions" to lowercase-->
 

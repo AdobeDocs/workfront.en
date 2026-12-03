@@ -193,7 +193,11 @@ Not sure how to change the request status, but dev also said: Changing the names
    >
    >* You have access to view at least one workspace. 
 
-1. Click into the **What request do you want to submit?** bar to open a list of request forms. 
+1. Click inside the **What request do you want to submit?** conversation box to open a list of request forms
+
+   Or
+
+   <span class="preview">In the Preview environment, click **Request** inside the conversation box. </span>
 1. Select a request form from the list, or begin typing the request form name, then select it when it appears in the list.
 
    A window opens with the request form name at the top.

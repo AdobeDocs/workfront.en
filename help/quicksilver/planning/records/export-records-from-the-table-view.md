@@ -168,10 +168,10 @@ Consider the following when exporting the table view:
 
 To export information from the table view or a record type:
 
-1. Go to a record type page and click a table view tab. 
+1. Go to a record type page and click a table view in the vew drop-down menu. 
 1. Do one of the following:
 
-    * Hover over the table view tab's name, then click the **More** menu ![More menu](assets/more-menu.png) to the right of the view name, then click **Export**.
+    * Hover over the table view's name, then click the **More** menu ![More menu](assets/more-menu.png) to the right of the view name, then click **Export**.
 
     ![More menu on a view](assets/view-more-menu-with-duplicate-option.png)
 

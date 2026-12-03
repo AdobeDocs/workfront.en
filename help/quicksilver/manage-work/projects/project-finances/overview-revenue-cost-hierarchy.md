@@ -16,6 +16,11 @@ feature_v2:
 ---
 # Overview of revenue and cost hierarchy
 
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
+
+
 {{ultimate-package}}
 
 To provide precise financial calculations, Workfront uses the appropriate billing rates when calculating the revenue of a task or project. Job role and user rates must be well-defined at all levels to achieve accurate financial calculations.
@@ -45,6 +50,21 @@ For actual revenue calculations, the billing rates are based on the date for the
 >[!NOTE]
 >
 >Task assignments are not defined with effective dates. Instead, assignments pull the applicable rates from the system, whether from a rate card, user profile, or assignment-level override. Effective dates ensure that the correct rate is applied based on the timing of the work, but they do not directly define the assignments.
+
+<!-- becky check me: Added the next section to explain date effective job roles on users. Confirm: (1) the hierarchy steps below that use the user's primary job role now use the role that is valid on the date of the hours (actual) or across the planned dates (planned, averaged when the roles change); (2) a rate set on the user's profile still comes first; (3) the Exceptions section above says only the Primary role is used. Confirm that this is still true for dated roles. -->
+
+<div class="preview">
+
+### Date effective job roles for users
+
+If a user has date effective job roles, the job role rate in the hierarchies in this article is the rate of the user's job role that is valid on the date of the work:
+
+* For actual cost and revenue, Workfront uses the user's job role on the date the hours were logged.
+* For planned cost and revenue, Workfront uses the user's job roles across the planned dates. If the user's roles change during that period, the rates are averaged.
+
+A rate set directly on the user's profile always takes priority over a job role rate. For information about defining job roles by date, see [Edit a user's profile](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+
+</div>
 
 ## Overview of job role for billing
 
