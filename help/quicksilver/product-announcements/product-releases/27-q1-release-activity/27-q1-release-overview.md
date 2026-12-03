@@ -137,6 +137,24 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">New Add Collaborator page for AI Collaborators</a></p>
+                <p>When you add an AI Collaborator, the new Add Collaborator page organizes custom, Adobe Native, and ready-to-use collaborators, and adds a Triggers area.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">New ready-to-use prebuilt AI Collaborators</a></p>
+                <p>You can now turn on the Metadata Manager, Production Specialist, Version Comparer, and Context Summarizer prebuilt AI Collaborators from the Add Collaborator page.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configure the Intake Coordinator prebuilt AI Collaborator</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
                 <p>Administrators can now configure the Intake Coordinator, a prebuilt AI Collaborator, as a Work Agent that checks issues for missing, unclear, or inconsistent information.</p>
