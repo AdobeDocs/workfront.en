@@ -64,6 +64,8 @@ We have made the following updates to the functionality for copying a view in an
 
 For more information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
+<!--
+
 ## Filter date fields by relative dates in enhanced lists
 
 >[!NOTE]
@@ -77,6 +79,8 @@ You can now filter date fields by relative dates, such as "Is today," "Is yester
 Relative dates are available for enhanced lists where you can apply a filter.
 
 For information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
+-->
 
 ## Updated look and feel for the summary panel for tasks, issues, and documents
 

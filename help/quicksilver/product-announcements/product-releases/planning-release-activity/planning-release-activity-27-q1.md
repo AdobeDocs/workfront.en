@@ -301,6 +301,8 @@ This functionality is available on a record's projects connected page in Plannin
 
 For more information, see [Manage the list view in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
 
+<!--
+
 ## Filter date fields by relative dates in Planning list views
 
 >[!NOTE]
@@ -316,6 +318,8 @@ These options display in a new "Relative dates" section of the filter condition 
 Relative dates are available for filters in the list view in Planning.
 
 For information, see [Manage the list view in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+
+-->
 
 ## Filters for Workfront objects connected record fields
 
