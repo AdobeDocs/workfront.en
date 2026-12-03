@@ -300,7 +300,8 @@ Old note for this section:
 Delete me October 2026
 -->
 
-<!--Old text, Garnik asked me to replace it with the below text instead:
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
 The system generates a Login Attempt audit log entry when a user does one of the following actions:
 
@@ -320,7 +321,8 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
 
-<!-- this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
 
 The audit logs record the following: 
 
