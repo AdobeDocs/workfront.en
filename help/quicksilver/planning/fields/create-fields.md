@@ -245,9 +245,9 @@ For information, see [Import fields from Workfront](/help/quicksilver/planning/f
 
     >[!TIP]
     >
-    >You cannot create fields for global record types in their secondary workspaces <!--in the Production environment-->. 
+    >You cannot create fields for global record types in their secondary workspaces in the Production environment. 
     >
-    ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+    ><span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment. Fields that are local to a secondary workspace are only visible from that workspace. </span>
 
 
 1. Click the card of a record type. 
@@ -305,12 +305,9 @@ For information, see [Import fields from Workfront](/help/quicksilver/planning/f
     
     >[!IMPORTANT]
     >
-    >You cannot change the Field type of the field after you save it. 
-
-    <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+    >* You cannot change the Field type of the field after you save it. 
+    >
+    >* You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
 
 1. Continue with adding each field, as described in the sections below.
 1. (Optional and conditional) After you add a field, hover over the field name in the table view column header and click the **More** drop-down menu, then **Edit field** to edit the field. 
@@ -599,8 +596,25 @@ Currency field types capture information in a number format preceded by a curren
 1. Add the following information in the **New field** tab:
      * **Name**: The name of the field, as it will appear in a table or the record page. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
      * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
-     * **Currency**: The type of currency you want to display in this field. This is a list of currencies according to the International Organizaton of Standardization (ISO). 
+     * **Currency**: The type of currency you want to display in this field. This is a list of currencies according to the International Organization of Standardization (ISO). 
      * **Precision**: The number of decimal places that you want to record for the field. You can display up to 6 decimals.
+     
+     <div class="preview">
+
+     * **Financial Data access type**: Select the option for the type of access to Financial Data that users must have in their access level before they can view or edit this field. Select from the following options; 
+
+        * **No permissions required**: They will need no Financial Data access to access this field. 
+        * **General**: If they have **View General Finance**, they can view the field; if the have **Edit General Finance**, they can edit the field values. 
+        * **Billing**: If they have **View Billing Rates**, they can view the field; if the have **Edit Billing Rates**, they can edit the field values. 
+        * **Cost**: If they have **View Cost Rates**, they can view the field; if the have **Edit Cost Rates**, they can edit the field values. 
+
+        >[!NOTE]
+        >
+        >Only Currency-type fields require permissions to Financial Data. For information, see [Grant access to financial data](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+
+    </div>
+
      * **Allow negative numbers**: Select this option if you want to allow negative currency values in this field. This option is unselected by default. 
      * **Field access**: Indicate the permissions you want other users to have to this field.
 

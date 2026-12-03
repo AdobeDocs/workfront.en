@@ -47,7 +47,11 @@ topic_v2:
 
 You can edit the settings of existing fields in Adobe Workfront Planning. 
 
-For information about creating Adobe Workfront Planning fields, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
+Editing fields is similar to creating them. For information about creating Adobe Workfront Planning fields, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
+
+>[!NOTE]
+>
+>Some information about the fields is not editable after you create and save the field.
 
 This article describes how you can edit the settings for Workfront Planning fields. For information about editing field values for records, see [Edit records](/help/quicksilver/planning/records/edit-records.md).
 
