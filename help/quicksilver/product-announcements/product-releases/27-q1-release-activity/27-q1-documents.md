@@ -12,6 +12,20 @@ This page describes Documents enhancements made with the First Quarter 2027 rele
 
 For a list of all changes available at this point in the First Quarter 2027 release cycle, see [First Quarter 2027 release overview](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
 
+## Delegate unified document approvals
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf during the delegation period. Delegated decisions show both names in the approval workflow, so it's clear who made each decision.
+
+Legacy document and proof approvals remain unsupported.
+
+For more information, see [Delegate approval request](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md).
+
 ## Assess Workfront Fusion scenarios for Adobe cloud storage and unified review and approval
 
 >[!NOTE]
@@ -47,24 +61,6 @@ Adobe Cloud Drive v1.2.0 introduces new ways to upload files, manage sync, and w
 * **Open in Workfront:** Open the Workfront location of an item directly from Finder, File Explorer, or Sync Activity.
 
 For more information, see [Use Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md) and [Troubleshoot Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md).
-
-<!--
-
-## Delegate unified document approvals
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf during the delegation period. Delegated decisions show both names in the approval workflow, so it's clear who made each decision.
-
-Legacy document and proof approvals remain unsupported.
-
-For more information, see [Delegate approval request](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md).
-
--->
 
 <!--
 
