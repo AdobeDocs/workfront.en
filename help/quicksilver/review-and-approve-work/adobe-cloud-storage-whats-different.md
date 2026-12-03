@@ -35,7 +35,7 @@ The biggest day-to-day change with Adobe cloud storage is the new Documents area
 | [Document permissions](#document-permissions) | Documents inherit permissions from the project, task, or issue they're linked to. | You can't share or set permissions on individual documents. You manage all access through the object Share modal in Workfront, which cascades to system-generated document folders.|
 | [Object permissions mapping](#object-permissions-mapping) | Manage and Contribute permissions both map to Edit & Share in Frame.io. View maps to Comment Only. | You manage permissions in Workfront. Both Manage and Contribute users gain external sharing capability in Frame.io. |
 | [Review and approval viewer](#review-and-approval-viewer) | The Frame.io viewer replaces the Workfront Proofing viewer. | It's included for all Workfront users, including External users assigned to a review or approval. It supports markup, time-stamped comments, version history, mobile, 40+ formats, and files up to 500 GB. |
-| [Object naming rules](#object-naming-rules) | Strict naming rules apply: unique names within a portfolio or project, no special characters, no trailing period or space, and a 255-character limit. | Workfront automatically renames objects when conflicts arise. Audit the templates that generate new project names and structure. |
+| [Object naming rules](#object-naming-rules) | Strict naming rules apply: unique names within a portfolio or project, no special characters, no trailing period or space, and a 255-character limit. | Workfront automatically renames invalid characters in portfolio and project names. It displays an error for programs, tasks, issues, and requests. Audit the templates that generate new project names and structure. |
 | [Object portability](#object-portability) | In most scenarios, you can move, copy, and convert objects only between like storage models. | You can convert a legacy object to Adobe cloud storage in three specific cases. Documents and document folders don't move from legacy storage during conversion. |
 | [Capabilities not available](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, the Workfront document viewer, favorite documents, and request documents aren't part of the experience. | Legacy objects retain these capabilities. Workfront Proof won't receive new investment and will be retired in a future release. |
 | [Storage quota](#storage-quota) | Storage is pooled for legacy Workfront projects and Adobe cloud storage projects, at 60 GB per licensed user with no hard cap. | System administrators can view storage usage on the Customer Info page in Setup.|
@@ -107,7 +107,7 @@ The following rules apply to Adobe cloud storage projects:
 | Trailing characters | Programs, portfolios, projects, templates, tasks, issues, and document folders can't have names that end with a period or a space. |
 | Name length limit | Object names are limited to 255 characters. |
 
-If a name conflicts with these rules, Workfront automatically renames the object to resolve the conflict.
+If you enter invalid characters in a portfolio or project name, Workfront automatically renames the name. If you enter invalid characters in a program, task, issue, or request name, Workfront displays an error.
 
 >[!TIP]
 >
@@ -158,4 +158,4 @@ For more information, see the Reviewing and approving assets and videos FAQ in [
 
 Existing Workfront Fusion scenarios built on legacy proofing don't automatically work against Adobe cloud storage projects. Proof-specific modules, webhooks, and API endpoints have direct equivalents in some cases and significant changes in others. Scenarios scoped to legacy projects continue to work as they do today.
 
-For detailed information about the impact on common scenario types and how to classify each scenario as Edit, Rebuild, or Retire based on its functionality, see [Update Workfront Fusion scenarios for unified review and approval](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md).
+For detailed information about the impact on common scenario types and how to classify each scenario as Edit, Rebuild, or Retire based on its functionality, see [Update Workfront Fusion scenarios for unified review and approval](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).

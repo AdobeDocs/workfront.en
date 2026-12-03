@@ -31,11 +31,9 @@ topic_v2:
 
 # Adobe Workfront Planning object limitations overview
 
-<!--
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases.</span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
 
 {{planning-important-intro}}
 
@@ -49,7 +47,8 @@ The following table shows the limits for how many objects you can create in Work
 |     Number of workspaces for one Workfront instance                                      |   Unlimited*                                                                                                        |
 |     Number of sections for one workspace                                      |   50                                                                                                         |
 |     Number of record types for one workspace                                            |   100 (this includes record types from all sections and those that are created when using a workspace template)  |
-|     Number of records for one record type                                               |   25,000                                                                                                        |
+|     Number of records for one record type in Production                                               |   25,000                                                                                                        |
+|     <span class="preview">Number of records for one record type in Preview</span>                                               |   <span class="preview">Planning Select: 25,000 <br> Planning Prime: 50,000 <br> Planning Ultimate: 100,000</span>                                                      |
 |     Number of records for one workspace                                               |   Planning Select: 25,000 <br> Planning Prime: 500,000 <br> Planning Ultimate: 1,000,000                                                      |
 |     Number of total records for one instance of Workfront Planning                                               |   Planning Select: 500,000 <br> Planning Prime: 2,000,000 <br> Planning Ultimate: Unlimited                                                                                                       |
 |     Number of fields for one record type or taxonomy                            |   500                                                                                                           |
@@ -73,6 +72,13 @@ The following table shows the limits for how many objects you can create in Work
 | Number of hierarchies in a workspace | 5 |
 | Number of records from a parent record type connected to one record from a child record type, inside a hierarchy | 10 |
 | Number of records connected to one record in a multi-select connection type, without a hierarchy configured between the records | 500 |
+|<span class="preview">Number of lookup fields per record type</span>| 40 |
+|<span class="preview">Number of long-text lookup fields per record type</span>| 5 |
+|<span class="preview">Number of characters in the value of a single long-text lookup field cell (in the table view)</span>| 50,000 characters |
+|<span class="preview">Number of workspaces a global record type can be imported into </span>| 100 |
+|<span class="preview">Number of fields a global record type can have </span>| <span class="preview">500 in the primary original workspace <br> 100 local fields in all other secondary workspaces</span> |
+
+
 
 *We recommend to not have too many workspaces, as they could become hard to manage and your workflows might be too fragmented.
 

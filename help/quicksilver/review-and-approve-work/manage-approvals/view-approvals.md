@@ -64,7 +64,7 @@ For information about associating approvals with work in Workfront, see [Associa
   <tr> 
    <td role="rowheader">Adobe Workfront license</td> 
    <td>
-   <p></p>Contrbute or higher</p>
+   <p></p>Light or higher</p>
    <p>Review or higher</p>
    </td> 
   </tr> 

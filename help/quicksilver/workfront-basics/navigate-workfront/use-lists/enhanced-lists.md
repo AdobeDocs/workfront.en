@@ -94,8 +94,25 @@ Below are some types of Workfront object lists that use the enhanced list format
 | All versions view of a document | Project > Documents > Document Details > All Versions |
 | Boards Admin View | Boards > Admin View |
 | Documents on Adobe cloud storage | Project, task, issue, portfolio, program, template, template task > Documents |
-| Lists of scenario plans and initiatives | Main Menu > Scenarios |
+| Lists of scenario plans <!--and initiatives--> | Main Menu > Scenarios |
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
+<!--
+| <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
+| <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
+| <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
+| <span class="preview">List of group schedules</span> | <span class="preview">Setup > Groups > Group > Schedules</span> |
+| <span class="preview">List of access levels</span> | <span class="preview">Setup > Access Levels</span> |
+| <span class="preview">List of Email Templates</span> | <span class="preview">Setup > Email > Notifications > Email Templates</span> |
+| <span class="preview">List of Reminder Notifications</span> | <span class="preview">Setup > Email > Notifications > Reminder Notifications</span> |
+| <span class="preview">List of Expense Types</span> | <span class="preview">Setup > Expense Types</span> |
+| <span class="preview">List of Billing records for a project</span> | <span class="preview">Project > Billing records</span> |
+| <span class="preview">List of Milestone Paths</span> | <span class="preview">Setup > Processes > Milestone Paths</span> |
+-->
+<!--
+| List of expense types | Setup > Expense Types |
+| List of rate cards | Setup > Rate Cards |
+-->
+
 
 <!--
 
@@ -111,11 +128,15 @@ Last, under Scenario Planner
 
 ## Add items to an enhanced list
 
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
 Depending on which enhanced list you are viewing, do one of the following:
 
-1. Click the blue button on the upper right of the list. This option opens a dialog where you can enter information. The data is saved as a new row in the table.
+1. Click the **New** or **Add** blue button on the upper right of the list. This option opens a dialog where you can enter information. The data is saved as a new row in the table.
 
-   OR
+   Or
 
 1. Click **New row** at the bottom of the list. This option adds a new row to the table. Double-click in a cell to enter information in it. Each cell represents a field for the list item. Fields must exist before you see them in the list.
 
@@ -145,6 +166,19 @@ Depending on which enhanced list you are viewing, do one of the following:
    >Note that not all lists support all field types.
 
 ![Enhanced list example](assets/glist-exchange-rates.png)
+
+## Edit items inline
+
+Some enhanced lists allow you to edit objects inline. When you edit the information on objects displayed in a list, the object updates immediately.
+
+On the list:
+
+1. Locate the item you want to edit, then click inside any field in the list.
+1. Edit the information inside this cell, then press Enter.
+1. Press Tab to move to the next editable cell.
+1. After you finish modifying all the cells, press Enter to save your changes.
+
+![Edit enhanced list inline](assets/edit-enhanced-list-inline.png)
 
 ## Edit items using the action bar
 
@@ -246,6 +280,25 @@ To add and remove columns:
 >
 >Not all enhanced lists have all the elements described in this section.
 
+To view the total number of items in a list, do one of the following:
+
+* In the Production environment: 
+
+   1. Open an enhanced list. 
+   1. Scroll to the bottom of the list. 
+
+      The total number of items, taking into account any filters applied, displays in the lower-right corner of the list. 
+
+<div class="preview">
+
+* In the Preview environment: 
+
+   1. Open an enhanced list. 
+   1. When available, view the total number of items to the left of the quick search box, in the upper-right corner of the list. 
+   1. (Conditional) If there are items not displaying on the screen by default, scroll the page to display more.
+
+</div>
+
 To change the row height in a view:
 
 1. Click the **Row height** icon ![Row height icon](assets/row-height-icon.png) in an enhanced list. 
@@ -284,14 +337,14 @@ To apply or create a view:
 
 1. Click the **Views** dropdown and select an existing view to apply it to the list
    
-   OR
+   Or
 
    Click **New view** to create one.
 
 1. (Conditional) For adding a new view, enter a name for the view, then click **Create**.
 1. (Optional) Hide, show, or rearrange the columns. For more information, see [Customize columns in an enhanced list](#customize-columns-in-an-enhanced-list).
 1. (Optional) Filter the list. For more information, see [Filter items in an enhanced list](#filter-items-in-an-enhanced-list).
-1. (Optional) Group the items in the list. For more information, see [Group items in an enhanced list](#group-items-in-an-enhanced-list).
+1. (Optional) Group the items in the list. For more information, see the section [Group items in an enhanced list](#group-items-in-an-enhanced-list) in this article.
 
    Changes to views are saved automatically. The next time you apply this view, the column and filter settings remain the way you set them.
 
@@ -301,13 +354,15 @@ To apply or create a view:
 >
 >Not all enhanced lists have all the elements described in this section.
 
-In the **Views** dropdown, you may see three categories of views:
+In the **Views** dropdown, you may see views organized in three sections: 
 
 * **System Views**: Views that the system administrator assigned to you. You cannot share System views.
 * **Shared Views**: Views that have been shared with you by other users.
 * **My Views**: Views that you created and can share with others. You can share views with other users, teams, or groups.
 
 When you share a view, all of the view elements (columns, filters, and groupings) are included.
+
+You can also create custom sections. For information, see the [Create custom sections for views](#create-custom-sections-for-views) section in this article.
 
 To share a view:
 
@@ -336,7 +391,7 @@ To share a view:
 
 When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
 
-1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and which want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and which want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences** .
 
    A new view is created automatically. The name of the copied view follows the following pattern: `Original view name (copy)`and it displays in the **My Views** section of views.
    
@@ -344,7 +399,78 @@ When a view is shared with you to which you do not have permission to edit, you 
 
    >[!NOTE]
    >
+   >The **Copy with preferences**  option is only available when you have made changes to a view that was shared with you.
+
+<!--
+At release, replace "Copy a view" section above with this:
+
+### Copy a view
+
+Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
+
+#### Copy a view in the Production environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
+
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
+
+   >[!NOTE]
+   >
    >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
+
+<div class="preview">
+
+#### Copy a view in the Preview environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+There are two ways to copy a view:
+
+* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option removes any settings that you changed in the view and copies the original settings.
+
+* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option copies all modifications that you have made to the view settings.
+
+To copy a view with its original settings:
+
+1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy** option is available on all views.
+
+To copy a view with your modifications:
+
+1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
+
+</div>
+
+-->
 
 ### Reset a view
 
@@ -422,6 +548,26 @@ Filters help you reduce the amount of information you display in the list.
 1. In the Filter box, click **Add condition**.
 1. Select a field to filter by.
 1. Select a filter modifier, such as "Is any of," "Is none of," "Is before," or "Is after." The modifier options are different depending on the type of field you are filtering by.
+
+   <!--
+
+   >[!TIP]
+   >
+   >   <span class="preview">When you filter by date, you can apply relative dates to make the filter more flexible. The results update every time the view loads without having to modify the filter. Choose from the following relative dates: </span>
+   >
+   >    <div class="preview">
+   >
+   >   * **Is today**
+   >   * **Is yesterday**
+   >   * **Is tomorrow**
+   >   * **Is this month**
+   >   * **Is last month**
+   >   * **Is next month**
+   >
+   >  </div>
+
+   -->
+
 1. Select the field value or values. Depending on the field type you are filtering by, you might be prompted to select the item from a list, search for it, or use a calendar to select a date range.
     
    ![Filter in enhanced lists](assets/glist-filter-with-options.png)
@@ -506,18 +652,67 @@ To sort individual columns:
    >
    >The sorting order differs based on the field type you sort by. 
 
-### Search in an enhanced list
+## Search in an enhanced list
 
 >[!NOTE]
 >
 >Not all enhanced lists have all the elements described in this section.
 
-1. Type a keyword you want search by in the Search box in the upper-right corner of the list. The results are highlighted in the list as you type.
+1. Type a keyword you want search by in the **Search** box in the upper-right corner of the list. 
+
+   In the Production environment, the results are highlighted in the list as you type.
+
+   <span class="preview">In the Preview environment, the list is filtered to display only the items that match the search criteria. The total number of records to the left of the quick search box is replaced by the number of items found.</span>
 
    ![Search term highlighted](assets/glist-search-highlighted.png)
 
    >[!NOTE]
    >
    >The search looks at all columns in all list items. If the list is long, the search includes items that you may need to scroll to see. When the list is filtered, the search only looks at what is currently displayed.
+
+## Export an enhanced list
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+You can export some of the information in an enhanced list to a .CSV or an Excel file.
+
+1. From an enhanced list, click **Export** in the upper-right corner of the page.
+1. Select one of the following options: 
+
+   * CSV
+   * XLSX
+1. Browse for a place to save the file, then save it. 
+
+<!--
+
+<div class="preview">
+
+## Create custom sections for views
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+In addition to the default sections that list views are organized by, you can add custom sections.
+
+1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+
+   Or
+
+   Click **New section** to create a section.
+
+   The **New section** box opens.
+1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+
+
+   The view you selected is placed under the new section. You can move views between sections any time.
+   Sections you create are visible only to you. Other users can create their own sections.
+
+1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+
+</div>
+-->
 
 

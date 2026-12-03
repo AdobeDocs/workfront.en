@@ -25,6 +25,90 @@ This article describes the features that are releasing for Workfront Planning du
 
 For a list of all features released for Adobe Workfront Planning, see [Adobe Workfront Planning release activity: article index](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
 
+## New Workfront templates: Create project with AEM workflow and Create multiple records
+
+>[!NOTE]
+>
+>Preview: November 12, 2026
+>Production fast release: November 12, 2026
+>Production for everyone: November 12, 2026
+>[!BADGE Off schedule]{type=Neutral}
+
+Two new automation templates are now available in Workfront Fusion.
+
+* **Create project with AEM workflow:** Creates a project from a project template, and optionally creates the AEM linked folders that are configured for the project template and links them to the new project.
+* **Create multiple records:** Creates one or more records on a record type, with one new record for each choice in a multi-select or connected field on the current record. Each new record is linked back to the current record, and you map the fields that are copied to the new records.
+
+For information, see [Configure Workfront Planning automations](/help/quicksilver/planning/records/configure-automations-to-create-records.md).
+
+## Share a Planning automation
+
+>[!NOTE]
+>
+>This feature has been temporarily removed from all environments, and will be enabled at a future date.
+>[!BADGE Off schedule]{type=Neutral}
+
+New Workfront Planning automations are now available only to their owner by default, instead of being shared automatically with everyone in the workspace. Owners can choose who gets access by sharing the automation with others. You can give other users a **Manage**, **Edit**, or **Run** access level. Existing automations stay shared with their workspace users, so current access isn't affected.
+
+For information, see [Configure Workfront Planning automations](/help/quicksilver/planning/records/configure-automations-to-create-records.md).
+
+## Environment Promotion available for Workfront Planning
+
+>[!NOTE]
+>
+>Production and Sandboxes fast release: November 12, 2026
+>Production, Preview, Sandboxes for everyone: December 17, 2026
+>[!BADGE Off schedule]{type=Neutral}
+
+>[!NOTE]
+>
+>Environment Promotion for Workfront Planning is available only to customers who have purchased a Workfront Planning package in addition to a Workflow package. It is not available to customers who have purchased Workfront Planning as a standalone product.
+
+Workfront administrators can now promote Workfront Planning workspaces and their objects from one environment to another, so you no longer need to rebuild configurations manually. This saves time and reduces the errors that come with manual setup.
+
+Records, automations, and fields that don't belong to the exported workspaces cannot be promoted.
+
+This capability requires Prime or Ultimate Workflow and Planning packages, a Standard license, and Workfront administrator access.
+
+For information, see [Use Environment Promotion for Workfront Planning](/help/quicksilver/planning/general/planning-environment-promotion.md).
+
+## Ideation space for Workfront Planning now available in Open Beta
+
+>[!NOTE]
+>
+>Preview: November 12, 2026
+>Production fast release: November 12, 2026
+>Production for everyone: November 12, 2026
+>[!BADGE Concurrent release]{type=Neutral}
+
+>[!NOTE]
+>
+>This capability is available as an open beta program. Ideation space is available only to customers who have purchased a Workfront Planning package in addition to a Workflow package. It is not available to customers who have purchased Workfront Planning as a standalone product.
+
+Workfront Planning now includes Ideation space, a collaborative area where teams can capture, organize, refine, and evaluate ideas before turning them into actionable work. Ideation space helps stakeholders centralize brainstorming, align on priorities, and seamlessly move approved concepts into planning workflows.
+
+Using the CX Enterprise Coworker, you can now create ideation briefs which you can export to files or to Workfront Planning records.
+
+With Ideation space, you can:
+
+* Capture and collaborate on ideas with your teams and stakeholders.
+* Organize, evaluate, and prioritize ideas with visibility into the intake process.
+* Turn approved ideas into planning records and workflows.
+
+For more information, see [Get started with the Ideation space for Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).
+
+## Improved conflict detection in dependent fields when submitting requests
+
+>[!NOTE]
+>
+>Preview: November 5, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+When you submit a request where a dependent connected field has a dependency conflict, the system displays an error and prevents you from submitting the request until the conflict is resolved. Requests that have not been approved yet also display any conflicts caused by later changes to dependent fields in rule setup, both when you view and when you edit a request.
+
+For information, see [Submit Adobe Workfront Planning requests to create records](/help/quicksilver/planning/requests/submit-requests.md).
+
 ## Better visibility of quick search findings in the table view
 
 >[!NOTE]
@@ -61,13 +145,15 @@ PLACEHOLDER: The release note field on the Workfront task points to an anchor st
 >Production fast release: November 12, 2026
 >Production for everyone: January 21, 2027
 
-When two connected global record types are added to a secondary workspace, you can now turn off cross-workspace connectivity and still link records locally. Each secondary workspace sees only its own records for both record types and can connect them to each other. Records from the global workspace and other secondary workspaces are no longer shown.
+When two connected global record types are added to a secondary workspace, you can turn off cross-workspace connectivity and still link records locally.  
+
+Each secondary record type displays only its own records for both record types and can connect them to each other. Records from the global workspace and other secondary workspaces are no longer shown. 
 
 Prior to this enhancement, if cross-workspace connectivity was turned off for connected global record types, secondary workspaces couldn't link their own records to each other. If it was turned on, users could see and link records from the global workspace and all other secondary workspaces.
 
 For more information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
-## See the total record count in table views
+## View the total record count in the table, timeline and list views 
 
 >[!NOTE]
 >
@@ -75,9 +161,11 @@ For more information, see [Cross-workspace record type overview](/help/quicksilv
 >Production fast release: November 12, 2026
 >Production for everyone: January 21, 2027
 
-The table view now shows the total number of records, and the count updates automatically as you apply filters, search, or change the view. The record count always reflects your full filtered results and respects your permissions.
+The table, timeline and list views now show the total number of records and the count updates automatically as you apply filters, search, or change the view. The record count always reflects your full filtered results and respects your permissions. 
 
-For information, see [Manage the table view](/help/quicksilver/planning/views/manage-the-table-view.md).
+The record count displays to the left of the quick search box, in the upper-right corner of the table, timeline, or the list view.  
+
+For more information, see [Manage the table view](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 <!--
 
@@ -193,8 +281,6 @@ For more information, see [Configure business rules](/help/quicksilver/planning/
 
 ## Improved performance with incremental data loading in the table and timeline views
 
-<!-- NOTE FROM CSV: Must check with Lilit whether this will come to the timeline view in addition to the table (Lilit said yes; this was messaged before but pulled). The second bullet will change; check with Lilit first. -->
-
 >[!NOTE]
 >
 >Preview: October 29, 2026
@@ -203,8 +289,10 @@ For more information, see [Configure business rules](/help/quicksilver/planning/
 
 To improve performance on a large number of records, we have made the following improvements to the table and timeline views:
 
-* The view now loads the first 500 records initially, with additional records loaded automatically as you scroll in batches of 500.
-* Quick search and grouping impact only the records currently loaded in the view.
+* The table view now loads the first 500 records initially, with additional records loaded automatically as you scroll in batches of 500.  
+* The timeline view has a similar behavior but loads 1000 records at one time with the next 1000 loaded as you scroll.  
+* Quick search applies for all records, not just the ones that display in the current view. More records load, as you scroll in both the timeline and the table views. 
+* When applying a quick search in the timeline view and there are more than 1000 items found, you can click Load more at the bottom of the timeline to display more records that match the search. 
 
 For information, see [Manage the table view](/help/quicksilver/planning/views/manage-the-table-view.md) and [Manage the timeline view](/help/quicksilver/planning/views/manage-the-timeline-view.md).
 

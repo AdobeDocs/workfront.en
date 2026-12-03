@@ -30,11 +30,11 @@ role_v2:
 
 # Overview of sharing permissions in Adobe Workfront Planning 
 
-<!--
+
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 {{planning-important-intro}}
 
@@ -301,6 +301,12 @@ You can grant the following permissions to the field values by sharing a field:
 | View   | ✓      | ✓    |
 
 Users must have at least View permissions to the record type to access the fields. 
+
+<div class="preview">
+
+Additional access to Financial Data in a user's access level might be required to access currency-type fields. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
+
+</div>
 
 ### Permissions to views
 

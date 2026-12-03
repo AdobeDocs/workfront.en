@@ -21,10 +21,8 @@ role_v2:
 
 # Set default permissions for records 
 
-<!--
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
 
 {{planning-important-intro}}
 
@@ -100,6 +98,11 @@ Consider the following as you configure default record permissions:
 
 ## Configure default record permissions for a workspace
 
+>[!IMPORTANT]
+>
+><span class="preview">It is no longer possible to configure default record permissions for a workspace in the Preview environment.</span>
+
+
 1. Go to a workspace > **More** menu ![More menu](assets/more-menu.png) > **Settings** > **Record types**.
 
     ![Workspace Record types settings area](assets/workspace-record-types-settings-area.png)
@@ -125,6 +128,10 @@ Consider the following as you configure default record permissions:
 
 ## Configure default record permissions for a record type
 
+Depending on which environment you use to access records, configuring default record permissions for a record type differs. 
+
+### Configure default record permissions for a record type in Production
+
 1. Go to a record type > **More** menu ![More menu](assets/more-menu.png) > **Settings** > **Record settings**.
 
     ![Record settings tab in the record type Settings area](assets/record-settings-tab-in-record-type-settings-area.png)
@@ -142,3 +149,27 @@ Consider the following as you configure default record permissions:
     >* You can only select entities that already have Contribute or Manage permissions to the record type.
 
     Changes are saved automatically. Once saved, the rule takes effect immediately and automatically applies to all records created for that record type going forward.
+
+
+<div class="preview">
+
+### Configure default record permissions for a record type in Preview
+
+1. Go to a record type > **More** menu ![More menu](assets/more-menu.png) > **Settings** > **Record settings**.
+
+    ![Record settings tab in the record type Settings area](assets/record-settings-tab-in-record-type-settings-area-with-only-invited-drop-down.png)
+1. Select **Everyone with access to the record type can view** in the permissions drop-down menu, to give everyone access to view all records in this record type. 
+1. (Optional) Deselect the **Turned off** setting for **Inherited permissions** from the record type. No user will inherit permissions from the record type when this is deselected. 
+
+    Record creators always have permissions to manage their records. 
+
+1. From the permissions drop-down menu, select **Only invited people can access**, then add users, groups, teams, roles or companies in the **Select people** field.
+1. Adjust the permissions for each entity you added. 
+
+    >[!NOTE]
+    >
+    >The record creator is always included and cannot be removed.
+
+    Changes are saved automatically. Once saved, the rule takes effect immediately and automatically applies to all records created for that record type going forward.
+
+</div>

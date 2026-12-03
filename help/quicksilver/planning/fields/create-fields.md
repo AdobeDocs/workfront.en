@@ -47,11 +47,11 @@ Do we need this for FORMULAS: when we release permissions to RECORDS and we rele
 
 # Create fields
 
-<!--
+
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
 
 {{planning-important-intro}}
 
@@ -178,6 +178,14 @@ Old:
 </table>
 -->
 
+
+## Considerations about record fields
+
+* You can create fields only from the table view. 
+* In the Production environment, newly added fields are added and are visible from all table views.
+    
+    <span class="preview">In the Preview environment, newly added fields are added as hidden fields in all table views that contain them. The new fields are visible in the view you use to add them. </span>
+
 ## Create fields by connecting record types 
 
 You can create linked record fields when you add a new connection between two record types, or a record type and an object types from other applications. 
@@ -235,6 +243,13 @@ For information, see [Import fields from Workfront](/help/quicksilver/planning/f
 
     The workspace opens and the record types display. 
 
+    >[!TIP]
+    >
+    >You cannot create fields for global record types in their secondary workspaces in the Production environment. 
+    >
+    ><span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment. Fields that are local to a secondary workspace are only visible from that workspace. </span>
+
+
 1. Click the card of a record type. 
 
     All existing records associated with the record type display in the rows of the table view. 
@@ -290,12 +305,9 @@ For information, see [Import fields from Workfront](/help/quicksilver/planning/f
     
     >[!IMPORTANT]
     >
-    >You cannot change the Field type of the field after you save it. 
-
-    <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+    >* You cannot change the Field type of the field after you save it. 
+    >
+    >* You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
 
 1. Continue with adding each field, as described in the sections below.
 1. (Optional and conditional) After you add a field, hover over the field name in the table view column header and click the **More** drop-down menu, then **Edit field** to edit the field. 
@@ -320,6 +332,10 @@ Single-line text fields capture limited alphanumeric information. For example,  
 1. Add the following information in the **New field** tab:
      * **Name**: The name of the field, as it will appear in a table or the Details page of the record. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
      * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column header in a table, or  when you click the information icon next to the field name in the record's details page.
+     
+     * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
+
+     * **Field access**: Indicate the permissions you want other users to have to this field.
 1. Click **Create**. 
 
     The new single-line field is added as a column to the record type, and its values can be associated with records. 
@@ -346,6 +362,7 @@ Paragraph fields capture additional alphanumeric information about a record, sim
 1. Add the following information in the **New field** tab:
      * **Name**: The name of the field, as it will appear in a table or the Details page of the record. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
      * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
 1. Click **Create**. 
 
     The new paragraph field is added as a column to the record type, and its values can be associated with records.   
@@ -402,6 +419,7 @@ You can use a multi-select field to capture additional information in any format
     > ![Show value toggle](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Optional) Use the choice values in your API calls and other integrations.  
+1. Update the **Field access** field, to indicate the permissions you want other users to have to this field.
 
 ### Single-select {#single-select}
 
@@ -452,6 +470,7 @@ Single-select fields capture additional information in any format by selecting o
     > ![Show value toggle](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Optional) Use the choice values in your API calls and other integrations. 
+1. Update the **Field access** to indicate the permissions you want other users to have to this field.
 
 ### Date {#date}
 
@@ -473,11 +492,12 @@ You can use a date field to capture additional information in date and time form
         * **Long** June 9, 2026
         * **Include time**: Select this option if you want to include a time stamp. This is unselected by default. You cannot include a time after you save the field. 
     
-    * Select from the following options:
+     * Select from the following options:
     
         * **24hr**: For example: 18:00
         * **12hr**: For example: 6:00 PM
         * **Show the same time zone to all users**, then select a **Time zone**: Select this if you want to show the same time stamp for all people viewing the field, regardless of their user's time zone. The time zone selected is added to the column header for this field.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
 
 1. Click **Create**. 
 
@@ -502,8 +522,12 @@ Number field types capture information in a number format.
 
     * **Name**: The name of the field, as it will appear in a table or the record page. 
     * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page. 
+    
+    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
+    
     * **Precision**: The number of decimal places that you want to record for the field. You can display up to 6 decimal places.
     * **Allow negative numbers**: Select this option if you want to allow negative numbers in this field. This option is unselected by default. 
+    * **Field access**: Indicate the permissions you want other users to have to this field.
     
     >[!NOTE]
     >
@@ -543,6 +567,7 @@ Percentage field types capture information in a number format followed by a perc
         * **Number**: The percent value displays as a number followed by the percentage sign. 
         * **Bar**: The percent value displays as a bar next to the percentage number. The fill color of the bar indicates the percent value. This is the default selection. 
         * **Circle**: The percent value displays as the outline of a circle next to the percentage number. The fill color of the circle's outline indicates the percent value.
+    * **Field access**: Indicate the permissions you want other users to have to this field.
 
     >[!NOTE]
     >
@@ -571,9 +596,27 @@ Currency field types capture information in a number format preceded by a curren
 1. Add the following information in the **New field** tab:
      * **Name**: The name of the field, as it will appear in a table or the record page. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
      * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
-     * **Currency**: The type of currency you want to display in this field. This is a list of currencies according to the International Organizaton of Standardization (ISO). 
+     * **Currency**: The type of currency you want to display in this field. This is a list of currencies according to the International Organization of Standardization (ISO). 
      * **Precision**: The number of decimal places that you want to record for the field. You can display up to 6 decimals.
+     
+     <div class="preview">
+
+     * **Financial Data access type**: Select the option for the type of access to Financial Data that users must have in their access level before they can view or edit this field. Select from the following options; 
+
+        * **No permissions required**: They will need no Financial Data access to access this field. 
+        * **General**: If they have **View General Finance**, they can view the field; if the have **Edit General Finance**, they can edit the field values. 
+        * **Billing**: If they have **View Billing Rates**, they can view the field; if the have **Edit Billing Rates**, they can edit the field values. 
+        * **Cost**: If they have **View Cost Rates**, they can view the field; if the have **Edit Cost Rates**, they can edit the field values. 
+
+        >[!NOTE]
+        >
+        >Only Currency-type fields require permissions to Financial Data. For information, see [Grant access to financial data](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+
+    </div>
+
      * **Allow negative numbers**: Select this option if you want to allow negative currency values in this field. This option is unselected by default. 
+     * **Field access**: Indicate the permissions you want other users to have to this field.
 
     >[!NOTE]
     >
@@ -594,6 +637,7 @@ You can use the Checkbox field type to add a single checkbox option to a record.
 1. Add the following information in the **New field** tab:
      * **Name**: The name of the field, as it will appear in a table or the record page. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
      * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
 1. Click **Create**.
 
     The new checkbox field is added as a column to the record type, and its values can be associated with records.   
@@ -613,6 +657,7 @@ For more information, see [Formula fields overview](/help/quicksilver/planning/f
    * **Name**: Enter a name for the new field.
    * **Description**: Add information about the new field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
    * **Formula**: Start typing at least one character to access an expression, then select it when it displays in the list. 
+   * **Field access**: Indicate the permissions you want other users to have to this field.
   
 1. Click the selected expression to reveal the definition and view its formatting. 
 
@@ -707,6 +752,8 @@ You can use the People field type to add a user to a record. This is a type-ahea
     >[!TIP]
     >
     >Deactivating users chosen as default users in this setting preserves the users's names as the default. It does not remove the deactivated user from the field value and there is no indication to others that the user was deactivated.   
+
+1. Update the **Field access** field to indicate the permissions you want other users to have to this field.
 
 1. Click **Create**.
 

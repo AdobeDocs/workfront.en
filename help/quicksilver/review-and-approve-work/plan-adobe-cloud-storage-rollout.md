@@ -68,7 +68,7 @@ Adobe cloud storage enforces strict naming rules, and Workfront automatically re
 
 ### Plan around Workfront Fusion
 
-Existing proof-based Fusion scenarios continue to work on legacy projects but don't automatically work against Adobe cloud storage projects. Before you bring teams that depend on those scenarios onto Adobe cloud storage, classify each scenario as Edit, Rebuild, or Retire. For more information, see [Update Workfront Fusion scenarios for unified review and approval](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md).
+Existing proof-based Fusion scenarios continue to work on legacy projects but don't automatically work against Adobe cloud storage projects. Before you bring teams that depend on those scenarios onto Adobe cloud storage, classify each scenario as Edit, Rebuild, or Retire. For more information, see [Update Workfront Fusion scenarios for unified review and approval](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).
 
 ### Plan for reporting changes
 
