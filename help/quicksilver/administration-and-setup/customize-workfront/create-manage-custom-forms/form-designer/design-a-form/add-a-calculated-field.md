@@ -61,6 +61,8 @@ A calculated custom field can contain:
 >
 >Changes to a direct field automatically trigger an update of the calculated field's value. (Direct fields are fields available in the Workfront API Explorer, or custom fields in a custom form attached to an object.) Changes to a reference or formula require a manual recalculation of the field values.
 
+<span class="preview">To reuse an expression across multiple custom forms, you can reference a formula constant in your calculation. For more information, see [Create and use formula constants](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
+
 ## Access requirements
 
 +++ Expand to view access requirements for the functionality in this article.
@@ -327,6 +329,8 @@ To reuse an existing calculated custom field:
       Expand an object name under **Fields** to see all of the fields available for that object. The list is limited to 200 items. If you know the field name, you can search for it.
 
       You can also start typing an expression or field in the large text box, then select it when it displays. Each item displays with an "F" for field or an "E" for expression.
+
+      <span class="preview">To insert a reusable expression, select a formula constant in the **Formula constants** section. For more information, see [Create and use formula constants](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
       If you type an opening parenthesis, the closing parenthesis is added automatically.
 
