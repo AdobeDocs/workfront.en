@@ -2248,6 +2248,7 @@ feature-set: Workfront
     * [Cross-workspace record types overview](planning/architecture/cross-workspace-record-types-overview.md)
     * [Configure cross-workspace capabilities for record types](planning/architecture/configure-record-type-cross-workspace-capabilities.md)
     * [Configure record type business rules](planning/architecture/configure-business-rules.md)
+    * [Configure custom quarters for Adobe Workfront Planning](planning/architecture/configure-dates-and-events-for-planning.md)
     * [Configure the Settings area of a record type](planning/architecture/configure-record-type-settings.md)
     * [Add existing record types from another workspace](planning/architecture/add-existing-record-types-from-another-workspace.md)
     * [Connect record types overview](planning/architecture/connect-record-types-overview.md)

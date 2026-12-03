@@ -674,6 +674,22 @@ Update the timeline view settings to indicate what and how information displays 
 
 1. (Optional) If you are using the **Breakdown** option, repeat the steps starting with step 4 for each connected record displayed in the timeline. 
 
+1. <span class="preview">Click **Holidays and events**. If your Workfront administrator added holiday and event calendars to your system, select which ones you would like to see in your timeline.</span>
+
+1. <span class="preview">Choose from the following:</span>
+
+    * <span class="preview">Select **Custom events** to see events</span>
+    * <span class="preview">Select a calendar under **Holidays** to see that country's holidays</span>
+
+    <span class="preview">Both options are selected by default, if available.</span>
+
+1. <span class="preview">(Conditional and optional) If you are a System administrator, click one of the following to go to the Setup area and set up events or holiday calendars:</span>
+
+    * <span class="preview">**Edit event calendars**</span>
+    * <span class="preview">**Edit holiday calendars**</span>
+
+    For information, see [Configure custom quarters for Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
+
 1. Click **Save**.
 
     The records display in the timeline view with the specifications that you selected.
