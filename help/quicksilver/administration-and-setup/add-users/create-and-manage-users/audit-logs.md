@@ -76,6 +76,7 @@ The following fields are recorded in every audit log entry:
 
 ## Audit log types and the actions that trigger them
 
+* [All Log Types](#all-log-types)
 * [Access Level](#access-level) 
 * [Business Profiles](#business-profiles)
 * [Business Rules](#business-rules)
@@ -94,6 +95,20 @@ The following fields are recorded in every audit log entry:
 * [Tasks & Issues Preferences](#tasks-issues-preferences) 
 * [User](#user)
 <!--* [Login Attempt](#login-attempt) -->
+
+### All Log Types
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
 
 ### Access Level {#access-level}
 
@@ -273,13 +288,20 @@ The system generates a Job Roles audit log entry when a user does one of the fol
 
 For more information about configuring job roles, see [Create and manage job roles](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
+<!--
+
 ### Login Attempt {#login-attempt}
 
-<!--Delete me October 2026-->
+this filter was removed, no longer visible in the UI; however this information is still visible if you choose "All Log Types", so I moved what Garnik Nersisyan told me to update here to that section instead - see slack - https://workfront.slack.com/archives/CK10D8X53/p1795437469739109?thread_ts=1795162441.606009&cid=CK10D8X53
+-->
 
 <!--
-I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+Old note for this section:
+Delete me October 2026
 -->
+
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
 The system generates a Login Attempt audit log entry when a user does one of the following actions:
 
@@ -288,6 +310,7 @@ The system generates a Login Attempt audit log entry when a user does one of the
 * Logs in or logs out of the Workfront API
 
 Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
+-->
 
 <!--
 
@@ -297,6 +320,23 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
+
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
+-->
+
 
 ### Priority {#priority}
 

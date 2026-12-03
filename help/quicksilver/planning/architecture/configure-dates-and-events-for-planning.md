@@ -129,13 +129,17 @@ Depending on what environment you access, configuring custom quarters, dates and
 
 1. (Optional and conditional) To view custom quarters and weeks in Workfront Planning, go to a record type page and open a timeline view. The view displays the new custom quarters and weeks. 
 
+    >[!TIP]
+    >
+    >If you just configured them, you might need to refresh the page.
+
+
     For information, see [Manage the timeline view](/help/quicksilver/planning/views/manage-the-timeline-view.md). 
 
       >[!IMPORTANT]
       >
       > You cannot save your custom quarters if there are gaps or overlaps between the quarters. 
       >![Custom quarters with overlap warning](assets/custom-quarters-with-overlap-warning-red-outline.png)
-      >Gaps and overlaps between the quarters are allowed for [!DNL Workfront] only customers. 
         
     <!--
     1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
@@ -170,6 +174,8 @@ In addition to custom quarters and weeks, you can add custom events and holidays
 #### Configure Custom quarters
 
 1. Start configuring **Dates and events** as described above, then click **Custom quarters**.
+
+    ![Custom quarters for Planning](assets/custom-quarters-in-setup-dates-and-times-for-planning.png)
 
 1. Type a name for the custom quarter. For example, "Fiscal Q1 2021."
 1. Select start and end dates for the custom quarter.
@@ -217,11 +223,14 @@ In addition to custom quarters and weeks, you can add custom events and holidays
 
     ![Regional holidays in Setup](assets/regional-holidays-in-setup.png)
 
-1. Start typing the name of a country in the **Unselected calendars** search box, then click the + icon to add it to the Selected calendars list. 
+1. Start typing the name of a country in the **Unselected calendars** search box, then click the + icon to add it to the **Selected calendars** list, or select individual holidays to add to the calendar. 
 
-    In the calendar preview to the right, you start seeing holidays associated with that calendar. 
+    In the calendar preview to the right, you start seeing holidays associated with that calendar or holidays you picked. 
     
     Workfront configures the available calendars and they cannot be edited. 
+1. (Optional) Expand one of the selected calendars and deselect holidays you do not want to include.
+
+    The calendar saves automatically. 
 
 1. Go to **Main Menu** > **Planning** > a workspace > a record type > a timeline view to view the **Holidays and events** section at the top of the timeline view. You must select to display this section in your view's **Settings**. 
 
@@ -242,8 +251,13 @@ In addition to custom quarters and weeks, you can add custom events and holidays
         >The Custom events calendar is available by default, but an administrator might rename it. 
     * From the **drop-down menu**, select another calendar, or click **New events calendar** to create one. Add a **Name**, then click **Create**.
     * Click **Upload file** to add a CSV, Excel, or iCalendar (.ics)file that contains your events. 
+    * Double-click a day in the calendar to open the **New event** box and add a custom event, choose a **Name**, an **Event calendar**, a **Color**, a **Start date** and an **End date** to save it. 
 
     In the calendar preview to the right, you start seeing events from your selected calendar.   
+
+    The calendar is saved automatically. 
+1. (Optional) To remove an event from the calendar, hover over the name of the event in the list to the left of the calendar, then click **More** > **Delete**. The event is immediately removed from the calendar and cannot be recovered. 
+
 1. Go to **Main Menu** > **Planning** > a workspace > a record type > a timeline view to view the **Holidays and events** section at the top of the timeline view. You must select to display this section in your view's **Settings**. 
 
     For information, see [Manage the timeline view](/help/quicksilver/planning/views/manage-the-timeline-view.md). 

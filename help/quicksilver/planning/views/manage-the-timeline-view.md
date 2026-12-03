@@ -685,9 +685,13 @@ Update the timeline view settings to indicate what and how information displays 
 
 1. <span class="preview">(Conditional and optional) If you are a System administrator, click one of the following to go to the Setup area and set up events or holiday calendars:</span>
 
-    * <span class="preview">**Edit event calendars**</span>
-    * <span class="preview">**Edit holiday calendars**</span>
+    <div class="preview">
 
+    * **Edit event calendars**
+    * **Edit holiday calendars**
+
+    </div>
+    
     For information, see [Configure custom quarters for Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
 
 1. Click **Save**.

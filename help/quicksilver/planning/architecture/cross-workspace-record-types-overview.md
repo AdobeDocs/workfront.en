@@ -190,6 +190,10 @@ The record type configured to be global has the following properties:
     * Create and manage business rules
 
         Business rules added to a record type in the secondary workspace apply only to records in this workspace. 
+
+    </div>
+
+    <div class="preview">
     
     * Add new fields
 
