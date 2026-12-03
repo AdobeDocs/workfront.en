@@ -195,8 +195,6 @@ For more information, see [Configure event notifications for everyone in the sys
 
   For more information about setting up users with administrative user access, see [Grant access to users](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
 
-  <!-- becky check me: The source says the classic bulk user edit keeps the existing dated job role periods when several users are edited at once. Confirm what happens when you change the Primary Role or Other Roles in bulk for users who have dated roles (are the dated roles replaced, or does the change apply only to the current roles?). Confirm whether this note is needed. -->
-
   <div class="preview">If users have job roles that are defined by date, the dates are kept when you edit the users in bulk. To define job roles by date, edit the user's profile. For more information, see <a href="/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md">Edit a user's profile</a>.</div>
 
 * (Conditional) If you selected one or multiple **Other Roles**, the **Percentage of FTE Availability** field displays for each role. Specify what percentage of time of the users' schedules is allocated to each job role. The default value for the Percentage of FTE Availability for the Other Roles is 0%.
