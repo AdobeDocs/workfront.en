@@ -37,7 +37,10 @@ The enhancements on this page are available in the Preview environment. This pag
 * [Agile enhancements](#agile-enhancements)
 * [AI enhancements](#ai-enhancements)
 * [Documents enhancements](#documents-enhancements)
+* [Financial Management enhancements](#financial-management-enhancements)
 * [Project enhancements](#project-enhancements)
+* [Reporting enhancements](#reporting-enhancements)
+* [Requesting enhancements](#requesting-enhancements)
 * [Other enhancements](#other-enhancements)
 
 ### Administrator enhancements
@@ -50,6 +53,73 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><strong>Preview</strong></td>
             <td><strong>Fast release</strong></td>
             <td><strong>Quarterly</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">New system preference to apply advanced display logic in bulk edits</a></p>
+                <p>[!BADGE Workflow Prime or higher]{type=Informative}</p>
+                <p>You can now configure whether advanced display logic works when bulk editing objects, using a new setting in the system preferences.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Convert basic display logic to advanced display logic</a></p>
+                <p>[!BADGE Workflow Prime or higher]{type=Informative}</p>
+                <p>Existing basic display logic is automatically converted to an advanced display logic formula when you turn on the advanced logic option.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Add custom applications as pinned pages in layout templates</a></p>
+                <p>Administrators can now add a custom application as a pinned page in a layout template.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Control MCP tools access by access level</a></p>
+                <p>You can now control what each user can do through the Workfront MCP server by setting an MCP tools access level on each access level.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Share companies</a></p>
+                <p>You can now share companies the same way you share other objects such as projects and tasks.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Custom quarters changes</a></p>
+                <p>The Custom Quarters area in Setup has been renamed to Dates and events, with new sections for customers who also have a Planning package.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Formula constants</a></p>
+                <p>Administrators can now create globally defined, reusable expressions that can be referenced in calculated fields.</p>
+            </td>
+            <td><p>December 2, 2026</p></td>
+            <td><p>TBD</p></td>
+            <td><p>TBD</p></td>
         </tr>
         <tr>
             <td>
@@ -72,8 +142,8 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Mark a custom field as a favorite</a></p>
-                <p>You can now mark a custom field as a favorite so it appears at the top of the available fields when you build filters, views, and groupings, and in the form designer field library.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Mark a custom field as a featured field</a></p>
+                <p>You can now mark a custom field as a featured field so it appears at the top of the available fields when you build filters, views, and groupings, and in the form designer field library.</p>
             </td>
             <td><p>October 29, 2026</p></td>
             <td><p>December 17, 2026</p></td>
@@ -137,6 +207,24 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Planning calendars and timeline events now available through the Workfront MCP server</a></p>
+                <p>You can now create and manage Workfront Planning calendars, holidays, and custom events using the Planning calendar tools in the Workfront MCP server.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configure the Production Specialist prebuilt AI Collaborator</a></p>
+                <p>Administrators can now configure the Production Specialist, a prebuilt AI Collaborator, as a Work Agent that produces images in every size you need.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configure the Intake Coordinator prebuilt AI Collaborator</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
                 <p>Administrators can now configure the Intake Coordinator, a prebuilt AI Collaborator, as a Work Agent that checks issues for missing, unclear, or inconsistent information.</p>
@@ -188,7 +276,16 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><strong>Fast release</strong></td>
             <td><strong>Quarterly</strong></td>
         </tr>
-            <tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Delegate unified document approvals</a></p>
+                <p>You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Assess Workfront Fusion scenarios for Adobe cloud storage and unified review and approval</a></p>
                 <p>You can now use the Fusion migration assessment skill to find out which of your Workfront Fusion scenarios need updates before you move to a version of Workfront that supports Adobe cloud storage and unified review and approval. </p>
@@ -231,17 +328,6 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><p>January 21, 2027</p></td>
         </tr>
 -->
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Delegate unified document approvals</a></p>
-                <p>You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Configure unified review and approval email notifications</a></p>
@@ -253,8 +339,6 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
     </tbody>
 </table>
-
-<!--
 
 ### Financial Management enhancements
 
@@ -269,17 +353,35 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Date effective job roles for users</a></p>
+                <p>You can now give a user different job roles for different time periods, and Workfront uses the roles active on the date of the work to calculate financial information.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Apply markup to billable expenses</a></p>
+                <p>You can now apply markup to billable expenses, which is added to the planned and actual revenue of the project.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Deactivate exchange rates</a></p>
                 <p>System administrators can now deactivate currencies from the list of exchange rates and activate them again later.</p>
             </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
         </tr>
     </tbody>
 </table>
-
--->
 
 ### Project enhancements
 
@@ -292,6 +394,26 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><strong>Fast release</strong></td>
             <td><strong>Quarterly</strong></td>
         </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Project hierarchy now available</a></p>
+                <p>The new Hierarchy area of a project, program, or portfolio shows a collapsible list of all associated projects, tasks, and issues.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Associate projects with a parent project</a></p>
+                <p>You can now group related projects under a parent project to create object hierarchies that represent the relationships between projects.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Resolve comment threads</a></p>
@@ -323,6 +445,106 @@ The enhancements on this page are available in the Preview environment. This pag
     </tbody>
 </table>
 
+### Reporting enhancements
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Feature</strong>
+            </td>
+            <td><strong>Preview</strong></td>
+            <td><strong>Fast release</strong></td>
+            <td><strong>Quarterly</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Include connected Planning records in Workfront object reports in Canvas Dashboards</a></p>
+                <p>You can now include data from Planning records that are connected to a Workfront object in your Canvas Dashboards reports.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Group date fields by time segment in tables and drilldowns</a></p>
+                <p>When you group by a date field in a table or drilldown, you can now select the time segment to group by, such as day, week, month, or year.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Request access to a dashboard you can't view</a></p>
+                <p>You can now request access directly from a dashboard that you don't have permission to view.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Table report sort preferences in Canvas Dashboards</a></p>
+                <p>Report creators can now save up to three default sort levels in Canvas Dashboard table reports.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Filter and quick search Planning Paragraph fields in Canvas dashboards</a></p>
+                <p>You can now find Planning records by the content of their rich-text (Paragraph) fields in Canvas dashboards.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Find and select existing classic reports more easily in Canvas Dashboards</a></p>
+                <p>The report list now gives you more ways to find the right classic report when you add it to a Canvas Dashboard.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Rich-text formatting preserved in PDF exports of legacy reports and lists</a></p>
+                <p>Formatting that you applied in rich-text custom fields now appears when you export a legacy report or list to PDF.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+    </tbody>
+</table>
+
+### Requesting enhancements
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Feature</strong>
+            </td>
+            <td><strong>Preview</strong></td>
+            <td><strong>Fast release</strong></td>
+            <td><strong>Quarterly</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md">Redesigned Requests landing page for the new requests experience</a></p>
+                <p>The Requests landing page has a redesigned page header, and the search box for finding your request queue now has a + Request button.</p>
+            </td>
+            <td><p>December 2, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+    </tbody>
+</table>
+
 ### Other enhancements
 
 <table>
@@ -336,6 +558,44 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Redesigned New and Export buttons in enhanced lists</a></p>
+                <p>The New, Add, and Export buttons in enhanced lists now match, with a new blue button for New and Add and a labeled Export button.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Add custom sections to organize enhanced views</a></p>
+                <p>You can now create custom sections in enhanced lists to organize your views, alongside My views, Shared views, and System views.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Changes to copying a view in an enhanced list</a></p>
+                <p>A new Copy option copies views that you can't edit, Copy with preferences is now Copy with my changes, and you can copy views that you manage.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Filter date fields by relative dates in enhanced lists</a></p>
+                <p>You can now filter date fields by relative dates, such as "Is today" or "Is this month," in enhanced lists.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Updated look and feel for the summary panel for tasks, issues, and documents</a></p>
                 <p>The Summary panel has an updated look and feel, with information and fields organized into separate tabs.</p>
             </td>
@@ -343,17 +603,6 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Enhanced list button and icon improvements</a></p>
-                <p>Button text and icons in all enhanced lists now match for a more consistent interface across Workfront.</p>
-            </td>
-            <td><p>November 5, 2026</p></td>
-            <td><p>December 17, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">See the total record count in enhanced lists</a></p>
@@ -372,17 +621,6 @@ The enhancements on this page are available in the Preview environment. This pag
             <td><p>November 12, 2026</p></td>
             <td><p>January 21, 2027</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Add sections to organize enhanced views</a></p>
-                <p>You can now create sections in the View dropdown menu of an enhanced list to organize related views.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Updates to enhanced lists</a></p>
