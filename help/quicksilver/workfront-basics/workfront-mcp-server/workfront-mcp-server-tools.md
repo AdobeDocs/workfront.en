@@ -246,6 +246,31 @@ Product requirement: Workfront Planning
 | Search sharing data | `planning_search_sharing_data` | Finds users, groups, teams, roles, and companies by name for sharing and permissions. | Read |
 | Search users | `planning_search_users` | Searches for users with pagination support. | Read |
 
+<div class="preview">
+
+### Planning calendar
+
+The tools refer to Planning's Regional holidays and Custom events in the Dates and times section of Setup. 
+
+| Title | Tool name | What it does | Action |
+| ------- | ----------- | -------------- | -------- |
+| Calendar list | planning_get_calendar_list | Returns the list of calendars. | Read |
+| Find countries with a holiday calendar | planning_get_holiday_countries | Returns the countries available for holiday calendars. | Read |
+| Preview holidays | planning_preview_holidays | Previews holidays before they are added to a calendar. | Read |
+| Find holidays | planning_get_calendar_holidays | Returns the holidays in a calendar. | Read |
+| Find calendar timeline | planning_get_calendar_timeline | Returns a calendar's timeline. | Read |
+| Search calendar events | planning_search_calendar_events | Searches for events in a calendar. | Read |
+| Create a calendar | planning_create_calendar | Creates a calendar. | Write |
+| Update a calendar | planning_update_calendar | Updates a calendar. | Write |
+| Delete a calendar | planning_delete_calendar | Deletes a calendar. | Write |
+| Create calendar events | planning_create_calendar_events | Creates one or more calendar events. | Write |
+| Update calendar events | planning_update_calendar_event | Updates a calendar event. | Write |
+| Delete calendar events | planning_delete_calendar_events | Deletes one or more calendar events. | Write |
+
+</div>
+
+
+
 ## Workflow tools
 
 Product requirement: Workfront Workflow
@@ -365,6 +390,8 @@ Product requirement: Workfront Workflow or Workfront Planning.
 
 Product requirement: All customers
 
+<!--
+
 ### Boards
 
 | Title | Tool name | What it does | Action |
@@ -383,6 +410,7 @@ Product requirement: All customers
 | Delete column | `boards_delete_column` | Deletes a board column, moving cards first if needed. | Write |
 | Create board | `boards_create_board` | Creates a new basic board, optionally inside a workspace. | Write |
 
+-->
 
 ### Canvas Dashboards
 

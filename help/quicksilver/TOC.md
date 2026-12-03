@@ -1024,6 +1024,7 @@ feature-set: Workfront
     * [Notifications: Information about work assigned to me](workfront-basics/using-notifications/notifications-information-about-work-assigned-to-me.md)
     * [Notifications: Miscellaneous information](workfront-basics/using-notifications/notifications-misc-information.md)
     * [Notifications: Requests I have made](workfront-basics/using-notifications/notifications-requests-i-have-made.md)
+    * [Notifications: Unified approvals](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
   * Grant and request permissions to objects {#grant-request-object-permissions}
     * [Grant and request permissions to objects: article index](workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
     * [Overview of sharing permissions on objects](workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md)
@@ -2247,6 +2248,7 @@ feature-set: Workfront
     * [Cross-workspace record types overview](planning/architecture/cross-workspace-record-types-overview.md)
     * [Configure cross-workspace capabilities for record types](planning/architecture/configure-record-type-cross-workspace-capabilities.md)
     * [Configure record type business rules](planning/architecture/configure-business-rules.md)
+    * [Configure custom quarters for Adobe Workfront Planning](planning/architecture/configure-dates-and-events-for-planning.md)
     * [Configure the Settings area of a record type](planning/architecture/configure-record-type-settings.md)
     * [Add existing record types from another workspace](planning/architecture/add-existing-record-types-from-another-workspace.md)
     * [Connect record types overview](planning/architecture/connect-record-types-overview.md)

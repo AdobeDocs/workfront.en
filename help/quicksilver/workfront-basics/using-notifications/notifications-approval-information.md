@@ -21,7 +21,7 @@ The following notifications alert you about approval activities happening on a w
 
 >[!NOTE]
 >
->These notifications apply to legacy document approvals only. For unified approval notifications, see [Notifications: Unified approvals](notifications-unified-approvals.md).
+>These notifications apply to legacy document approvals only. For unified approval notifications, see [Notifications: Unified approvals](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md).
 
 See also [Event notifications](../../workfront-basics/using-notifications/event-notifications.md).
 
