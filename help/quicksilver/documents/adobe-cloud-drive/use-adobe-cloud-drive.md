@@ -325,7 +325,7 @@ You can use Version History in Adobe Cloud Drive to browse saved cloud versions 
 
 >[!TIP]
 >
->Click the bookmark icon ![bookmark icon](assets/bookmark-icon.png) to mark a version. The filename is used as the version name, which can be changed later using Edit version info.
+>Click the bookmark icon ![bookmark icon](assets/bookmark-icon.png) to mark a version. The filename is used as the version name, which can be changed later using **Edit version info**.
 
 
 
