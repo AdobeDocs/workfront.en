@@ -84,7 +84,8 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
    >[!TIP]
    >
-   >You can enable the **Automatically generate proofs when uploading documents** setting in your user profile to automate this process. For more information, see [Configure My Settings](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md) .
+   >You can enable the **Automatically generate proofs when uploading documents** setting in your user profile to automate this process. For more information, see [Configure My Settings](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md). <br>
+   >This setting does not work if the document is uploaded to a folder linked with Adobe Experience Manager Assets. For more information, see [Proof a linked asset for Experience Manager Assets or Assets Essentials](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md).
 
 1. In the **New proof** page that appears, you can
 
