@@ -83,7 +83,7 @@ To use Form Fill powered by AI to fill in a request using a prompt or document, 
 * Your organization must have a Select, Prime, or Ultimate Workfront or Workflow package
 * Adobe must have a signed Adobe Gen AI agreement on file
 
-   For more information on signing the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) in the article AI Assistant overview.
+   For more information on signing the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * AI Assistant must be enabled in your organization's system settings. This is managed by your Workfront administrator.
 
    For more information on enabling AI Assistant in system settings, see [Enable or disable AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
