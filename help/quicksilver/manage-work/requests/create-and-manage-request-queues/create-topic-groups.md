@@ -94,7 +94,9 @@ To create a Topic Group:
    For more information about publishing a project as a Help Request Queue, see [Create a Request Queue](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
 
 1. Click **Topic Groups** in the left panel. 
-1. Click **New Topic Group**.
+1. Click **New topic group**.
+
+    The **New Topic Group** box opens.
 
    <!--   ![New topic group box](assets/new-topic-group-box-nwe-350x306.png) -->
 
@@ -109,3 +111,8 @@ To create a Topic Group:
    For more information about submitting requests, see [Create and submit Adobe Workfront requests](../../../manage-work/requests/create-requests/create-submit-requests.md).
 
 1. To edit an existing Topic Group, select the check box next to the Topic Group in the Topic Groups list, click **Edit** in the action bar at the bottom of the screen, then edit the details in the window that opens. Click **Save** to save the changes.
+
+1. (Optional) Click **Export** in the upper-right corner of a topic group list to export the list to the following types of files: 
+
+    * CSV
+    * XLSX

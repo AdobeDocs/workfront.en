@@ -131,11 +131,11 @@ You can add fields you want [!DNL Workfront] to track for a particular type of o
 {{step-1-to-setup}}
 
 1. In the panel on the left, click **[!UICONTROL Interface]**, then **[!UICONTROL Update Feeds]**.
-1. (Optional) In the **Tracked fields** tab, click one of the following subtabs, depending on which types of fields you want to track in the update feed:
+1. (Optional) In the **Tracked fields** tab, depending on which types of fields you want to track in the update feed, select from the following options in the drop-down menu:
 
+   * **All fields**: Displays a list of both built-in and custom fields. 
    * **Built-in fields**: Displays a list of built-in fields.
    * **Custom fields**: Displays a list of custom fields. You must create the custom fields before they are available in the list. 
-   * **All fields**: Displays a list of both built-in and custom fields. 
 
 1. Click **[!UICONTROL Add fields]**, then select the object that you want to be tracked from the drop-down. 
 
