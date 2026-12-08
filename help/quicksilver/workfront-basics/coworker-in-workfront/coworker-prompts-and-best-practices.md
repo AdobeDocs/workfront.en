@@ -15,10 +15,6 @@ feature_v2:
 
 <!--DO NOT USE THIS--Link instead to the MCP example prompts article, make sure it's updated with the recent releases to MCP-->
 
->[!IMPORTANT]
->
->CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations. For more information, see [AI Assistant overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
-
 With CX Enterprise Coworker, you can use natural language to interact with Workfront Workflow and Workfront Planning.
 
 Coworker is part of the Adobe Experience Cloud Agent Orchestrator.

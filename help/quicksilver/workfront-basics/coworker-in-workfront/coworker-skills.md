@@ -15,7 +15,7 @@ feature_v2:
 
 >[!IMPORTANT]
 >
->CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations. For more information, see [AI Assistant overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>AI Assistant will not be available after April 15, 2027.
 
 This article lists skills that are currently available to CX Enterprise Coworker in Workfront.
 

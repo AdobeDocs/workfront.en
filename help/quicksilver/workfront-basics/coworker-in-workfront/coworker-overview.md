@@ -15,7 +15,7 @@ feature_v2:
 
 >[!IMPORTANT]
 >
->CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations. For more information, see [AI Assistant overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>AI Assistant will not be available after April 15, 2027.
 
 CX Enterprise Coworker Chat is a conversational interface for getting work done, and is now integrated with Workfront. You describe a goal in plain language, and Coworker plans the work, executes it in Workfront or across your Adobe and connected systems, validates the results, and brings the finished work back to you for approval.​
 

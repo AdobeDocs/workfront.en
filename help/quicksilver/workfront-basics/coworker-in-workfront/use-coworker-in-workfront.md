@@ -13,10 +13,6 @@ feature_v2:
 ---
 # Use CX Enterprise Coworker in Workfront
 
->[!IMPORTANT]
->
->CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations. For more information, see [AI Assistant overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
-
 You can access CX Enterprise Coworker inside of Workfront.
 
 When using Coworker in Workfront, it can work with information and objects that:

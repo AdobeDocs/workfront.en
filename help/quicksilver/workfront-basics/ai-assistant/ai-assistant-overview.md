@@ -30,7 +30,7 @@ topic_v2:
 
 >[!IMPORTANT]
 >
->Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 Workfront's AI Assistant helps you accomplish your work by offering in-app information and suggestions in a natural-language conversation. AI Assistant can give you a smoother work experience by
 
@@ -68,7 +68,7 @@ To enable AI Assistant for your organization, **all** of the following must appl
 * Your organization must have a Select, Prime, or Ultimate Workfront plan
 * Adobe must have a signed Adobe Gen AI agreement on file
 
-   For more information on signing the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) in this article.
+   For more information on signing the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Considerations about AI Assistant
 
@@ -140,24 +140,7 @@ AI assistant can query data associated with the following object types if the us
 
 If your organization does not have a signed Adobe Gen AI agreement on file, AI Assistant can not be enabled for your organization.
 
-If a user attempts to use AI Assistant when the Adobe Gen AI agreement has not been signed, they will see a message:
-
-* Users: Users are informed that AI Assistant has not been enabled for their organization, and that they can contact their Workfront administrator to request it for their organization.
-* Administrators: Administrators are informed that there is not a signed Adobe Gen AI agreement, and can request that a copy of the agreement be sent for signing.
-
-To request the Adobe Gen AI agreement:
-
-1. As a Workfront Administrator, click the AI Assistant icon ![AI Assistant icon](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png).
-1. Begin typing in the AI Assistant panel.
-1. When the Adobe Gen AI agreement message appears, click **Review agreement**.
-1. Enter the name and email address of the individual at your organization who will sign the Adobe Gen AI agreement.
-
-   The agreement will be sent to this individual for signing. After it is signed and returned, the agreement is reviewed by Adobe, and then AI Assistant is enabled for your organization.
-
-   >[!NOTE]
-   >
-   >* Please allow 1-3 business days after signing and returning the agreement for Adobe to review and enable AI Assistant.
-   >* If you do not see AI Assistant options available in your organization's instance after it has been enabled, contact Workfront customer support.
+For information about the message that users and administrators see and how to request the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Tips for creating prompts in AI Assistant
 

@@ -702,6 +702,18 @@ For information on downloading and updating the Desktop Proofing Viewer, see [Up
 
 ## Announcements
 
+<!--
+becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
+-->
+
+### AI Assistant will not be available after April 15, 2027
+
+Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027.
+
+If you currently use AI Assistant to summarize work, find information, or get help, plan to use Coworker instead before that date.
+
+For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+
 ### Ideation space for Workfront Planning now available in Open Beta
 
 >[!NOTE]
