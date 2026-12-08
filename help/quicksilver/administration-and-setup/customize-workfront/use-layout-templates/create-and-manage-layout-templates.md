@@ -96,7 +96,7 @@ For more information about layout templates, see [Layout templates](../../../adm
 
 1. In the left panel, click **Interface** > **Layout Templates**.
 
-1. Click **New Layout Template**.
+1. Click **New layout template**.
 
    To edit a layout template:
 
@@ -105,7 +105,7 @@ For more information about layout templates, see [Layout templates](../../../adm
 
      For information about the action bar and other features of enhanced lists, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
-1. If you are creating a new layout template, type a **Layout template name** and (optional) a **Description** for it.
+1. If you are creating a layout template, type a **Layout template name** and (optional) a **Description** for it.
 
 1. Customize areas of the user interface, as described in the following articles:
 
@@ -119,6 +119,10 @@ For more information about layout templates, see [Layout templates](../../../adm
    * [Customize the landing page using a layout template](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [Customize Filters, Views, and Groupings using a layout template](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [Customize user interface terminology using a layout template](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. (Optional) Click Export to export a list of layout templates to a file of the following formats:
+
+    * CSV
+    * XLSX
 
 1. Continue to test your layout template and make it available to users, as described in the articles below:
 

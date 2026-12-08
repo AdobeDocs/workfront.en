@@ -233,7 +233,17 @@ Old:
    Everyone with View permissions to the record type can see a **New comment** indicator in the table view for the record you added the comment to. 
 
       ![New comment icon in table view](assets/new-comment-icon-in-table-view-highlighted.png)
-  
+
+   <!--
+   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
+      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
+      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
+      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
+      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
+   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
+      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
+   --> 
+
 1. (Optional) Click the **More** icon ![More menu](assets/more-menu.png) in the upper-right corner of the comment, then click **Delete** to delete the comment. 
 1. (Optional) Click the **Hide Comments** icon ![Hide comments icon](assets/hide-comments-icon.png) to close the right panel. 
 

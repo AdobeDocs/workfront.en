@@ -36,9 +36,11 @@ topic_v2:
 
 <!--remove preview and production references-->
 
+<!--
 <span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Adobe Workfront has a number of default risk types that you can associate with projects in the planning phase to identify potential obstacles prior to the approval of any work. 
 
@@ -102,7 +104,7 @@ You can do the following to enhance the number of risk types in your Workfront i
 
 1. Click **[!UICONTROL Risk Types]**.
 1. Select the risk type you want to edit.
-1. Click the **[!UICONTROL Edit]** icon.
+1. Click the **[!UICONTROL Edit]** icon on the blue bar at the bottom of the list.
 
    The [!UICONTROL **Edit Risk Type**] box opens.
 
@@ -120,32 +122,37 @@ You can do the following to enhance the number of risk types in your Workfront i
 
 1. (Optional) To delete a risk type, select it in the list, then click the [!UICONTROL **Delete**] icon, then click [!UICONTROL **Yes, Delete It**]. The risk type is deleted and cannot be recovered. 
 
-1. (Optional) To export a list of risk types, click the [!UICONTROL **Export**] icon. You can export to the following file types:
+1. (Optional) To export a list of risk types, click  [!UICONTROL **Export**]. You can export to the following file types:
 
-    <!--* In the Production environment:-->
-
+  * Excel (xlsx)
+  * CSV
+  
+    <!--
       * PDF
       * Excel
-      * Excel (xlsx)
       * Tab Delimited
-      * CSV
+    -->
+      
 
     <!--
     PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
-    <div class="preview">
-
-    * In the Preview environment: 
-
-      * CSV
-      * XLSX 
-    </div>
+      <div class="preview">
+      * In the Preview environment: 
+        * CSV
+        * XLSX 
+      </div>
     -->
 
-    >[!TIP]
-    >
-    >   In the Production environment, you can first select a limited number of risk types, and then export them for a smaller list. 
-    >
-    > <span class="preview">This capability has been removed from the Preview environment.</span> <!--not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??-->
+  <!--
+  >[!TIP]
+  >
+  >In the Production environment, you can first select a limited number of risk types, and then export them for a smaller list.
+  ><span class="preview">This capability has been removed from the Preview environment.</span> 
+-->
+
+<!--
+not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??
+-->
 
 ### Create risk types {#create-risk-types}
 
@@ -155,17 +162,15 @@ You can create risk types, in addition to the default ones.
 
 1. Click **[!UICONTROL Risk Types]**.
 
-1. Click **[!UICONTROL New Risk Type]** to open the [!UICONTROL **New Risk Type**] box
+1. Click **[!UICONTROL New risk type]** to open the [!UICONTROL **New Risk Type**] box
 
    Or
 
-   Click [!UICONTROL **Add More Risk Types**] in the lower-left corner of the risk type list to add risk types inline.
-
-   The **New Risk Type** box opens.
+   Click [!UICONTROL **New row**] at the bottom of the risk type list to add risk types inline.
 
    ![New risk type box](assets/new-risk-type-box.png)
 
-1. Add a **[!UICONTROL Name]** (required) and a **[!UICONTROL Description]** (optional) for the risk type. 
+1. (Conditional) If you opened the **New Risk Type** box, add a **[!UICONTROL Name]** (required) and a **[!UICONTROL Description]** (optional) for the risk type. 
 
    There is a character limit of 50 characters for the **[!UICONTROL Name]** and the **[!UICONTROL Description]** fields.
 

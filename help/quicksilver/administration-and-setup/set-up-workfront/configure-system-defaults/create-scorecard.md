@@ -83,7 +83,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 {{step-1-to-setup}}
 
-1. Click **[!UICONTROL Scorecards]**, then click **[!UICONTROL New Scorecard]**. 
+1. Click **[!UICONTROL Scorecards]**, then click **[!UICONTROL New scorecard]**. 
 
    The **New Scorecard** box opens.
 
@@ -160,6 +160,7 @@ You can create a scorecard by copying and editing an existing one.
 1. Click **Save**.
 
    This creates a new scorecard with the same information as the original one. Project managers can now attach it to their project business case.
+1. (Optinal) Click **Export**, then choose **CSV** or **XLSX** to export a list of scorecards to a Comma-separated or Excel file. 
 
 ## Apply a scorecard to a project
 

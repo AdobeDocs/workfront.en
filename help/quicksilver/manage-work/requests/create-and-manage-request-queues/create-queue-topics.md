@@ -131,7 +131,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
    For information about creating Topic Groups, see [Create Topic Groups](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md).
 
 1. Click **Queue Topics** in the left panel. 
-1. Click **New Queue Topic**.
+1. Click **New queue topic**.
 1. On the **New Queue Topic** form, enter the following:
 
    <table style="table-layout:auto"> 
@@ -193,6 +193,10 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 1. Click **Save**.   
    The Queue Topic is now available to use and is visible in the Requests area of Workfront, after a Request Queue and a Topic Group are selected.
+1. (Optional) Click **Export** on a list of queue topics to export the list to one of the following files: 
+
+    * CSV
+    * XLSX
 
 ## Edit a Queue Topic
 
