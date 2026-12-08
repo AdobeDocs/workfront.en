@@ -9,6 +9,15 @@ recommendations: noDisplay, noCatalog
 
 # Create Adobe Workfront Planning unified request forms
 
+<!--add to minitoc for parent folder-->
+<!--add to TOC-->
+
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
+{{planning-important-intro}}
+
 Create a request form that collects requests and creates a project, task, or issue based on your routing settings. For background, see [Adobe Workfront Planning unified requests overview](/help/quicksilver/planning/requests/planning-unified-requests/planning-unified-requests-overview.md).
 
 ## Access requirements

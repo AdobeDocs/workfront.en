@@ -9,6 +9,15 @@ recommendations: noDisplay, noCatalog
 
 # Adobe Workfront Planning unified requests overview
 
+<!--add to minitoc for parent folder-->
+<!--add to TOC-->
+
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
+{{planning-important-intro}}
+
 Unified intake is a single request-form experience in Workfront. Use it to collect work requests, route them to the right place, and control who can see, share, and act on each request.
 
 ## What unified intake does
