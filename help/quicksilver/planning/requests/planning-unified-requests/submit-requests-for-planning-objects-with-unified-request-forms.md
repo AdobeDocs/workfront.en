@@ -18,7 +18,7 @@ recommendations: noDisplay, noCatalog
 
 {{planning-important-intro}}
 
-Submit a request through a unified request form, then track it, share it, and collaborate on it. For background, see [Unified intake overview](unified-intake-overview.md).
+Submit a request through a unified request form, then track it, share it, and collaborate on it. For background, see Unified intake overview(unified-intake-overview.md).
 
 ## Who can submit a request
 
@@ -110,7 +110,3 @@ Anyone with View access or higher can comment, including users who got access th
 | I can't approve a request | Only designated approvers can approve it, regardless of other permissions |
 | My request doesn't appear in the list | The list shows requests you submitted or have access to. Check your filters |
 
-## Related articles
-
-- [Unified intake overview](unified-intake-overview.md)
-- [Create a unified request form](unified-intake-create-request-form.md)

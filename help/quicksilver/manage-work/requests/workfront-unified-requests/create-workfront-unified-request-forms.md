@@ -26,7 +26,7 @@ Light/Team and Free users can't create forms.
 - Decide which module the form is for: Workflow or Planning.
 - Decide what a submitted request should create: a project, a task, or an issue.
 - If the form creates a task or issue, identify the destination project.
-- If you plan to share the form publicly, don't use calculated fields, lookups, native field references, connection fields, or private fields. See [Share the form](#4-share-the-form).
+- If you plan to share the form publicly, don't use calculated fields, lookups, native field references, connection fields, or private fields. See Share the form
 
 ## 1. Create the form
 
@@ -142,6 +142,4 @@ Publishing is required before you can share the form for submission.
 | A field type isn't available | Planning connection, Rollup, Single line rollup, and Documents aren't supported |
 | Submitters can't find the form | Light/Team and Free users can find only forms shared with them. External users can submit only through a public link |
 
-## Related articles
 
-- [Unified intake overview](unified-intake-overview.md)
