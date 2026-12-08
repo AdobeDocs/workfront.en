@@ -57,7 +57,7 @@ The logic builder supports choice, date, and typeahead fields. Existing form log
 
 ### Object creation and routing
 
-In **Settings → Object creation and routing**, the admin chooses what a submitted request creates: a single project, a single task, or a single issue. The settings shown depend on that choice. See [Create a unified request form](unified-intake-create-request-form.md) for the full steps.
+In **Settings → Object creation and routing**, the admin chooses what a submitted request creates: a single project, a single task, or a single issue. The settings shown depend on that choice. See Create a unified request form(unified-intake-create-request-form.md) for the full steps.
 
 ### Sharing and permissions
 
