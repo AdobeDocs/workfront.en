@@ -308,7 +308,7 @@ For information about creating a project from a template, see [Create a project 
       <p><b>NOTES</b></p>
       <ul>
       <li>You must have Manage permissions to the portfolio to be able to add or remove it to the project.</li>
-      <li>When your organization uses both legacy Workfront and Adobe cloud storage, you can't copy tasks between projects that use different storage types. </li>
+      <li>When your organization uses both legacy Workfront storage and Adobe cloud storage, you can move or copy tasks between projects that use the same storage model. You can also move or copy tasks from a legacy Workfront storage project to an Adobe cloud storage project. You can't move or copy tasks from an Adobe cloud storage project to a legacy Workfront storage project. For more information, see <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability">Object portability</a> in <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md">What's different on Adobe cloud storage</a>.</li>
       <li>You cannot move a Legacy storage project to an Adobe cloud storage portfolio or program, or an Adobe cloud storage project to a Legacy portfolio or program.</li>
       </ul> <p>Your Workfront instance might not have both types of document storage.</p>
       For more information, see <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Document management overview for projects and related objects</a>. 

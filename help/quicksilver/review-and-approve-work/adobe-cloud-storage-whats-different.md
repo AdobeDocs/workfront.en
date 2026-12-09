@@ -36,7 +36,7 @@ The biggest day-to-day change with Adobe cloud storage is the new Documents area
 | [Object permissions mapping](#object-permissions-mapping) | Manage and Contribute permissions both map to Edit & Share in Frame.io. View maps to Comment Only. | You manage permissions in Workfront. Both Manage and Contribute users gain external sharing capability in Frame.io. |
 | [Review and approval viewer](#review-and-approval-viewer) | The Frame.io viewer replaces the Workfront Proofing viewer. | It's included for all Workfront users, including External users assigned to a review or approval. It supports markup, time-stamped comments, version history, mobile, 40+ formats, and files up to 500 GB. |
 | [Object naming rules](#object-naming-rules) | Strict naming rules apply: unique names within a portfolio or project, no special characters, no trailing period or space, and a 255-character limit. | Workfront automatically renames invalid characters in portfolio and project names. It displays an error for programs, tasks, issues, and requests. Audit the templates that generate new project names and structure. |
-| [Object portability](#object-portability) | In most scenarios, you can move, copy, and convert objects only between like storage models. | You can convert a legacy object to Adobe cloud storage in three specific cases. Documents and document folders don't move from legacy storage during conversion. |
+| [Object portability](#object-portability) | You can move or copy objects between projects that use the same storage model. You can also move or copy some objects from legacy Workfront storage to Adobe cloud storage. | When you move or copy an object from legacy Workfront storage to Adobe cloud storage, documents, file folders, proofs, and approval workflows stay on the original project or template. You can convert a legacy object to Adobe cloud storage in three specific cases. |
 | [Capabilities not available](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, the Workfront document viewer, favorite documents, and request documents aren't part of the experience. | Legacy objects retain these capabilities. Workfront Proof won't receive new investment and will be retired in a future release. |
 | [Storage quota](#storage-quota) | Storage is pooled for legacy Workfront projects and Adobe cloud storage projects, at 60 GB per licensed user with no hard cap. | System administrators can view storage usage on the Customer Info page in Setup.|
 | [Annual video review cap](#annual-video-review-cap) | There's an organization-level cap on video proof requests at 10% of paid Workfront user licenses (Standard and Light). | Once you reach the cap, you can't create new video reviews until the next annual period. You receive in-app notifications at 80% and 100%. The cap doesn't apply to Frame.io Enterprise customers. |
@@ -109,13 +109,45 @@ The following rules apply to Adobe cloud storage projects:
 
 If you enter invalid characters in a portfolio or project name, Workfront automatically renames the name. If you enter invalid characters in a program, task, issue, or request name, Workfront displays an error.
 
+When you move or copy a task, issue, or template task from legacy Workfront storage to Adobe cloud storage, Workfront automatically renames the object and its subtasks if their names don't follow these rules. For example, Workfront replaces each prohibited character with a hyphen (-).
+
 >[!TIP]
 >
 >If you create Adobe cloud storage projects from templates, review your existing templates so the project names and structure they generate fit the rules above.
 
 ## Object portability
 
-In most scenarios, you can move, copy, and convert Workfront objects only between like storage models. For example, you can move a task from one Adobe cloud storage project to another Adobe cloud storage project. In three specific cases, you can convert a legacy Workfront storage object to Adobe cloud storage.
+The following table shows where you can move or copy Workfront objects based on their storage model:
+
+| From | To | Tasks, subtasks, issues, and template tasks | Projects and programs |
+|---|---|---|---|
+| Legacy Workfront storage | Legacy Workfront storage | Yes | Yes |
+| Adobe cloud storage | Adobe cloud storage | Yes | Yes |
+| Legacy Workfront storage | Adobe cloud storage | Yes | No |
+| Adobe cloud storage | Legacy Workfront storage | No | No |
+
+### Moving and copying legacy Workfront storage objects to Adobe cloud storage
+
+When you move a task, issue, or template task from legacy Workfront storage to Adobe cloud storage:
+
+* Subtasks and other child objects, such as comments, custom fields, and assignments, move with the object.
+* Documents, file folders, proofs, and approval workflows stay on the original project or template.
+* Work approvals, resolving object links, and document attachments on comments are removed.
+
+When you copy a task, issue, or template task from legacy Workfront storage to Adobe cloud storage:
+
+* Subtasks are included in the copy.
+* Documents, file folders, proofs, work approvals, and document attachments on comments aren't copied.
+
+### Convert legacy Workfront storage objects to Adobe cloud storage
+
+In three specific cases, you can convert a legacy Workfront storage object to Adobe cloud storage:
+
+* Convert a legacy Workfront storage task to an Adobe cloud storage project.
+* Convert a legacy Workfront storage portfolio to an Adobe cloud storage portfolio.
+* Create an Adobe cloud storage project from a legacy Workfront storage template.
+
+For more information, see [Convert legacy objects to Adobe cloud storage](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -123,7 +155,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-For more information, see [Convert legacy objects to Adobe cloud storage](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 ## Capabilities not available on Adobe cloud storage objects
 
