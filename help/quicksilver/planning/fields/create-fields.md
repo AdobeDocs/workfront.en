@@ -64,7 +64,7 @@ You can create fields in the following ways in Workfront Planning:
 * [By importing record types using an Excel or CSV file](#create-fields-when-importing-record-types-from-a-csv-or-excel-file)
 * [By importing copies of existing Workfront fields](#create-fields-by-importing-them-from-workfront)
 
-For more information about Workfront Planning fields, see [Field overview](/help/quicksilver/planning/fields/fields-overview.md).
+For more information about Workfront Planning fields, see [Workfront Planning fields overview](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Access requirements
 

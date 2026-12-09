@@ -1,5 +1,5 @@
 ---
-title: Field Overview
+title: Workfront Planning Fields Overview
 description: You can add new fields in Adobe Workfront Planning that reflect your organization's lifecycle. Fields are attributes of record types.
 author: Alina
 feature: Workfront Planning
@@ -24,7 +24,7 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
 ---
-# Field overview
+# Workfront Planning fields overview
 
 <!--
 <span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
