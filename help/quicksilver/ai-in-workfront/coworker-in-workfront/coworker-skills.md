@@ -21,7 +21,7 @@ This article lists skills that are currently available to CX Enterprise Coworker
 
 The abilities covered by these skills is available in Coworker through the conversational interface, and you do not need to call these skills directly. However, if you do want to call the skills directly, you can do so in the Coworker panel by entering a slash `/` and typing the name of the skill.
 
-For example prompts, see the prompts in the article [Use the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md).
+For example prompts, see the prompts in the article [Use the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md).
 
 ## Workfront Planning skills
 
@@ -67,7 +67,7 @@ Ideation space is Adobe's AI-powered strategic ideation capability, built direct
 
 Coworker has a variety of skills to work with Workfront Planning Ideation space. These cover actions such as:
 
-<!--list duplicated in: help/quicksilver/workfront-basics/coworker-in-workfront/coworker-prompts-and-best-practices.md-->
+<!--list duplicated in: help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-prompts-and-best-practices.md-->
 
 * Campaign ideation — Brainstorm and generate idea cards on the canvas for campaigns and other topics, using your attached source documents and other sources. This is the main starting point for ideation.
 * Campaign conversation — Work through campaign ideas conversationally within the Ideation Space app.

@@ -603,7 +603,7 @@ You can also use the **Attach file** capability of the Workfront CX Enterprise C
 
 CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations.
 
-For information, see [Use CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md). 
+For information, see [Use CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md). 
 
 ## Create records by using automations
 

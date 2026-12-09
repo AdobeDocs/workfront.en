@@ -20,13 +20,13 @@ role_v2:
 
 >[!IMPORTANT]
 >
->Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 Workfront's AI Assistant is a powerful tool that can help you accomplish your work more effectively by offering useful information about your account data and specific object types.
 
 In this article, you'll learn about the current best practices for AI Assistant, including how to write clear prompts, which object types you can ask for information on, and how to access additional resources to verify information when needed.
 
-For more information on AI Assistant, see [AI Assistant Overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+For more information on AI Assistant, see [AI Assistant Overview](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 >[!NOTE]
 >

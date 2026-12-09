@@ -28,7 +28,7 @@ Catch me up—powered by Workfront's AI Assistant—summarizes updates, uploaded
 
 >[!NOTE]
 >
->This feature is only available for customers on the Unified Adobe Experience using the AI Assistant. For more information about the AI Assistant, see [AI Assistant overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>This feature is only available for customers on the Unified Adobe Experience using the AI Assistant. For more information about the AI Assistant, see [AI Assistant overview](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 ## Access requirements
 

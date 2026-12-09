@@ -87,7 +87,7 @@ The Activation record type now includes a native Brand connection field, replaci
 
 You can now create and manage Workfront Planning calendars, holidays, and custom events using the Planning calendar tools in the Workfront MCP server. These tools work from any MCP-compatible AI client, including Claude, Copilot, and other AI harnesses.
 
-For information, see [Adobe Workfront MCP server tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+For information, see [Adobe Workfront MCP server tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Configure custom events and holidays
 

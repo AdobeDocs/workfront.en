@@ -12,9 +12,9 @@ The Project Coordinator is an out-of-the-box AI Collaborator that monitors your 
 
 Using a Project Coordinator does not require you to configure an agent outside of Workfront.
 
-For instructions on configuring a Project Coordinator, see [Configure a Project Coordinator](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) in the article Configure AI Collaborators.
+For instructions on configuring a Project Coordinator, see [Configure a Project Coordinator](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) in the article Configure AI Collaborators.
 
-For information about AI Collaborators generally, see [Configure AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+For information about AI Collaborators generally, see [Configure AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Access requirements
 
@@ -96,4 +96,4 @@ To mention the Project Coordinator:
 
 ## Configure the Project Coordinator
 
-For instructions on configuring the Project Coordinator, see [Configure the Project Coordinator](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) in the article Configure AI Collaborators.
+For instructions on configuring the Project Coordinator, see [Configure the Project Coordinator](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) in the article Configure AI Collaborators.

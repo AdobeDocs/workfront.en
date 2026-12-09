@@ -19,7 +19,7 @@ feature_v2:
 
 This article lists the tools that the [!DNL Adobe Workfront] MCP server exposes to a connected AI agentic platform. The platform calls these tools on your behalf when you ask it to find, create, update, or delete Workfront items.
 
-For information about how to use these tools through an AI agentic platform, see [Use the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md). For information about how to set up the connection, see [Configure the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+For information about how to use these tools through an AI agentic platform, see [Use the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md). For information about how to set up the connection, see [Configure the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md).
 
 >[!IMPORTANT]
 >
@@ -43,7 +43,7 @@ The following tables identify the product area each tool belongs to.
 >[!IMPORTANT]
 >
 >Toolsets are selected when you configure your connection to the Workfront MCP server. 
->For information and instructions, see [Configure the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)
+>For information and instructions, see [Configure the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)
 
 Toolsets let you select the Workfront capabilities your AI client needs instead of exposing the full MCP catalog. This is useful for clients that load all tool definitions up front, need to stay within tool-count limits, or benefit from a more focused tool list.
 
@@ -92,7 +92,7 @@ Your Workfront administrator controls which categories of tools the AI agentic p
 * **Read-only MCP tools** (enabled by default)
 * **Write MCP tools** (disabled by default)
 
-If the AI agentic platform can find Workfront items but can't create, update, or delete them, ask your Workfront administrator to enable write actions. For more information, see [Admin prerequisites](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#admin-prerequisites) in *Configure the Adobe Workfront MCP server*.
+If the AI agentic platform can find Workfront items but can't create, update, or delete them, ask your Workfront administrator to enable write actions. For more information, see [Admin prerequisites](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#admin-prerequisites) in *Configure the Adobe Workfront MCP server*.
 
 ## Approvals tools
 

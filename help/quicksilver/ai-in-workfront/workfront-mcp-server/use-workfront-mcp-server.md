@@ -19,16 +19,16 @@ The [!DNL Adobe Workfront] MCP server lets you find, create, update, and manage 
 
 ## Prerequisites
 
-* You must set up the connection between your AI agentic platform and the Workfront MCP server. For setup instructions, see [Configure the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+* You must set up the connection between your AI agentic platform and the Workfront MCP server. For setup instructions, see [Configure the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md).
 * Your Workfront instance must be enabled on Adobe Identity Management System (IMS).
 * You must have a Workfront account with the necessary access level and object permissions for the items you want to work with.
 * To use MCP with Workfront Planning, your organization must be on a Workfront package that includes Adobe Workfront Planning.
 
-This article assumes you've already set up the connection. For information about setup, see [Configure the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+This article assumes you've already set up the connection. For information about setup, see [Configure the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md).
 
 ## Available tools
 
-The Workfront MCP server exposes a set of tools that the AI agentic platform calls on your behalf. For example, tools to search Workfront, create items, update fields, and manage approvals. For the full reference list, see [Adobe Workfront MCP server tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+The Workfront MCP server exposes a set of tools that the AI agentic platform calls on your behalf. For example, tools to search Workfront, create items, update fields, and manage approvals. For the full reference list, see [Adobe Workfront MCP server tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 Tool availability depends on your organization's product entitlements, in addition to your Workfront access level, object permissions, and any MCP admin controls.
 
@@ -208,7 +208,7 @@ Workfront does not have control over how the AI agentic platform provider handle
 | An update or delete didn't take effect in Workfront. | Your Workfront administrator has disabled write actions for the Workfront MCP server, or you don't have permission to perform the action on the specific item. | Confirm with the AI agentic platform that the action ran. Then check that write actions are enabled for the Workfront MCP server and that you have permission to change the item. |
 | A tool another customer can use does not appear for me. | Your organization is not entitled to that product area, or you started the connection before an entitlement change took effect. | Confirm which Workfront products your organization is licensed for. If entitlements were changed recently, start a new MCP connection and check the tool list again. |
 
-For more information about setup and authentication issues, see [Troubleshoot setup and authentication](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#troubleshoot-setup-and-authentication) in [Configure the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+For more information about setup and authentication issues, see [Troubleshoot setup and authentication](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#troubleshoot-setup-and-authentication) in [Configure the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md).
 
 +++
 

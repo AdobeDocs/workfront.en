@@ -63,7 +63,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 1. If Coworker does not provide the answer you need, refine your prompt and try again.
 
-   For example prompts, see the prompts in the article  [Use the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md).
+   For example prompts, see the prompts in the article  [Use the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md).
 1. Use any of the actions in the chat input box:
 
    * **+ (Attach)**: Open the attach menu for the following functionality:

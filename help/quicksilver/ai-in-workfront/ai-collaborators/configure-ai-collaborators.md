@@ -40,7 +40,7 @@ Available AI Collaborator types include:
 
    For more information, see [Use Work Agents](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md).
 
-   For more information on Adobe CX Enterprise Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+   For more information on Adobe CX Enterprise Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 Licenses used by AI Collaborators are not billed. If your organization has 200 Workfront licenses and creates an AI Collaborator, 201 licenses are then in use, but only 200 are billed.
 
@@ -65,7 +65,7 @@ In the Preview environment, the **Add Collaborator** page replaces the selection
 * **Adobe Native Collaborators**: Select one of the collaborators that Adobe provides: **Review agent**, **Project coordinator**, **Intake coordinator**, or **CX Coworker**. Each card shows the type of work the collaborator does, such as Reviews, Projects, or Tasks/issues.
 * **Ready to use**: Turn on a prebuilt collaborator, such as Metadata Manager, Production Specialist, Version Comparer, or Context Summarizer, with a toggle.
 
-For descriptions of the prebuilt collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md).
+For descriptions of the prebuilt collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
 </div>
 
@@ -106,7 +106,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 * Your organization must have a signed Adobe Gen AI Agreement on file. 
 
-   For more information, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+   For more information, see [Sign the Adobe Gen AI agreement](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * You must have configured a brand in Workfront before you can use it for an AI Reviewer.
 
    For instructions, see [Create and manage brands for the AI Reviewer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).
@@ -181,7 +181,7 @@ For a list of best practices when creating an agent to work as a Work Agent, see
    >If you are a group administrator, this field displays only groups that you are an administrator for. Group administrators must select at least one group.
 
 1. In the **Choose agent's origin** area, select whether you want to use Adobe Native, connect an agent created in a common platform such as Copilot, or use a custom agent.
-1. (Conditional) If you select Adobe Native, select the Collaborator you want to use: the CX Enterprise Coworker collaborator or a prebuilt AI Collaborator, such as Intake Coordinator. For more information about prebuilt collaborators, including descriptions, see [Configure prebuilt AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md).
+1. (Conditional) If you select Adobe Native, select the Collaborator you want to use: the CX Enterprise Coworker collaborator or a prebuilt AI Collaborator, such as Intake Coordinator. For more information about prebuilt collaborators, including descriptions, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
    >[!NOTE]
    >
@@ -231,7 +231,7 @@ For a list of best practices when creating an agent to work as a Work Agent, see
    >
    >If you are a group administrator, this field displays only groups that you are an administrator for. Group administrators must select at least one group.
 
-1. (Conditional) If you selected an Adobe Native collaborator, you do not need to provide external-platform credentials. For more information about the Adobe Native collaborators, including descriptions, see [Configure prebuilt AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md).
+1. (Conditional) If you selected an Adobe Native collaborator, you do not need to provide external-platform credentials. For more information about the Adobe Native collaborators, including descriptions, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
    >[!NOTE]
    >

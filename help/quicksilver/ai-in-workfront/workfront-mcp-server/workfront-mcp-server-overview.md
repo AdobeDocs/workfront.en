@@ -38,10 +38,10 @@ The Workfront MCP server works with any MCP-compatible AI agentic platform, such
 * A Workfront administrator must enable MCP server access in your Workfront instance.
 * You (or your administrator) must connect your AI agentic platform to Workfront.
 
-For more information, see [Configure the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+For more information, see [Configure the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md).
 
 ## Start using the Workfront MCP server
 
 After setup, you can ask your AI agentic platform to find, create, update, and manage Workfront items in natural language. 
 
-For more information, including example requests, things to keep in mind, and information about data and security, see [Use the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md).
+For more information, including example requests, things to keep in mind, and information about data and security, see [Use the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md).

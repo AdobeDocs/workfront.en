@@ -21,7 +21,7 @@ Prebuilt AI Collaborators are ready-made Work Agents from Adobe that are set up 
 
 When you configure a Work Agent, you select a prebuilt Collaborator as the agent's source. You can then name the Work Agent, set its access level, and choose the actions it can take. Users assign the configured Work Agent to tasks or issues in the same way they assign any other Work Agent. Users don't need to know that the agent is a prebuilt Collaborator.
 
-For more information about Work Agents and the other AI Collaborator types, see [Configure AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+For more information about Work Agents and the other AI Collaborator types, see [Configure AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Access requirements
 
@@ -56,7 +56,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 ## Prerequisites
 
-Your organization must have Adobe CX Coworker enabled. For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+Your organization must have Adobe CX Coworker enabled. For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ## Configure a prebuilt AI Collaborator
 
@@ -64,7 +64,7 @@ Your organization must have Adobe CX Coworker enabled. For more information, see
 
 You configure a prebuilt AI Collaborator when you configure a Work Agent. In the **Choose agent's origin** area, select **Adobe Native**, then select the prebuilt Collaborator you want to use from the list below.
 
-For the full steps, see [Configure a Work Agent in the Production environment](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront).
+For the full steps, see [Configure a Work Agent in the Production environment](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent-in-workfront).
 
 ### In the Preview environment
 
@@ -72,7 +72,7 @@ For the full steps, see [Configure a Work Agent in the Production environment](/
 
 You turn on a prebuilt AI Collaborator from the **Add Collaborator** page. Under **Adobe Native Collaborators**, click the collaborator you want to configure, such as **Intake coordinator** or **CX Coworker**. Some prebuilt collaborators are listed under **Ready to use**, where you turn them on with a toggle.
 
-For the steps for the Details and Triggers areas, see [Configure a collaborator in the Preview environment](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
+For the steps for the Details and Triggers areas, see [Configure a collaborator in the Preview environment](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
 </div>
 
@@ -84,7 +84,7 @@ After the Collaborator is configured, users can assign it to tasks or issues. Fo
 
 A CX Enterprise Coworker agent powered by the Adobe Agent Orchestrator.
 
-For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ### Intake Coordinator {#intake-coordinator}
 

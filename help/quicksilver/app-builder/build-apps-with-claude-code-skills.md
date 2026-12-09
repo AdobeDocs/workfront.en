@@ -56,4 +56,4 @@ Before you start, make sure you have:
 
    To check whether the Workfront MCP server is already connected, ask [!DNL Claude]: *"Can you see the Workfront MCP resources?"*
 
-  For more information and instructions, see [Connect Workfront to Claude](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)in the article Configure the Adobe Workfront MCP server.
+  For more information and instructions, see [Connect Workfront to Claude](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)in the article Configure the Adobe Workfront MCP server.
