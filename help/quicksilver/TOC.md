@@ -2266,7 +2266,7 @@ feature-set: Workfront
     * [List of workspace templates](planning/architecture/workspace-templates.md)
   * Adobe Workfront Planning fields {#adobe-workfront-planning-fields}
     * [Fields: article index](planning/fields/fields-information.md)
-    * [Fields overview](planning/fields/fields-overview.md)
+    * [Workfront Planning fields overview](planning/fields/fields-overview.md)
     * [Create fields](planning/fields/create-fields.md)
     * [Edit field settings](planning/fields/edit-fields.md)
     * [Delete fields](planning/fields/delete-fields.md) 

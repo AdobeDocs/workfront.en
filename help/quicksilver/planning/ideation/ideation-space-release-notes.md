@@ -6,6 +6,12 @@ author: Alina
 feature: Workfront Planning
 role: Admin
 recommendations: noDisplay, noCatalog
+feature_v2:
+  - id: 9e23143e-3f4f-5cbb-821d-095a63bee200
+    internal-label: Strategic Planning
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 ---
 
 # Ideation space for Adobe Workfront Planning release activity
