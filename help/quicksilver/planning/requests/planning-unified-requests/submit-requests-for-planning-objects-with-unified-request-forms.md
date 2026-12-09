@@ -5,6 +5,17 @@ author: Alina
 feature: Workfront Planning
 role: User
 recommendations: noDisplay, noCatalog
+autotag-review: '2026-12-09T17:00:48.388Z'
+TQID: 'https://experienceleague.adobe.com/RZCtTXokbyKv5otyrUjQq9HyTq3tRpaxOlp8ntbRwCU'
+product_v2:
+  - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
+    internal-label: Workfront
+feature_v2:
+  - id: 9e23143e-3f4f-5cbb-821d-095a63bee200
+    internal-label: Strategic Planning
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 ---
 
 # Submit requests for Workfront Planning objects using a unified request form
