@@ -27,7 +27,7 @@ topic_v2:
 
 >[!IMPORTANT]
 >
->* Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>* Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 >* The Project Health feature is currently only available for users participating in the beta stage.
 
 Adobe Workfront's Project Health feature utilizes the power of AI Assistant to instantly give you an assessment of how your projects are performing, what areas need your attention, and how to avoid issues that can cost you time and money.  
@@ -38,7 +38,7 @@ AI Assistant can generate a Project Health assessment for the following objects:
 * A single program 
 * Multiple projects  
 
-For more information about AI Assistant, see [AI Assistant overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+For more information about AI Assistant, see [AI Assistant overview](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 +++ Expand to view access requirements for the functionality in this article.
 
@@ -97,7 +97,7 @@ To enable AI Assistant and Project Health for your organization, all of the foll
 
     ![AI Preferences section](assets/ai-preferences.png)
 
-For more information, see [AI Assistant overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) and [Configure system preferences](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+For more information, see [AI Assistant overview](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) and [Configure system preferences](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
 ## How Project Health is calculated 
 

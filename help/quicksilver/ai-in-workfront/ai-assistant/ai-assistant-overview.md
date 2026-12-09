@@ -30,7 +30,7 @@ topic_v2:
 
 >[!IMPORTANT]
 >
->Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 Workfront's AI Assistant helps you accomplish your work by offering in-app information and suggestions in a natural-language conversation. AI Assistant can give you a smoother work experience by
 
@@ -68,14 +68,14 @@ To enable AI Assistant for your organization, **all** of the following must appl
 * Your organization must have a Select, Prime, or Ultimate Workfront plan
 * Adobe must have a signed Adobe Gen AI agreement on file
 
-   For more information on signing the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+   For more information on signing the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Considerations about AI Assistant
 
 * AI Assistant is context sensitive to the page that you have open. For example, entering "Summarize this project" into AI Assistant on a project page returns a summary of that specific project.
 * The Workfront administrator must enable AI Assistant for users in your organization. AI Assistant is enabled through access levels.
 
-   For more information, see [Enable or disable AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
+   For more information, see [Enable or disable AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 * Workfront Planning AI Assistant has different features than Workfront AI Assistant. 
 
@@ -90,15 +90,15 @@ AI Assistant currently offers the following functionality:
 
 * Summarizing projects, tasks, issues, or documents.
 
-   For more information, see [Summarize using AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md).
+   For more information, see [Summarize using AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md).
 
 * Providing instructions or reference information pulled from the Workfront documentation on Adobe Experience League.
 
-   For more information, see [Get help from AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md).
+   For more information, see [Get help from AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md).
 
 * Locating specific items in Workfront.
 
-   For more information, see [Use AI Assistant to work with projects, tasks, and issues](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+   For more information, see [Use AI Assistant to work with projects, tasks, and issues](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).
 
 * Generating or refining formulas for calculated custom fields.
 
@@ -106,7 +106,7 @@ AI Assistant currently offers the following functionality:
    >
    >This functionality is available only to organizations on the Prime or Ultimate Workfront plans.
 
-   For more information, see [Generate or revise calculated field formulas with AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md).
+   For more information, see [Generate or revise calculated field formulas with AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-assistant-to-check-formulas.md).
 
 * Summarizing updates, uploaded documents, and other notable changes about your projects within the following time frames: 24 hours, 3 days, 7 days in Priorities.
 
@@ -129,7 +129,7 @@ AI assistant can query data associated with the following object types if the us
 
 ## Access AI Assistant
 
-1. At the top of any Workfront page, click the AI Assistant icon ![AI Assistant icon](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png).
+1. At the top of any Workfront page, click the AI Assistant icon ![AI Assistant icon](/help/quicksilver/ai-in-workfront/ai-assistant/assets/ai-assistant-icon.png).
 1. Type your question or prompt into the panel at the right of the screen.
 
    If you cannot type into this panel, your organization does not have a signed Adobe Gen AI agreement on file.
@@ -140,7 +140,7 @@ AI assistant can query data associated with the following object types if the us
 
 If your organization does not have a signed Adobe Gen AI agreement on file, AI Assistant can not be enabled for your organization.
 
-For information about the message that users and administrators see and how to request the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+For information about the message that users and administrators see and how to request the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Tips for creating prompts in AI Assistant
 

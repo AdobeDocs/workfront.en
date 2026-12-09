@@ -67,7 +67,7 @@ If a user attempts to use AI Assistant when the Adobe Gen AI agreement has not b
 
 ## Request the Adobe Gen AI agreement
 
-1. As a Workfront Administrator, click the AI Assistant icon ![AI Assistant icon](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png).
+1. As a Workfront Administrator, click the AI Assistant icon ![AI Assistant icon](/help/quicksilver/ai-in-workfront/ai-assistant/assets/ai-assistant-icon.png).
 1. Begin typing in the AI Assistant panel.
 1. When the Adobe Gen AI agreement message appears, click **Review agreement**.
 1. Enter the name and email address of the individual at your organization who will sign the Adobe Gen AI agreement.

@@ -39,13 +39,13 @@ Coworker preserves everything AI Assistant does today while adding more powerful
 
 It operates within your organization's existing product-level access controls, so users can only take actions they're already permitted to in Workfront, with read-only access by default and write access controlled by Workfront administrators.
 
-Coworker uses the Workfront MCP server capabilities to perform actions on your behalf. For information, see [Workfront skills in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md). 
+Coworker uses the Workfront MCP server capabilities to perform actions on your behalf. For information, see [Workfront skills in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md). 
 
 >[!IMPORTANT]
 >
 >Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations. 
 >
->For more information, see [AI Assistant overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>For more information, see [AI Assistant overview](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 
 ## Access requirements
@@ -106,7 +106,7 @@ Or
 
 * Coworker must be enabled for your organization before it is available for users in your company.
 
-  For information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md). 
+  For information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md). 
 
 * After Workfront has enabled the agent for your Workfront instance, it is available for the main Workfront administrator and they can enable it for your organization. For information, see [Configure system preferences](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
@@ -127,7 +127,7 @@ Or
 
 ## Functionality currently available for Coworker in Workfront Planning
 
-Currently, Coworker is available in the Planning area of Workfront and it uses a set of skills to access and manipulate information for Planning objects. For more information, see [Workfront skills in CX Enterprise Coworker ](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md). 
+Currently, Coworker is available in the Planning area of Workfront and it uses a set of skills to access and manipulate information for Planning objects. For more information, see [Workfront skills in CX Enterprise Coworker ](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md). 
 
 You can use Coworker to perform the following actions:
 

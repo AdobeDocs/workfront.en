@@ -27,7 +27,7 @@ topic_v2:
 
 >[!IMPORTANT]
 >
->Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027. For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 As a Workfront Administrator, you can control which users in your organization have AI Assistant enabled. This is managed through access levels.
 
@@ -74,7 +74,7 @@ To enable AI Assistant for your organization:
 >[!IMPORTANT]
 >
 >You must have a signed Gen AI agreement on file with Adobe before you can use AI Assistant.
->For more information on the Gen AI Agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+>For more information on the Gen AI Agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Enable or disable AI Assistant for an access level
 

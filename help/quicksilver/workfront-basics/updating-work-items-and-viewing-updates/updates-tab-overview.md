@@ -164,7 +164,7 @@ The Updates section displays information in the following tabs:
   >
   >You must sign the AI Assistant agreement or enable Coworker & MCP Preferences in your Setup area to use the **Summarize comments** tab. Your organization might have either the AI Assistant or the CX Enterprise Coworker for Wokfront. 
   >
-  >For information, see [AI Assistant in Workfront](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) and [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md). 
+  >For information, see [AI Assistant in Workfront](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) and [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md). 
 
 
 ### Similarities and differences between the Updates areas of different objects

@@ -49,7 +49,7 @@ Any user can add the AI Reviewer to a review and approval request.
 * Your organization must have GenStudio Foundation.
      * AI Reviewer in Workfront provides the functionality available in GenStudio Foundation for asset review and approval workflows. You do not need to access GenStudio Foundation directly to complete your work. Your access to GenStudio Foundation functionality through AI Reviewer falls under the terms of your Workfront contract.
 * Adobe must have a signed Adobe Gen AI agreement on file.
-    For more information on signing the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+    For more information on signing the agreement, see [Sign the Adobe Gen AI agreement](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * AI Reviewer is not available in Sandbox environments.
 
 
@@ -92,7 +92,7 @@ Once at least one brand is set up, Workfront administrators can begin creating A
 
 AI Reviewers can then be assigned to approval templates and individual review and approval requests.
 
-For more information, see [Configure AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+For more information, see [Configure AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## What AI Reviewer evaluates {#what-ai-reviewer-evaluates}
 

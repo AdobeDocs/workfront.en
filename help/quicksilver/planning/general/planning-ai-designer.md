@@ -204,13 +204,13 @@ Sargis and Ashot  said these are not required:
 
     * Workfront must make the AI features available for your organization.
 
-        For details, see [Prerequisites to AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+        For details, see [Prerequisites to AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
     * After Workfront makes the AI features available for your organization, the main Workfront administrator can access it. 
 
         For information, see [Configure basic information for your system](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-basic-info.md). 
     * The Workfront administrator must accept the Gen AI agreement, and then turn on AI and the Planning Designer for your organization. 
 
-        For more information, see [Enable or disable AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md). 
+        For more information, see [Enable or disable AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md). 
 
 -->
 

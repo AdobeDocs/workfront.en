@@ -712,7 +712,7 @@ Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Cowo
 
 If you currently use AI Assistant to summarize work, find information, or get help, plan to use Coworker instead before that date.
 
-For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ### Ideation space for Workfront Planning now available in Open Beta
 

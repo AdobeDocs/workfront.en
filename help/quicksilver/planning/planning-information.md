@@ -116,7 +116,7 @@ The following sections contain articles that describe in detail the features cur
 
 * [Adobe Workfront Planning AI Assistant overview](/help/quicksilver/planning/general/planning-ai-assistant-overview.md): With the Workfront AI Assistant for Planning you can search for records, or create, update, and delete records by using commands and letting the assistant do the work for you. 
 
-* [Use the Workfront MCP server for Planning objects](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md): The Adobe Workfront MCP server lets you find, create, update, and manage Workfront items by asking an AI agentic platform in natural language. The platform decides which Workfront actions to call and handles the conversation with Workfront for you. 
+* [Use the Workfront MCP server for Planning objects](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md): The Adobe Workfront MCP server lets you find, create, update, and manage Workfront items by asking an AI agentic platform in natural language. The platform decides which Workfront actions to call and handles the conversation with Workfront for you. 
 
 * [Configure Adobe Workfront Planning automations](/help/quicksilver/planning/records/configure-automations-to-create-records.md): You can configure automations in Adobe Workfront Planning that, when activated, create objects in Workfront or records in Workfront Planning when triggered from a Planning record. 
 

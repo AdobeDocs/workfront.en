@@ -23,7 +23,7 @@ role_v2:
 
 Work Agents are AI Collaborators that can be assigned directly to Workfront tasks, issues, and requests. Like other AI Collaborators, Work Agents are configured in the Setup area and assigned to work items just like a user.
 
-You can use a ready-to-use Adobe Native Work Agent, such as the CX Enterprise Coworker collaborator or a prebuilt AI Collaborator like the Intake Coordinator (for more information, see [Configure prebuilt AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)), or a Work Agent connected to an external platform. The available capabilities and setup requirements depend on the agent's origin.
+You can use a ready-to-use Adobe Native Work Agent, such as the CX Enterprise Coworker collaborator or a prebuilt AI Collaborator like the Intake Coordinator (for more information, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)), or a Work Agent connected to an external platform. The available capabilities and setup requirements depend on the agent's origin.
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 
@@ -33,7 +33,7 @@ You can use a ready-to-use Adobe Native Work Agent, such as the CX Enterprise Co
 >
 >For information on the deprecation, see [Agent Library migration & deprecation](https://support.writer.com/articles/8335689949-migrating-no-code-agents) in the Writer documentation.
 
-For information and instructions about creating a Work Agent in Workfront, see [Configure a Work Agent](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) in the article Configure AI Collaborators.
+For information and instructions about creating a Work Agent in Workfront, see [Configure a Work Agent](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) in the article Configure AI Collaborators.
 
 ## Access requirements
 
@@ -84,7 +84,7 @@ Some example workflows may include:
 >* The Workfront MCP server does not need to be added to the agent used as a Work Agent, and does not need to be connected for the Work Agent to work.
 >* Work Agents currently support agents created in Copilot Studio, Claude, OpenAI, and IBM. 
 >* When configuring an agent in Copilot Studio, you must set security to **No authentication**.
->* For information and instructions about creating a Work Agent in Workfront, see [Configure a Work Agent](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) in the article Configure AI Collaborators.
+>* For information and instructions about creating a Work Agent in Workfront, see [Configure a Work Agent](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) in the article Configure AI Collaborators.
 
 ## Information a Work Agent reads
 

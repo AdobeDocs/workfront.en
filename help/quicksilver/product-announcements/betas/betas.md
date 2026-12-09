@@ -36,7 +36,7 @@ The following features are currently available in beta:
 
 * Project Health
 
-    For information, see [Project Health overview](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md).
+    For information, see [Project Health overview](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md).
 
 * The Workfront Content Reviewer
 

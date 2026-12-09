@@ -58,10 +58,10 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 * Your Workfront administrator must have enabled AI Assistant for your organization.
 
-    For more information, see [Prerequisites to AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) in the article AI Assistant overview.
+    For more information, see [Prerequisites to AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) in the article AI Assistant overview.
 * Your Workfront administrator must have enabled AI Assistant for your access level.
 
-   For more information, see [Enable or disable AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
+   For more information, see [Enable or disable AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Considerations
 
@@ -93,7 +93,7 @@ However, some actions, such as object deletion, can **not** be reversed. We reco
 >
 >These general-use features are available to all users whose organization has a signed Adobe AI Agreement on file.
 
-For best practices and prompts for these general-use skills, see [AI Assistant prompts and best practices](/help/quicksilver/workfront-basics/ai-assistant/ai-prompts-best-practices.md).
+For best practices and prompts for these general-use skills, see [AI Assistant prompts and best practices](/help/quicksilver/ai-in-workfront/ai-assistant/ai-prompts-best-practices.md).
 
 <!--Follow up with Oznur-->
 
@@ -101,7 +101,7 @@ For best practices and prompts for these general-use skills, see [AI Assistant p
 
 Coworker can provide instructions or reference information pulled from the Workfront documentation. 
 
-For more information about pulling information from Workfront documentation, see [Get help from AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md).
+For more information about pulling information from Workfront documentation, see [Get help from AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md).
 
 Example: How do I change task duration type?
 
@@ -109,7 +109,7 @@ Example: How do I change task duration type?
 
 Coworker can summarize project, tasks, or issues<!--, or documents--> that have been uploaded to Workfront.
 
-For more information about project, task, and issue summaries, see [Summarize using AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md).
+For more information about project, task, and issue summaries, see [Summarize using AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md).
 
 Example: Summarize the project called Fall Campaign 2026.
 
@@ -121,7 +121,7 @@ Coworker can find work items like projects, tasks, and issues
 
 Example: Find all tasks assigned to me that are due this week.
 
-For more information on using AI Assistant to locate project, tasks, and issues, see [se AI Assistant to work with projects, tasks, and issues](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+For more information on using AI Assistant to locate project, tasks, and issues, see [se AI Assistant to work with projects, tasks, and issues](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).
 
 -->
 
@@ -381,7 +381,7 @@ See example prompts for document and asset approvals in the following areas:
 
 ### Coworker in Ideation space for Workfront Planning (beta)
 
-<!--duplicated in help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md-->
+<!--duplicated in help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md-->
 
 * Campaign ideation — Brainstorm and generate idea cards on the canvas for campaigns and other topics, using your attached source documents and other sources. This is the main starting point for ideation.
 * Campaign conversation — Work through campaign ideas conversationally within the Ideation Space app.

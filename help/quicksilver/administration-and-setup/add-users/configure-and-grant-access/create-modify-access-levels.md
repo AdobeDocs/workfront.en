@@ -236,7 +236,7 @@ For more detail about the information in this table, see [Access requirements in
       <td>
       <p>Select this setting to allow users to access the Coworker panel.</p> 
       <p>This is selected by default.</p>
-      <p>For more information, see <a href="/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">Use CX Enterprise Coworker in Workfront</a>.</p>
+      <p>For more information, see <a href="/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">Use CX Enterprise Coworker in Workfront</a>.</p>
       <p><b>NOTE:</b></p>
       <p>Not all customers have access to Coworker.</p>
       </td> 
