@@ -601,7 +601,7 @@ You can use the CX Enterprise Coworker to create records by prompting AI to crea
 
 You can also use the **Attach file** capability of the Workfront CX Enterprise Coworker to upload large numbers of records at a time. You can import 10,000 or more records using this method. 
 
-CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations.
+CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations, if they turned on its capabilities before the launch of CX Coworker, in September 2026.
 
 For information, see [Use CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md). 
 

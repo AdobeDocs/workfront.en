@@ -30,11 +30,18 @@ Workfront's AI Assistant can summarize the contents of the update stream, allowi
 
 You can use the Summarize Contents button to generate a summary, or you can enter a prompt into AI Assistant.
 
->[!NOTE]
+
+>[!IMPORTANT]
 >
->The AI Assistant summarize functionality is different from the Summary panel. 
+>Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. 
+>Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. 
 >
->For information on the Summary panel in Workfront, see [Summary overview](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
+>AI Assistant is available to these organizations, if they accepted the AI agreement before the launch of the CX Enterprise Coworker.
+>
+>AI Assistant will not be available after April 15, 2027. 
+>
+>For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
 
 ## Access requirements
 
@@ -92,6 +99,8 @@ Old:
 
 ## Prerequisites
 
+The following settings must have been enabled before the launch of CX Coworker in September 2026. The settings below are no longer available. If you want to enable them for your organization, contact your Workfront account representative: 
+
 * Your Workfront administrator must enable the AI Assistant for your organization.
 
     For more information, see [Prerequisites to AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) in the article AI Assistant overview.
@@ -100,6 +109,12 @@ Old:
    For more information, see [Enable or disable AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Summarize using Summarize comments button
+
+>[!NOTE]
+>
+>The AI Assistant summarize functionality is different from the Summary panel. 
+>
+>For information on the Summary panel in Workfront, see [Summary overview](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
 
 1. Go to the object whose updates you want to summarize. 
 1. Click **Updates** in the left panel.

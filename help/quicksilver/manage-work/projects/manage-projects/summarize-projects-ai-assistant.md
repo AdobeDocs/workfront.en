@@ -26,6 +26,17 @@ topic_v2:
 
 Workfront's AI Assistant can summarize projects, allowing you to quickly understand project information, such as project purpose and status, gives examples of tasks that are completed and that are still pending, and provides some additional details and notes.
 
+>[!IMPORTANT]
+>
+>Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. 
+>Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. 
+>
+>AI Assistant is available to these organizations, if they accepted the AI agreement before the launch of the CX Enterprise Coworker.
+>
+>AI Assistant will not be available after April 15, 2027. 
+>For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
+
 You can use the Project Summary button to generate a summary, or you can enter a prompt into AI Assistant.
 
 >[!NOTE]
@@ -64,13 +75,14 @@ For more detail about the information in this table, see [Access requirements in
 
 ## Prerequisites
 
+The following settings must have been enabled before the launch of CX Coworker in September 2026. The settings below are no longer available. If you want to enable them for your organization, contact your Workfront account representative: 
+
 * Your Workfront administrator must have enabled AI Assistant for your organization.
 
     For more information, see [Prerequisites to AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) in the article AI Assistant overview.
 * Your Workfront administrator must have enabled AI Assistant for your access level.
 
    For more information, see [Enable or disable AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
-
 
 
 ## Summarize using Project Summary button

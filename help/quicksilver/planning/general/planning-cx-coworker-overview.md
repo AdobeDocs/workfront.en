@@ -35,7 +35,7 @@ role_v2:
 
 CX Enterprise Coworker is a conversational interface where you describe a goal in plain language, and then it plans, executes, and validates the work across your Workfront Planning and other connected Adobe systems before bringing it back for your approval.
 
-Coworker preserves everything AI Assistant does today while adding more powerful end-to-end capabilities in both a new full-screen experience and the Workfront right rail.
+Coworker preserves everything AI Assistant did while adding more powerful end-to-end capabilities in both a new full-screen experience and the Workfront right rail.
 
 It operates within your organization's existing product-level access controls, so users can only take actions they're already permitted to in Workfront, with read-only access by default and write access controlled by Workfront administrators.
 
@@ -43,9 +43,14 @@ Coworker uses the Workfront MCP server capabilities to perform actions on your b
 
 >[!IMPORTANT]
 >
->Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations. 
+>Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations, if they accepted the AI agreement before the launch of the CX Enterprise Coworker.
+> 
+>Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. 
 >
->For more information, see [AI Assistant overview](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
+>AI Assistant will not be available after April 15, 2027. 
+>For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+>
+>For more information on the AI Assistant, see [AI Assistant overview](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 
 ## Access requirements
