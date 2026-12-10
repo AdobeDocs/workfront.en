@@ -2,7 +2,7 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Configure prebuilt AI Collaborators
-description: As an Adobe Workfront administrator, you can configure prebuilt AI Collaborators from Adobe, such as the Intake Coordinator, as Work Agents that users can assign to tasks and issues.
+description: As an Adobe Workfront administrator, you can configure prebuilt AI Collaborators from Adobe, such as the Request Reviewer, as Work Agents that users can assign to tasks and issues.
 author: Becky
 feature: System Setup and Administration
 role: Admin
@@ -70,7 +70,7 @@ For the full steps, see [Configure a Work Agent in the Production environment](/
 
 <div class="preview">
 
-You turn on a prebuilt AI Collaborator from the **Add Collaborator** page. Under **Adobe Native Collaborators**, click the collaborator you want to configure, such as **Intake coordinator** or **CX Coworker**. Some prebuilt collaborators are listed under **Ready to use**, where you turn them on with a toggle.
+You turn on a prebuilt AI Collaborator from the **Add Collaborator** page. Under **Adobe Native Collaborators**, click the collaborator you want to configure, such as **Request Reviewer** or **CX Coworker**. Some prebuilt collaborators are listed under **Ready to use**, where you turn them on with a toggle.
 
 For the steps for the Details and Triggers areas, see [Configure a collaborator in the Preview environment](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -86,13 +86,13 @@ A CX Enterprise Coworker agent powered by the Adobe Agent Orchestrator.
 
 For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
-### Intake Coordinator {#intake-coordinator}
+### Request Reviewer {#request-reviewer}
 
-The Intake Coordinator checks the details, custom forms, and attachments of requests for missing, unclear, or inconsistent information. It posts feedback, or makes changes with the user's approval.
+The Request Reviewer checks the details, custom forms, and attachments of requests for missing, unclear, or inconsistent information. It posts feedback, or makes changes with the user's approval.
 
 >[!NOTE]
 >
->You can assign the Intake Coordinator to a routing rule when the rule is created, but cannot assign it later. 
+>You can assign the Request Reviewer to a routing rule when the rule is created, but cannot assign it later. 
 
 <!--
 becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
