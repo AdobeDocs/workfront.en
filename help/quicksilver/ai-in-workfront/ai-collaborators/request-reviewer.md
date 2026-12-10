@@ -48,9 +48,16 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 +++
 
-## Configure the Request Reviewer
+## Prerequisites
 
-Your organization must have Adobe CX Coworker enabled. For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+<!--
+becky check me: Added the credits prerequisite. Confirm the wording and that this collaborator uses CX Enterprise Coworker credits.
+-->
+
+* Your organization must have Adobe CX Coworker enabled. For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+* You must have sufficient CX Enterprise Coworker credits to perform the operations used by the Request Reviewer.
+
+## Configure the Request Reviewer
 
 ### Configure the Request Reviewer in the Production environment
 
