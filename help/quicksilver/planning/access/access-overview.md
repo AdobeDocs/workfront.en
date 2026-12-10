@@ -176,7 +176,7 @@ You can assign the following Planning licenses to an Access Level:
   >
   >You can give a user different levels of access between Workflow and Planning but the Workflow license cannot be lower than the Planning license. 
   >
-  >For example, you can give a user a Workflow Standard license and a Planning Contributor license, but you cannot give them a Workflow Contributor license and a Planning Standard license.
+  >For example, if the organization purchased Planning and Workflow licenses in unmatched quantities, you can give a user a Workflow Standard license and a Planning Contributor license, but you cannot give them a Workflow Contributor license and a Planning Standard license.
   >
   >The Workflow license type cannot be blank if the user must access Workflow or Planning. 
 

@@ -162,7 +162,9 @@ The Updates section displays information in the following tabs:
 
   >[!NOTE]
   >
-  >You must sign the AI Assistant agreement or enable Coworker & MCP Preferences in your Setup area to use the **Summarize comments** tab. Your organization might have either the AI Assistant or the CX Enterprise Coworker for Wokfront. 
+  >You must have a signed AI Assistant agreement or enable Coworker & MCP Preferences in your Setup area to use the **Summarize comments** tab. Your organization might have either the AI Assistant or the CX Enterprise Coworker for Wokfront. 
+  >
+  >Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. AI Assistant will not be available after April 15, 2027.
   >
   >For information, see [AI Assistant in Workfront](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) and [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md). 
 

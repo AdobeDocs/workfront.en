@@ -118,11 +118,13 @@ The following sections contain articles that describe in detail the features cur
 
 * [Use the Workfront MCP server for Planning objects](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md): The Adobe Workfront MCP server lets you find, create, update, and manage Workfront items by asking an AI agentic platform in natural language. The platform decides which Workfront actions to call and handles the conversation with Workfront for you. 
 
+* [Adobe Workfront Planning CX Enterprise Coworker overview](/help/quicksilver/planning/general/planning-cx-coworker-overview.md): A conversational interface where you describe a goal in plain language, and then it plans, executes, and validates the work across your Workfront Planning and other connected Adobe systems before bringing it back for your approval. CX Enterprise Coworker preserves everything AI Assistant does today while adding more powerful end-to-end capabilities in both a new full-screen experience and the Workfront right rail.
+
 * [Configure Adobe Workfront Planning automations](/help/quicksilver/planning/records/configure-automations-to-create-records.md): You can configure automations in Adobe Workfront Planning that, when activated, create objects in Workfront or records in Workfront Planning when triggered from a Planning record. 
 
 * [Adobe Workfront Planning and Adobe GenStudio for Performance Marketing integration: article index](/help/quicksilver/planning/planning-and-genstudio-integration/planning-and-genstudio-integration-article-index.md): You can manage records from GenStudio for Performance Marketing in the GenStudio workspace in Workfront Planning.
 
-* **Workfront Planning reporting capabilities**: You can view Workfront Planning information in a report using the Workfront Canvas Dashboard, or in Workfront Data Connect which uses Snowflake technology. For information, see [Adobe Workfront Planning reporting: article index](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md).
+* **Workfront Planning reporting capabilities**: You can view Workfront Planning information in a report using the Workfront Canvas Dashboard (Beta), or in Workfront Data Connect which uses Snowflake technology. For information, see [Adobe Workfront Planning reporting: article index](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md).
 
 * [Adobe Workfront Planning best practices: article index](/help/quicksilver/planning/best-practices.md/best-practices-article-index.md): Learn tips on how to roll out Adobe Workfront Planning in your organization using a strategy that prioritizes safety, minimizes disruption, and delivers quick wins.
 

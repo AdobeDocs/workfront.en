@@ -1,6 +1,6 @@
 ---
 title: Get Started with the Adobe Workfront Planning Designer
-description: You can use the Adobe Planning Designer powered by AI to configure your workspaces and data structures with ease. The Planning Designer supports everything from creating and configuring workspaces to defining fields and formulas, managing records, reviewing change history and building custom views. Whether used directly or through the AI Assistant or CX Enterprise Coworker, the Planning Designer provides a flexible, powerful environment for building and maintaining structured, connected information.
+description: You can use the Adobe Planning Designer powered by AI to configure your workspaces and data structures with ease. The Planning Designer supports creating and configuring workspaces, defining fields and formulas, managing records, reviewing change history and building custom views. Whether used directly or through the AI Assistant or CX Enterprise Coworker, the Planning Designer provides a flexible, powerful environment for building and maintaining structured, connected information.
 recommendations: noDisplay, noCatalog
 author: Alina, Becky
 feature: Workfront Planning
@@ -41,11 +41,9 @@ topic_v2:
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 -->
 
-
-
 >[!IMPORTANT]
 >
->The Planning Designer is currently available to all customers in a Beta state. 
+>The Planning Designer is currently available to all customers in Beta. 
 >
 >The information in this article refers to Adobe Workfront Planning, an additional capability from Adobe Workfront. 
 >
@@ -53,7 +51,9 @@ topic_v2:
 > 
 >For general information about Workfront Planning, see [Get started with Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
 
-You can use the Adobe Planning Designer powered by AI to configure your workspaces and data structures with ease. The Planning Designer supports everything from creating and configuring workspaces to defining fields and formulas, managing records, reviewing change history and building custom views. 
+You can use the Adobe Planning Designer powered by AI to configure your workspaces and data structures with ease. 
+
+With the Planning Designer, you can create and configure workspaces, define fields and formulas, manage records, review change history and build custom views. 
 
 Whether used directly, or if you want to access its capabilities through the AI Assistant, or CX Enterprise Coworker, the Planning Designer in Workfront Planning provide a flexible, powerful environment for building and maintaining structured, connected information.
 
@@ -67,6 +67,14 @@ For information about AI Assistant and Coworker in Planning, see the following a
 
 * [Adobe Workfront Planning AI Assistant overview](/help/quicksilver/planning/general/planning-ai-assistant-overview.md)
 * [Adobe Workfront Planning CX Enterprise Coworker overview](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)
+
+>[!IMPORTANT]
+>
+>Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. 
+>
+>AI Assistant will not be available after April 15, 2027. 
+>For information on Coworker, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
 
 ## Access requirements 
 
@@ -108,6 +116,16 @@ For information about AI Assistant and Coworker in Planning, see the following a
    <p>System Administrators have permissions to all workspaces, including the ones they did not create</p>  
    </td> 
   </tr>  
+
+  <tr> 
+   <td role="rowheader"><p>Additional requirements</p></td> 
+   <td>   <p>A signed Beta agreement for the Planning Designer </p>  
+
+<!--
+take this line out when this is removed from beta
+-->
+   </td> 
+  </tr> 
 </tbody> 
 </table> 
 
@@ -121,21 +139,18 @@ As a System Administrator, you can turn on the Planning Designer Beta for your o
 
 1. Log in as a Workfront administrator. 
 1. Click the **Main Menu** ![Main Menu icon](assets/main-menu-shell.png), then click **Setup**.
-1. Go to **System** > **Preferences** > **AI Preferences**.
-1. Turn on **Enable AI**. 
+1. (Optional) Go to **System** > **Preferences** > **AI Preferences**.
+1. (Optional) Turn on **Enable AI**. 
+1. (Required) Turn on the **Opt in to AI Betas** setting, if it is not enabled. 
+1. (Required) Turn on the **Planning Designer** setting, if it's not enabled. 
 
     >[!NOTE]
     >
     >Accepting the AI Agreement is not required for using the Planning Designer in beta.
-
-1. Turn on the **Opt in to AI Betas** setting, if it is not enabled. 
-1. Turn on the **Planning Designer** setting, if it's not enabled. 
-    
-    ![Planning Designer setting in System Preferences](assets/ai-preferences-with-planning-designer-unaccepted-agreement.png).
-
-    >[!TIP]
     >
     >The **Opt in to AI Betas** and the **Planning Designer** options are turned on by default, but you must accept the Beta agreement to be able to use the Planning Designer. 
+
+    ![Planning Designer setting in System Preferences](assets/ai-preferences-with-planning-designer-accepted-agreement.png).
 
 1. (Conditional and mandatory) If you have not accepted the Beta Agreement, click **Review Beta Agreement** and read the agreement, then click **Accept**. 
 

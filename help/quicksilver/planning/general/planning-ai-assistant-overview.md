@@ -49,7 +49,19 @@ The user's commands and the AI's execution of those commands work together to en
 
 >[!IMPORTANT]
 >
->In some organizations, the AI Assistant was replaced by CX Enterprise Coworker. For information, see [Adobe Workfront Planning CX Enterprise Coworker overview](/help/quicksilver/planning/general/planning-cx-coworker-overview.md).
+>Beginning in September 2026, AI Assistant is transitioning to CX Enterprise Coworker, a conversational interface for getting work done. 
+>
+>AI Assistant will not be available after April 15, 2027.
+>
+>Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data.
+>
+>AI Assistant is available to these organizations, if they accepted the AI agreement before the launch of the CX Enterprise Coworker.
+>
+>Also see the following articles: 
+>
+>* For information on Coworker for Workfront: [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
+>
+>* For information on Coworker for Workfront Planning: [Adobe Workfront Planning CX Enterprise Coworker overview](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)
 
 ## Access requirements
 
