@@ -234,9 +234,9 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configure the Intake Coordinator prebuilt AI Collaborator</a></p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configure the Request Reviewer prebuilt AI Collaborator</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>Administrators can now configure the Intake Coordinator, a prebuilt AI Collaborator, as a Work Agent that checks issues for missing, unclear, or inconsistent information.</p>
+                <p>Administrators can now configure the Request Reviewer, a prebuilt AI Collaborator, as a Work Agent that checks issues for missing, unclear, or inconsistent information.</p>
             </td>
             <td><p>November 12, 2026</p></td>
             <td><p>November 12, 2026</p></td>

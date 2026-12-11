@@ -18,3 +18,8 @@ This section contains the following articles:
 * [AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
 * [Configure AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
 * [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
+* [Request Reviewer](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
+* [Context Summarizer](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
+* [Production Specialist](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
+* [Version Comparer](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+* [Metadata Manager](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)
