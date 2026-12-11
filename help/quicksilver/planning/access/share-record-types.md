@@ -183,7 +183,20 @@ Old:
    
       For example, if someone has Contribute permission to the workspace, you can change their permission to a specific record type to View. However, if they have View permission to the workspace, you cannot grant them Contribute permission to any record type. 
 
-* It's not possible to remove access to a record type for people in the workspace. Everyone always has at least View permission to all the record types if they have at least View permissions to the workspace.
+<!--
+* Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
+-->
+
+* <!--In the Production environment,--> It's not possible to remove access to a record type for people in the workspace. Everyone always has at least View permission to all the record types if they have at least View permissions to the workspace.
+
+<!--
+
+<div class="preview">
+
+* In the Preview environment, you can restrict access to a record type from people that have permissions to access the workspace. 
+
+</div>
+-->
 
 * You can share a record type internally with the following entities: 
 
@@ -213,7 +226,11 @@ You can adjust permissions to individual record types of a workspace if you have
 
    ![Permissions for record types with inherited permissions on](assets/permissions-for-record-types-with-inherited-permissions-on.png)
 
-1. (Optional) In the **Who has access** area, the **Everyone in the workspace can view** option is selected by default.  All users that have View or higher permissions to the workspace can view the record type. 
+   <!--new screen shot above-->
+
+   The **Everyone in the workspace can view** option is selected by default.  All users that have View or higher permissions to the workspace can view the record type. 
+
+   <!--1. <span class="preview"> Expand the drop-down menu for granting access, and select Only invited people can access.</span>-->
 
 1. (Optional) Click the number of users under the **Inherited permissions** option to view users, teams, groups, companies, or job roles that inherit permissions from the workspace.
 
@@ -221,7 +238,7 @@ You can adjust permissions to individual record types of a workspace if you have
    >
    >You cannot remove individual entities from the Inherited permissions list.
 
-1. (Optional and conditional) If you want to share the record type with specific entities and give them a different access to the record type than they already have for the workspace, do the following:
+1. (Optional and conditional) <!--reword this when "Only invited people..." is added--> If you want to share the record type with specific entities and give them a different access to the record type than they already have for the workspace, do the following:
 
    1. Select **Disable** from the **Inherited permissions** drop-down menu.
 
@@ -233,6 +250,8 @@ You can adjust permissions to individual record types of a workspace if you have
    1. (Optional) When you share with a group, team, role, or company, hover over the name of the entity and click the right-pointing arrow to expand a list of users that are receiving the permissions. 
 
       ![Share record type with group](assets/share-record-type-with-group-expanding-arrow-highlighted.png)
+
+      <!--new screen shot above-->
 
    1. Choose a permission level. 
 

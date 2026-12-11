@@ -181,6 +181,7 @@ Old:
 * In the Production environment, newly added fields are added and are visible from all table views.
     
     <span class="preview">In the Preview environment, newly added fields are added as hidden fields in all table views that contain them. The new fields are visible in the view you use to add them. </span>
+* For a complete list of considerations about record fields, see [Workfront Planning fields overview](/help/quicksilver/planning/fields/fields-overview.md). 
 
 ## Create fields by connecting record types 
 
@@ -306,6 +307,10 @@ For information, see [Import fields from Workfront](/help/quicksilver/planning/f
     -->
     
     >[!IMPORTANT]
+    >
+    >* Field names must be unique per record type.
+    >
+    ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
     >
     >* You cannot change the Field type of the field after you save it. 
     >

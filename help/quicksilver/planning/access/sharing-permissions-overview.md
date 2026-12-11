@@ -74,28 +74,15 @@ You can manually share the following objects in Workfront Planning:
 
     For more information, see [Share records](/help/quicksilver/planning/access/share-records.md).
 
-<!--
 * Fields
 
-    * In the Production environment, field permissions are inherited from record types. 
+    * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
+    * Access to a field comes from combining the following settings:
 
-    * Field permissions grant access to field values, and not to field settings. 
-    * You must have both permissions to a record and to a field to see the values of that field for a record. 
+        * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
+        * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
 
-    <div class="preview">
-
-    * In the Preview environment, consider the following: 
-
-        * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
-        * Access to a field comes from combining the following settings:
-
-            * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
-            * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
-    
     For more information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). 
-
-    </div>
--->
 
 * Views
 
@@ -201,8 +188,9 @@ However, you can not do the following:
 * Grant higher permissions for the record type than users have on the workspace.
 * Give workspace managers lower permissions on a record type.
 * Remove View permissions to the record type or the workspace by removing users from the record type permissions.  
+<!--* <span class="preview">In the Preview environment, you can give specific users permissions to a record type, regardless of their permission to the workspace. They would be able to access the record type directly from a link or through the API.</span>-->
 
-The following scenarios exist: 
+The following scenarios exist: <!--will this table change with manual permissions to "only invited users"??-->
 
 |   Workspace permissions     | Automatic inherited permissions for a Record Type |Possible Record Type permissions when Inherited permissions are turned off (granted manually)|
 |--------|--------|-------------|
@@ -212,7 +200,7 @@ The following scenarios exist:
 
 >[!NOTE]
 >
->When you remove permissions from a record type, users still retain View permissions to the workspace and all the record types, unless you remove their permissions from the workspace. 
+>*When you remove permissions from a record type, users still retain View permissions to the workspace and all the record types, unless you remove their permissions from the workspace. 
 
 ### Permissions to records
 

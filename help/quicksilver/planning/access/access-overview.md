@@ -172,13 +172,13 @@ You can assign the following Planning licenses to an Access Level:
 
   >[!IMPORTANT]
   >
-  >Planning licenses and Workflow licenses work together to give users access to Workfront. 
+  >* Planning licenses and Workflow licenses work together to give users access to Workfront. 
   >
-  >You can give a user different levels of access between Workflow and Planning but the Workflow license cannot be lower than the Planning license. 
+  >* You can give a user different levels of access between Workflow and Planning but the Workflow license cannot be lower than the Planning license, if your company purchased matching quantities of Workflow and Planning licenses. 
   >
-  >For example, if the organization purchased Planning and Workflow licenses in unmatched quantities, you can give a user a Workflow Standard license and a Planning Contributor license, but you cannot give them a Workflow Contributor license and a Planning Standard license.
+  >* For example, if the organization purchased matching quantities of Planning and Workflow licenses, you can give a user a Workflow Standard license and a Planning Contributor license, but you cannot give them a Workflow Contributor license and a Planning Standard license.
   >
-  >The Workflow license type cannot be blank if the user must access Workflow or Planning. 
+  >* The Workflow license type cannot be blank if the user must access Workflow or Planning. 
 
 For more information, see [License type overview when using Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
 
