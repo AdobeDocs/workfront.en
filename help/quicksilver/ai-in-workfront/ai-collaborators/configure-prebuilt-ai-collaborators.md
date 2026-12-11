@@ -9,10 +9,6 @@ role: Admin
 ---
 # Configure prebuilt AI Collaborators
 
-<!--
-becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
--->
-
 <div class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
 
 ## Overview

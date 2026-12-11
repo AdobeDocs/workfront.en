@@ -9,14 +9,6 @@ role: Admin
 ---
 # Version Comparer
 
-<!--
-becky check me: New article created from the Ready to use section of Configure prebuilt AI Collaborators. Please check:
-1. The introduction, which comes from the description in that article.
-2. The requirement, which came from earlier sources.
-3. Confirm the Requirement still applies.
-4. The Use section is a placeholder to be completed.
--->
-
 <div class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
 
 The Version Comparer is a prebuilt AI Collaborator that compares two versions of a document so project teams can move content faster instead of spotting differences by hand. It comments with a short summary of what changed.
@@ -52,10 +44,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 ## Prerequisites
 
-<!--
-becky check me: Added the credits prerequisite. Confirm the wording and that this collaborator uses CX Enterprise Coworker credits.
--->
-
+* The Version Comparer must be enabled by a Workfront administrator before it can be used.
 * Your organization must use the new Documents experience. For more information, see [Adobe cloud storage overview](/help/quicksilver/review-and-approve-work/esm-overview.md).
 * You must have sufficient CX Enterprise Coworker credits to perform the operations used by the Version Comparer.
 
@@ -75,6 +64,13 @@ For more information about the Add Collaborator page, see [Configure a collabora
 
 ## Use the Version Comparer
 
-<!--
-Steps to be added.
--->
+To compare versions of a document:
+
+1. From a list of documents, select the document whose versions you want to compare.
+1. In the blue bar at the bottom of the screen, click **Compare versions**.
+
+   >[!NOTE]
+   >
+   >You might need to click the **More** icon (three dots) in the bar to see the **Compare versions** option.
+
+The Version Comparer comments in the **Updates** area with a short summary of what changed.

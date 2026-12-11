@@ -44,6 +44,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 ## Prerequisites
 
+* The Production Specialist must be enabled by a Workfront administrator before it can be used.
 * Your organization must use the new Documents experience. For more information, see [Adobe cloud storage overview](/help/quicksilver/review-and-approve-work/esm-overview.md).
 * You must have sufficient CX Enterprise Coworker credits to perform the operations used by the Production Specialist.
 
