@@ -44,8 +44,14 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 ## Prerequisites
 
+<!--
+becky check me: Added the Firefly entitlement and credits and Coworker prerequisites from the Slack thread in #ai-collaborators (Dec 11). Confirm the wording of "Firefly entitlement and credits", which is not used elsewhere in the docs.
+-->
+
 * The Production Specialist must be enabled by a Workfront administrator before it can be used.
 * Your organization must use the new Documents experience. For more information, see [Adobe cloud storage overview](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* Your organization must have an Adobe Firefly entitlement and Adobe Firefly credits.
+* Your organization must have Adobe CX Coworker enabled. For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * You must have sufficient CX Enterprise Coworker credits to perform the operations used by the Production Specialist.
 
 ## Configure the Production Specialist

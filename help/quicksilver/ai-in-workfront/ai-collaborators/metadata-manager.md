@@ -46,6 +46,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 * The Metadata Manager must be enabled by a Workfront administrator before it can be used.
 * Your organization must use the new Documents experience. For more information, see [Adobe cloud storage overview](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* Your organization must have Adobe CX Coworker enabled. For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * You must have sufficient CX Enterprise Coworker credits to perform the operations used by the Metadata Manager.
 
 ## Configure the Metadata Manager
