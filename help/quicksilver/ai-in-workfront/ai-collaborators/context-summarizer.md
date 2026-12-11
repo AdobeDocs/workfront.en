@@ -48,6 +48,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
    For instructions, see [Connect records](/help/quicksilver/planning/records/connect-records.md)
 * A Workfront object must be connected to a Workfront Planning record before the Context Summarizer can update that object with changes to the record.
+* Your organization must have Adobe CX Coworker enabled. For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * You must have sufficient CX Enterprise Coworker credits to perform the operations used by the Context Summarizer.
 
 ## Enable the Context Summarizer
