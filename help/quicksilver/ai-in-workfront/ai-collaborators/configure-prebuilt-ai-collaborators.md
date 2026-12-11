@@ -86,6 +86,8 @@ For more information, see [Overview of CX Enterprise Coworker in Workfront](/hel
 
 The Request Reviewer checks the details, custom forms, and attachments of requests for missing, unclear, or inconsistent information. It posts feedback, or makes changes with the user's approval.
 
+For more information, see [Request Reviewer](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
+
 >[!NOTE]
 >
 >You can assign the Request Reviewer to a routing rule when the rule is created, but cannot assign it later. 
@@ -111,11 +113,15 @@ The Context Summarizer summarizes a campaign and posts the summary as an update 
 
 Requirements: A Workfront project and a Workfront Planning project must be connected to a Planning record. The Context Summarizer must be triggered to run.
 
+For more information, see [Context Summarizer](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md).
+
 ### Production Specialist {#production-specialist}
 
 The Production Specialist produces images in every size you need, so designers don't have to resize them manually. It creates resized versions in the sizes the task lists.
 
 Requirement: Users must assign the Production Specialist to a task or issue.
+
+For more information, see [Production Specialist](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md).
 
 ### Version Comparer {#version-comparer}
 
@@ -123,11 +129,15 @@ The Version Comparer compares two versions of a document so project teams can mo
 
 Requirement: The document must have more than one version.
 
+For more information, see [Version Comparer](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md).
+
 ### Metadata Manager {#metadata-manager}
 
 The Metadata Manager helps marketing teams find, tag, and label documents while work is in progress instead of later in the process. It suggests searchable image metadata and asks before applying it.
 
 Requirement: The Metadata Manager is available when you upload a document. Users must trigger it from the toolbar.
+
+For more information, see [Metadata Manager](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md).
 
 </div>
 
