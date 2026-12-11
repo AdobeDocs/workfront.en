@@ -117,7 +117,7 @@ Requirements: A Workfront project and a Workfront Planning project must be conne
 
 ### Production Specialist {#production-specialist}
 
-The Production Specialist produces images in every size you need, so designers don't have to resize them manually. It creates resized versions in the sizes the task lists, and asks before uploading them.
+The Production Specialist produces images in every size you need, so designers don't have to resize them manually. It creates resized versions in the sizes the task lists.
 
 Requirement: Users must assign the Production Specialist to a task or issue.
 

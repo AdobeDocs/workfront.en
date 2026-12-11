@@ -12,10 +12,12 @@ role: Admin
 <!--
 becky check me: New article created from the Request Reviewer section of Configure prebuilt AI Collaborators. Please check:
 1. The introduction, which comes from the description in that article.
-2. The configure steps for the Production and Preview environments, which come from Configure AI Collaborators and Configure prebuilt AI Collaborators.
+2. The configure steps, which come from Configure AI Collaborators and Configure prebuilt AI Collaborators.
 3. Whether the routing rule note (you can assign the Request Reviewer to a routing rule when the rule is created, but cannot assign it later) belongs in the Use section.
 4. The Use section is a placeholder to be completed.
 -->
+
+<div class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
 
 The Request Reviewer is a prebuilt AI Collaborator that checks the details, custom forms, and attachments of requests for missing, unclear, or inconsistent information. It posts feedback, or makes changes with the user's approval.
 
@@ -59,22 +61,6 @@ becky check me: Added the credits prerequisite. Confirm the wording and that thi
 
 ## Configure the Request Reviewer
 
-### Configure the Request Reviewer in the Production environment
-
-You configure the Request Reviewer when you configure a Work Agent.
-
-{{step-1-to-setup}}
-
-1. In the left navigation, click **AI Collaborators**.
-1. Select **Work agents** as the type of collaborator, then click **Continue**.
-1. In the **Choose agent's origin** area, select **Adobe Native**, then select **Request Reviewer** from the list.
-
-For the full steps, see [Configure a Work Agent in the Production environment](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent-in-workfront).
-
-### Configure the Request Reviewer in the Preview environment
-
-<div class="preview">
-
 {{step-1-to-setup}}
 
 1. In the left navigation, click **AI Collaborators**.
@@ -82,8 +68,6 @@ For the full steps, see [Configure a Work Agent in the Production environment](/
 1. On the **Add Collaborator** page, under **Adobe Native Collaborators**, click **Request Reviewer**.
 
 For the steps for the Details and Triggers areas, see [Configure a collaborator in the Preview environment](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
-
-</div>
 
 ## Use the Request Reviewer
 

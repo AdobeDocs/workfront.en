@@ -9,17 +9,9 @@ role: Admin
 ---
 # Production Specialist
 
-<!--
-becky check me: New article created from the Ready to use section of Configure prebuilt AI Collaborators. Please check:
-1. The introduction, which comes from the description in that article.
-2. The requirement, which came from earlier sources.
-3. Confirm the Requirement still applies.
-4. The Use section is a placeholder to be completed.
--->
-
 <div class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
 
-The Production Specialist is a prebuilt AI Collaborator that produces images in every size you need, so designers don't have to resize them manually. It creates resized versions in the sizes the task lists, and asks before uploading them.
+The Production Specialist is a prebuilt AI Collaborator that produces images in every size you need, so designers don't have to resize them manually. It creates resized versions in the sizes the task lists.
 
 For more information about prebuilt AI Collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
@@ -52,16 +44,10 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 ## Prerequisites
 
-<!--
-becky check me: Added the credits prerequisite. Confirm the wording and that this collaborator uses CX Enterprise Coworker credits.
--->
-
 * Your organization must use the new Documents experience. For more information, see [Adobe cloud storage overview](/help/quicksilver/review-and-approve-work/esm-overview.md).
 * You must have sufficient CX Enterprise Coworker credits to perform the operations used by the Production Specialist.
 
 ## Configure the Production Specialist
-
-**Requirement:** Users must assign the Production Specialist to a task or issue.
 
 To turn on the Production Specialist:
 
@@ -75,6 +61,20 @@ For more information about the Add Collaborator page, see [Configure a collabora
 
 ## Use the Production Specialist
 
-<!--
-Steps to be added.
--->
+To have the Production Specialist create resized versions of one or more images:
+
+1. Create a task.
+1. In the **Description** field of the task, enter the dimensions for each image and any other details the Production Specialist needs.
+1. In the **Documents** area of the task, attach the image or images you want resized.
+1. Do one of the following:
+
+   * Assign the Production Specialist to the task. For information about assigning a collaborator to a task, see [Use Work Agents](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md).
+   * In the **Updates** area of the task, type **@**, select the Production Specialist, then submit the update.
+
+   The Production Specialist takes 3-5 minutes to run, and posts its status in the Updates area.
+
+1. (Conditional) If the Production Specialist requires more information, it posts in the Updates area. Reply to the post with the requested information.
+
+   The Production Specialists lists out the planned changes to the images in the Updates area.
+
+   The Production Specialist then creates resized versions of the attached image in the sizes listed in the task.
