@@ -48,10 +48,31 @@ You can add new fields in Adobe Workfront Planning that reflect your organizatio
 
     * [Edit field settings](/help/quicksilver/planning/fields/edit-fields.md)
     * [Delete fields](/help/quicksilver/planning/fields/delete-fields.md)
-    
+
+* Field names are unique for a record type. 
+
+<!--
+<div class="preview">
+
+* Field names have the following restrictions: 
+
+    * They cannot contain brackets, parentheses, colons, braces.
+    * They cannot contain formula expressions. For information, see [Formula fields](/help/quicksilver/planning/fields/formula-fields.md).
+
+</div>
+-->
+
 * The fields associated with a record type are available to be associated with all the records of that type. <!--will this change and will the fields be available for other record types, too?! Also, the next bullet might need to change too if this one changes -->
 
 * Fields associated with a record type cannot be added to another record type. <!-- this will change when they open the Field library tab when creating a field-->
+
+* Fields added to a global record type are automatically added to a secondary workspace where that record type was previously imported. 
+
+<div class="preview">
+
+* Fields added to the secondary workspace of a record type exist only in the secondary workspace. They are not added to the global record type's primary workspace.
+
+</div>
 
 * You can create fields manually or automatically in the following ways:
 
@@ -97,7 +118,7 @@ You can add new fields in Adobe Workfront Planning that reflect your organizatio
 
 * Workfront Planning fields are not accessible from Workfront. 
 
-* Workfront fields are accessible from Workfront Planning only when you connect record types with Workfront object types and add linked or lookup fields from Workfront objects. For information, see [Connect record types](/help/quicksilver/planning/architecture/connect-record-types.md).  
+* Workfront objects' fields are accessible from Workfront Planning only when you connect record types with Workfront object types and add linked or lookup fields from Workfront objects. For information, see [Connect record types](/help/quicksilver/planning/architecture/connect-record-types.md).  
 
 * You can view and update the settings for the fields that you or any other user created, if you have Manage permissions to the workspace and record type that the field belongs to. 
 

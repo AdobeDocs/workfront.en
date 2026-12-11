@@ -94,7 +94,7 @@ The following fields are recorded in every audit log entry:
 * [Status](#status) 
 * [Tasks & Issues Preferences](#tasks-issues-preferences) 
 * [User](#user)
-<!--* [Login Attempt](#login-attempt) -->
+<!--* [Login Attempt](#login-attempt)-->
 
 ### All Log Types
 

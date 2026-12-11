@@ -51,6 +51,7 @@ The following are benefits of using hierarchies in your workspaces:
 
 * You can create up to 5 hierarchies for one workspace.
 * You can have up to 4 record and object types connected in one hierarchy. 
+* Connections between record types transfer further to the connections between records of those types. You can view record connections in their breadcrumbs <!--<span class="preview">or the hierarchy map tab</span>-->. 
 * You can connect only the following object types in a workspace hierarchy:
     * Record types that belong to the workspace you're building the hierarchies in. 
     * Workfront projects. Workfront projects cannot be added as parents of other record types. They are always the last object type in a hierarchy. 
@@ -102,6 +103,15 @@ When you create hierarchies between record types, they generate breadcrumbs for 
 For example, if you create a hierarchy and connect Campaigns with Tactics, then with Activities, when you navigate to a record of any of the types connected in the hierarchy, you can view where in the hierarchy the record is placed. If the record displays in multiple workspaces, you can view the paths in each workspace starting with the workspace name in the breadcrumb.
 
 ![Breadcrumb](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 Consider the following: 
 
