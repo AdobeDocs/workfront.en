@@ -147,7 +147,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
       >
       >Once you submit a timesheet for approval, you can no longer edit the hours. To return a submitted timesheet to an editable state, recall the timesheet or have the approver reject the timesheet. For more information, see [Submit a timesheet for approval](/help/quicksilver/timesheets/create-and-manage-timesheets/submit-timesheet-for-approval.md) and [Approve a timesheet](/help/quicksilver/timesheets/create-and-manage-timesheets/timesheet-approvals.md).
 
-   * **Overtime**: You can choose to hide the Overtime box in timesheets. This option is disabled by default.
+   * **Hide Overtime**: You can choose to hide the Overtime box in timesheets. This option is disabled by default.
    * **Available Hour Types**: This setting refers only to General Hour Types, and not to project-specific hour types.
 
       By default, users see all general hours on a timesheet. However, if your organization wants only specific general hours to be shown for a particular set of users, you can select the general hours that they need to see in their timesheets by selecting them in their timesheet profile in this field. If you want to disable all general hours, deselect all hour types to generate the timesheet without a section for general hours.
@@ -170,7 +170,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 1. Click **Save**.
 
-1. At the top of the timesheet profile list, click the **More** icon ![More icon](assets/more-icon.png), then click **Generate timesheets**.
+1. Select one or more timesheet profiles in the list, then click **Generate timesheets**.
 
    A confirmation displays at the bottom of the screen that timesheets have been successfully generated. New timesheets are generated based on the new profiles you created.
 
