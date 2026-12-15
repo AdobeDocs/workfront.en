@@ -118,7 +118,12 @@ Logic is supported on choice, date, and typeahead fields.
 | Custom forms | |
 | Priority | |
 
-> **Note:** Changing the **Action** clears any fields you already configured and shows only the fields for the new selection. Choose the action before you fill in the other settings.
+> **Note:** Switching Action between "Create a single task" and "Create a single issue" intentionally preserves compatible shared fields (Parent project, Assignee, Priority) and only clears fields invalid for the target object type. <!--from Clint G in slack: https://workfront.slack.com/archives/C0CSDVBLXV3/p1797287893591089-->
+
+<!--
+Old, not accurate: 
+Changing the **Action** clears any fields you already configured and shows only the fields for the new selection. Choose the action before you fill in the other settings.
+-->
 
 ## 4. Share the form
 
