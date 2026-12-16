@@ -2,7 +2,7 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Metadata Manager
-description: Learn how the Metadata Manager, a prebuilt AI Collaborator, suggests searchable metadata for images and asks before applying it.
+description: Learn how the Metadata Manager, a prebuilt AI Collaborator, suggests searchable image metadata, then applies it after user approval.
 author: Becky
 feature: System Setup and Administration
 role: Admin
@@ -11,7 +11,7 @@ role: Admin
 
 <div class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
 
-The Metadata Manager is a prebuilt AI Collaborator that helps marketing teams find, tag, and label documents while work is in progress instead of later in the process. It suggests searchable image metadata and asks before applying it.
+The Metadata Manager is a prebuilt AI Collaborator that helps marketing teams find, tag, and label documents while work is in progress instead of later in the process. It suggests searchable image metadata, then applies it after user approval.
 
 For more information about prebuilt AI Collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

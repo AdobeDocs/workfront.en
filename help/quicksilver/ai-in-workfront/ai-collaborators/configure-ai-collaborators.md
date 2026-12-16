@@ -51,7 +51,7 @@ Licenses used by AI Collaborators are not billed. If your organization has 200 W
 <!--
 becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
 1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
-2. The card names: Review agent, Project coordinator, Request Reviewer, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+2. The card names: Review agent, Project coordinator, Request reviewer, CX Enterprise Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
 5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
 3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
 4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
@@ -61,8 +61,8 @@ becky check me: Added the next section to describe the new Add Collaborator page
 
 In the Preview environment, the **Add Collaborator** page replaces the selection of a collaborator type (Reviewer, Work agents, or Project coordinator) followed by **Continue** that is used in the Production environment. The page organizes the options into the following areas:
 
-* **Custom Collaborators**: Connect an agent from another platform (**Connect a third party agent**) or connect an agent that you built in Adobe Agent Builder (**Connect a custom agent**).
-* **Adobe Native Collaborators**: Select one of the collaborators that Adobe provides: **Review agent**, **Project coordinator**, **Request Reviewer**, or **CX Coworker**. Each card shows the type of work the collaborator does, such as Reviews, Projects, or Tasks/issues.
+* **Custom Collaborators**: Connect an agent from a common platform (**Connect a third party agent**) or connect an agent from Adobe Agent Builder (**Connect a custom agent**).
+* **Adobe Native Collaborators**: Select one of the collaborators that Adobe provides: **Review agent**, **Project coordinator**, **Request reviewer**, or **CX Enterprise Coworker**. Each card shows the type of work the collaborator does, such as Reviews, Projects, or Tasks/issues.
 * **Ready to use**: Turn on a prebuilt collaborator, such as Metadata Manager, Production Specialist, Version Comparer, or Context Summarizer, with a toggle.
 
 For descriptions of the prebuilt collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
@@ -220,7 +220,7 @@ For a list of best practices when creating an agent to work as a Work Agent, see
 
    * To connect an agent from a platform such as Copilot Studio, Claude, OpenAI, IBM, or Writer, under **Custom Collaborators**, click **Connect a third party agent**.
    * To connect an agent that you built in Adobe Agent Builder, under **Custom Collaborators**, click **Connect a custom agent**.
-   * To use a collaborator that Adobe provides, under **Adobe Native Collaborators**, click **CX Coworker** or **Request Reviewer**.
+   * To use a collaborator that Adobe provides, under **Adobe Native Collaborators**, click **CX Enterprise Coworker** or **Request reviewer**.
 
 1. In the AI Collaborator Name field, enter a name for the collaborator. This is the name that appears in the list of available assignees on a task.
 1. In the AI Collaborator description field, enter a description of the collaborator's purpose or the actions it performs.

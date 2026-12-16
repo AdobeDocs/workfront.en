@@ -2,7 +2,7 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Production Specialist
-description: Learn how the Production Specialist, a prebuilt AI Collaborator, creates resized versions of images in the sizes a task lists.
+description: Learn how the Production Specialist, a prebuilt AI Collaborator, resizes uploaded images to the specifications in the task's description.
 author: Becky
 feature: System Setup and Administration
 role: Admin
@@ -11,7 +11,7 @@ role: Admin
 
 <div class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
 
-The Production Specialist is a prebuilt AI Collaborator that produces images in every size you need, so designers don't have to resize them manually. It creates resized versions in the sizes the task lists.
+The Production Specialist is a prebuilt AI Collaborator that produces images in every size you need, so designers don't have to resize them manually. It resizes uploaded images to the specifications in the task's description.
 
 For more information about prebuilt AI Collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

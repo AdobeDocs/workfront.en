@@ -2,7 +2,7 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Request Reviewer
-description: Learn how the Request Reviewer, a prebuilt AI Collaborator, checks requests for missing, unclear, or inconsistent information.
+description: Learn how the Request Reviewer, a prebuilt AI Collaborator, checks requests for missing or inconsistent information.
 author: Becky
 feature: System Setup and Administration
 role: Admin
@@ -11,7 +11,7 @@ role: Admin
 
 <div class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
 
-The Request Reviewer is a prebuilt AI Collaborator that checks the details, custom forms, and attachments of requests for missing, unclear, or inconsistent information. It posts feedback, or makes changes with the user's approval.
+The Request Reviewer is a prebuilt AI Collaborator that checks the details, custom forms, and attachments of requests for missing or inconsistent information. It posts feedback, or makes changes with the user's approval.
 
 For more information about prebuilt AI Collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
@@ -53,7 +53,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 1. In the left navigation, click **AI Collaborators**.
 1. Click **New Collaborator** in the upper-right corner of the screen.
-1. On the **Add Collaborator** page, under **Adobe Native Collaborators**, click **Request Reviewer**.
+1. On the **Add Collaborator** page, under **Adobe Native Collaborators**, click **Request reviewer**.
 1. In the **AI Collaborator Name** field, enter a name for the collaborator. This is the name that appears in the list of available assignees on a task.
 1. In the **AI Collaborator description** field, enter a description of the collaborator's purpose or the actions it performs.
 1. In the **Access Level** field, select an access level for this collaborator. This access level controls what the collaborator can do, in the same way an access level controls what a user can do.
