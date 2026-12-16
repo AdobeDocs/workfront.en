@@ -75,7 +75,7 @@ You can edit templates you created. System Administrators can edit any template 
 
 ## Share a template
 
-By default, a template is visible only to you, the creator. You can share it with specific users, or with everyone in your organization, so they can view and use it when requesting an approval.
+By default, a template is visible only to you, the creator. You can share it with specific users, or with everyone in your organization, so they can view, edit, and use it when requesting an approval.
 
 To share a template:
 
@@ -91,7 +91,7 @@ To share a template:
    </tr>
    <tr>
    <td><strong>Only invited people can access</strong></td>
-   <td>Only you and the users you add can view and use the template. This is the default for new templates.</td>
+   <td>Only you and the users you add can view, edit, and use the template. This is the default for new templates.</td>
    </tr>
    </table>
 
