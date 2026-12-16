@@ -24,6 +24,23 @@ This article describes the features that are releasing for Ideation space for Wo
 
 For Adobe Workfront Planning releases, see [Adobe Workfront Planning release activity: article index](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
 
+## Redesigned Ideation space home page
+
+>[!NOTE]
+>
+>Available to Preview and Production environments for Ideation space beta customers: December 16, 2026
+
+The Ideation space home page has a new layout. The following updates are included: 
+
+* A video with a short demonstration of how to use Ideation space plays when you create a canvas. 
+* A "Create new canvas" tile now displays to the left of Recent canvases, replacing the centered "Launch a new canvas" button. 
+* The page title and description are now left-aligned. 
+* The All canvases list also shows an item count and adds a filter option. It has new Connected and Shared with columns, so you can see which canvases are linked to records and who they're shared with. 
+* The Size column has been removed from the All canvases list.
+
+For information, see [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md). 
+
+
 ## New Home area for Ideation space in Adobe Workfront Planning
 
 >[!NOTE]

@@ -175,7 +175,7 @@ You can create briefs to either create or edit Planning records or to create fil
 
     * Go to the **Main Menu** ![Main menu](assets/main-menu-lines.png) > click **Ideation space**
 
-        The **Ideation space Home** area opens.
+        The **Ideation space** main area opens.
 
         ![Ideation space in Main Menu](assets/ideation-space-area-icon-in-main-menu.png)
 
@@ -204,10 +204,10 @@ You can create briefs to either create or edit Planning records or to create fil
         >* When you launch it from Workfront's Main Menu, the brief contains fields and information from the files you upload to the canvas. 
 
 1. Read the beta agreement and click **Agree**. You must sign the agreement to use Ideation space.  
-1. (Conditional) If you accessed Ideation space from the **Main Menu**, and you opened the **Ideation space Home** area, do one of the following to open an ideation canvas: 
+1. (Conditional) If you accessed Ideation space from the **Main Menu**, do one of the following to open an ideation canvas: 
 
-    * Click a recently-opened canvas at the top of the page to open it
-    * Click **Launch a new canvas** to open a new canvas and start creating an ideation brief
+    * Click a recently-opened canvas.
+    * Click **Create new canvas** to open a new canvas and start creating an ideation brief.
 
         The Ideation space canvas opens and the new ideation is automatically titled after the following format: 
         
@@ -224,10 +224,14 @@ You can create briefs to either create or edit Planning records or to create fil
         
 1. (Optional) In the **All canvases** area, do one of the following:
 
+    * Click the **Filter** icon ![Filter icon](assets/filter-icon.png) to apply a filter to the list of canvases. You can filter by the following criteria: 
+
+        * Record types that are connected to an ideation space canvas
+        * Last modified or Created date for when the canvas was last modified or created. 
     * Click **Refresh** ![Refresh icon](assets/refresh-icon.png) to renew the list of all available canvases. 
     * Click the **card icon** ![Card icon](assets/card-icon.png) to display available canvases as cards. 
     * Click the **list icon** ![List icon](assets/list-icon.png) to display available canvases in a list view.
-1. (Optional) From an open canvas, click the **Home** icon ![Ideation space Home icon](assets/ideation-space-home-icon.png) in the upper-left area of the screen to return to the **Ideation space Home** area.
+1. (Optional) From an open canvas, click the **Home** icon ![Ideation space Home icon](assets/ideation-space-home-icon.png) in the upper-left area of the screen to return to the **Ideation space** main area.
 
     >[!TIP]
     >
@@ -246,7 +250,7 @@ You can create briefs to either create or edit Planning records or to create fil
     * **Attach file**: Attach a file to the prompt box to add it or its information to the ideation canvas. You must ask Coworker to create cards based on the file to later send the cards to the brief. 
     * **Reference an object**: Select an object from the list to reference it in your ideation. The object must exist in Workfront. 
 
-1. Click Enter.  
+1. Press Enter.  
 
 1. Answer the questions from Coworker to continue the ideation, then click **Submit**
 

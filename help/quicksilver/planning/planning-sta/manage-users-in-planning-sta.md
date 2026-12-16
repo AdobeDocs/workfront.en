@@ -76,10 +76,27 @@ For more information about capabilities included in each access, see [Access nee
 
 Consider the following when working with access levels in Workfront Planning as a standalone product:
 
+<!--* In the Production environment: modify indent here*******-->
+
 * You cannot create or modify access levels in Workfront Planning. They are preconfigured. 
 
-* After you add a user to the Adobe Admin Console as an Administrator for the Workfront product, they are automatically assigned to this access level in Workfront Planning and their access level cannot be edited in Planning. 
-* You can only assign a Planning Standard access level to users in Planning, after you add the users to the Admin Console. This is the only access level you can manually assign to a user. 
+* After you add a user to the Adobe Admin Console, they are automatically assigned to this access level in Workfront Planning and their access level cannot be edited in Planning. When you add a user to the Adobe Admin Console as an Administrator, they are automatically assigned as a System Administrator in Planning. 
+* You can only assign a Planning Standard access level to users in Planning, after you add them to the Admin Console. This is the only access level you can manually assign to a user. 
+
+<!--
+<div class="preview">
+
+* In the Preview environment:
+
+    * You can configure and assign custom access levels in Workfront Planning. 
+
+    * After you add a user to the Adobe Admin Console, you can assign them a custom access level in Planning. 
+    * You can only assign a Planning Standard license to an access level in Planning. This is the only license available to assign to an access level in Planning when purchased as a standalone product. 
+
+        For information, see [Manage your instance of Adobe Workfront Planning as a standalone product](/help/quicksilver/planning/planning-sta/manage-planning-sta-instance.md). 
+
+</div>
+-->
 
 ## Manage users in Workfront Planning as a standalone product
 
