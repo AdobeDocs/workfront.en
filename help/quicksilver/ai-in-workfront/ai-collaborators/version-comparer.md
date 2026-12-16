@@ -2,7 +2,7 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Version Comparer
-description: Learn how the Version Comparer, a prebuilt AI Collaborator, compares two versions of a document and comments with a summary of what changed.
+description: Learn how the Version Comparer, a prebuilt AI Collaborator, compares the latest version of a document with the previous version and comments with a summary of changes.
 author: Becky
 feature: System Setup and Administration
 role: Admin
@@ -11,7 +11,7 @@ role: Admin
 
 <div class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
 
-The Version Comparer is a prebuilt AI Collaborator that compares two versions of a document so project teams can move content faster instead of spotting differences by hand. It comments with a short summary of what changed.
+The Version Comparer is a prebuilt AI Collaborator that compares two versions of a document so project teams can move content faster instead of spotting differences by hand. It compares the latest document version with the previous version and comments with a summary of changes.
 
 For more information about prebuilt AI Collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

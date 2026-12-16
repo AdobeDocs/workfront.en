@@ -2,7 +2,7 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Context Summarizer
-description: Learn how the Context Summarizer, a prebuilt AI Collaborator, summarizes a Workfront Planning record and posts the summary as an update on its connected Workfront objects.
+description: Learn how the Context Summarizer, a prebuilt AI Collaborator, summarizes changes to a Workfront Planning record and posts the summary to that record's connected projects.
 author: Becky
 feature: System Setup and Administration
 role: Admin
@@ -11,7 +11,7 @@ role: Admin
 
 <div class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
 
-The Context Summarizer is a prebuilt AI Collaborator that summarizes a Workfront Planning record and posts the summary as an update on its connected Workfront objects. Each time you summarize the Planning record, the connected object receives an update about the changes. This keeps brief information flowing downstream so that context doesn't become lost between Workfront Planning and Workfront.
+The Context Summarizer is a prebuilt AI Collaborator that summarizes changes to a Workfront Planning record and posts the summary to that record's connected projects. Each time you summarize the Planning record, the connected object receives an update about the changes. This keeps brief information flowing downstream so that context doesn't become lost between Workfront Planning and Workfront.
 
 For more information about prebuilt AI Collaborators, see [Configure prebuilt AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

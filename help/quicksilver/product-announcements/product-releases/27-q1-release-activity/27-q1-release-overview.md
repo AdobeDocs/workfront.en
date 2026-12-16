@@ -236,7 +236,7 @@ The enhancements on this page are available in the Preview environment. This pag
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configure the Request Reviewer prebuilt AI Collaborator</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>Administrators can now configure the Request Reviewer, a prebuilt AI Collaborator, as a Work Agent that checks issues for missing, unclear, or inconsistent information.</p>
+                <p>Administrators can now configure the Request Reviewer, a prebuilt AI Collaborator, as a Work Agent that checks issues for missing or inconsistent information.</p>
             </td>
             <td><p>November 12, 2026</p></td>
             <td><p>November 12, 2026</p></td>
@@ -256,7 +256,7 @@ The enhancements on this page are available in the Preview environment. This pag
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Work Agents: Adobe Native support</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>You can now create a Work Agent that uses the CX Enterprise Coworker collaborator, a CX Enterprise Coworker agent powered by the Adobe Agent Orchestrator, without configuring an external platform or entering external credentials.</p>
+                <p>You can now create a Work Agent that uses the CX Enterprise Coworker collaborator, which fulfills work requests using Adobe CX Enterprise Coworker, without configuring an external platform or entering external credentials.</p>
             </td>
             <td><p>November 12, 2026</p></td>
             <td><p>November 12, 2026</p></td>
