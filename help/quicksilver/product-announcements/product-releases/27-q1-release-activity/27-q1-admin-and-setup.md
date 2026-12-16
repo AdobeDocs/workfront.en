@@ -126,6 +126,19 @@ Administrators can now create formula constants: globally defined, reusable expr
 
 <!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
 
+## Interface update for Timesheet Profiles and Hour Types lists
+
+>[!NOTE]
+>
+>Preview: November 19, 2026
+>Production fast release: November 19, 2026
+>Production for everyone: November 19, 2026
+>[!BADGE Off schedule]{type=Neutral}
+
+We have updated the look and feel of the Timesheet Profiles and Hour Types lists in the Setup section and converted them to enhanced lists.
+
+For information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
 ## Environment Promotion available for Workfront Planning
 
 >[!NOTE]

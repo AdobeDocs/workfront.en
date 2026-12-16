@@ -123,6 +123,16 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Interface update for Timesheet Profiles and Hour Types lists</a></p>
+                <p>[!BADGE Off schedule]{type=Neutral}</p>
+                <p>The Timesheet Profiles and Hour Types lists in Setup have an updated look and feel and are now enhanced lists.</p>
+            </td>
+            <td><p>November 19, 2026</p></td>
+            <td><p>November 19, 2026</p></td>
+            <td><p>November 19, 2026</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Environment Promotion available for Workfront Planning</a></p>
                 <p>[!BADGE Off schedule]{type=Neutral}</p>
                 <p>Workfront administrators can now promote Workfront Planning workspaces and their objects from one environment to another.</p>
