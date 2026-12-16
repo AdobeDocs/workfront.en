@@ -255,11 +255,12 @@ The enhancements on this page are available in the Preview environment. This pag
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Unified approvals now available in Coworker</a></p>
+                <p>[!BADGE Concurrent release]{type=Neutral}</p>
                 <p>You can now use Coworker to make approval decisions, create and update grouped approvals, and get real-time browser updates for approvals.</p>
             </td>
             <td><p>December 17, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-            <td><p>January 21, 2027</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
         </tr>
         <tr>
             <td>
