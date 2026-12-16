@@ -211,4 +211,4 @@ Scheduling reports for delivery in the sandbox environment is identical to sched
 
 >[!NOTE]
 >
->You can configure scheduled report deliveries in a sandbox environment and move them to another environment with environment promotion. For more information, see [Overview of moving objects between Workfront environments (Environment promotion)](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md).
+>You can configure scheduled report deliveries in a sandbox environment and move them to another environment with environment promotion. You cannot send reports for delivery directly from a sandbox environment. For more information, see [Overview of moving objects between Workfront environments (Environment promotion)](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md).
