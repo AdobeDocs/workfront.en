@@ -1721,7 +1721,6 @@ feature-set: Workfront
       * [Schedule an automatic report delivery](reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
       * [Share a report in Adobe Workfront](reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
       * [Run and deliver a report with the access rights of another user](reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-      * [Send a report in the Preview Sandbox environment](reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
       * [Reference a custom form in a report](reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
       * [Export data](reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
       * [Create financial data reports with unique exchange rates](reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)
