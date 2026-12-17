@@ -342,7 +342,7 @@ Consider the following when you view Workfront Planning records from a Planning 
    The Workfront Planning record details preview box opens. 
 1. Review or edit information about the record, or click the **Open in a new tab** icon ![Open record in new tab](assets/open-details-in-a-new-tab-icon.png) to open the record details page. 
 
-1. (Optional) From the custom form in Workfront, click the **Remove** icon ![Remove icon](assets/remove-icon.png) on a record to remove it from the Planning connection field and disconnect it from the Workfront object. 
+1. (Optional) From the custom form in Workfront, click the **Remove** icon ![Remove icon](assets/remove-icon.png) next to he record's name to remove it from the Planning connection field and disconnect it from the Workfront object. 
    The Workfront object is disconnected from the Planning record, and any lookup information from Workfront is removed from the record. 
 
 1. Click **Save Changes** to save the custom form and any other changes you made to the Workfront object.
