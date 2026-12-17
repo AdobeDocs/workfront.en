@@ -201,7 +201,7 @@ For information about creating a project from a template, see [Create a project 
 
    Or
 
-   From a list of projects, select one or multiple projects, then click the **Edit** icon ![Edit icon](assets/edit-icon.png) at the top of the list.
+   From a list of projects, select one or multiple projects, then click **Edit** ![Edit icon](assets/edit-icon.png). 
 
    For more information about editing projects in bulk, see the section [Edit projects in bulk](#edit-projects-in-bulk) in this article. 
 
