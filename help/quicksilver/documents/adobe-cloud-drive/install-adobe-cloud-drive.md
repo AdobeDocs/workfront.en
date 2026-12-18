@@ -128,6 +128,11 @@ After installation, Adobe Cloud Drive appears as a mounted drive on your compute
 * **macOS:** In the Finder sidebar under **Locations**, as **Adobe Cloud Drive**.
 * **Windows:** In File Explorer under **This PC**, as **Adobe Cloud Drive**.
 
+>[!NOTE]
+>
+>On Mac, users must click Enable in Finder the first time they select Adobe Cloud Drive under Locations after installation.
+
+
 You should see your Adobe cloud storage projects listed as folders inside the drive.
 
 For information about working with your projects in the drive, see [Use Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md).

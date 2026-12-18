@@ -310,7 +310,10 @@ You can use Version History in Adobe Cloud Drive to browse saved cloud versions 
 1. Right-click the file and select **Version History**.
 1. Select a version to view its available details and thumbnail.
 
-   If the file has no previous versions, **No earlier versions** is displayed. Thumbnails might not be available for every file or version.
+>[!TIP]
+>
+>Click the Refresh button ![Refresh button icon](assets/refresh-icon.png) at the top of the Version History panel to see the latest updates.
+
 
 ### Edit version information
 
@@ -320,7 +323,11 @@ You can use Version History in Adobe Cloud Drive to browse saved cloud versions 
 1. Enter a **Version name** or **Description**.
 1. Select **Save**.
 
-   The updated information is saved and appears when you reopen Version History.
+>[!TIP]
+>
+>Click the bookmark icon ![bookmark icon](assets/bookmark-icon.png) to mark a version. The filename is used as the version name, which can be changed later using **Edit version info**.
+
+
 
 ### Revert to an earlier version
 

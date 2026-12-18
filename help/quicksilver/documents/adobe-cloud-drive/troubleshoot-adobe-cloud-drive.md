@@ -82,6 +82,22 @@ For information about working with Adobe Cloud Drive, see [Use Adobe Cloud Drive
 * **Mac:** Hold Cmd and drag existing menu bar icons to rearrange or remove them, creating space for the Adobe Cloud Drive icon.
 * **Windows:** Click the up arrow (**Show hidden icons**) in the taskbar to find the Adobe Cloud Drive icon, then drag it to the visible area.
 
+### Adobe Cloud Drive isn't visible under Locations in Finder (Mac only)
+
+**Possible causes:**
+
+* **Remove from Sidebar** was selected for Adobe Cloud Drive.
+* **Cloud Storage** is unchecked in Finder's sidebar settings.
+
+**Solutions:**
+
+1. Open a **Finder** window, then select **Finder > Settings…** (or **Preferences…** on older macOS versions) from the menu bar.
+1. Select the **Sidebar** tab.
+1. Under **Locations**, check the box next to **Cloud Storage**.
+1. If **Cloud Storage** is already checked, uncheck it, wait a few seconds, then check it again to refresh the sidebar.
+1. Open a new Finder window and check whether **Adobe Cloud Drive** appears under **Locations**.
+
+
 ### Projects aren't showing, or some projects are missing
 
 **Possible causes:**
