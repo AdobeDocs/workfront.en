@@ -1784,6 +1784,15 @@ The designated full time equivalency for users. A full-time user should have 100
    <p>When converting an issue to a task or a project, the user designated as the [!UICONTROL Primary Contact] of the issue becomes the [!UICONTROL Converted Issue Originator] of the project or task. If the [!UICONTROL Primary Contact] of the issue is updated after the issue was converted, the [!UICONTROL Converted Issue Originator] will be preserved as the [!UICONTROL Primary Contact] of the issue at the moment when the conversion happened. See also "[!UICONTROL Converted Issue Originator]" in this article.</p> 
    </td> 
   </tr>
+<tr>
+<td>
+<p>[!UICONTROL Primary Folder]</p>
+</td>
+<td>
+<p>The main document folder associated with a task, issue project that stores Adobe cloud storage documents.</p>
+<p>The Audit logs record any changes to a primary folder.</p>
+</td>
+</tr>
   <tr> 
    <td>[!UICONTROL Priority]</td> 
    <td>A value that can be assigned to a task, issue or a project to designate how important it is. </td> 
