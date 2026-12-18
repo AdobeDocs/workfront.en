@@ -128,9 +128,20 @@ Consider the following when moving issues that contain documents or are associat
 * **When an issue is associated with a requests queue:** When you move an issue to another object and the issue is associated with a request queue, the moved issue is no longer associated with the original queue the first issue originated from.
 * **When a document is attached to the issue:** When you move an issue to another object and the issue has a document attached to it, the document, its versions and proofs also move to the new issue. Any approvals associated with the document do not move.
 * **When an issue is linked to a document or a folder:** When you move an issue which has documents or folders linked to a a third party service like Google Drive, the links to the documents move with the issue. 
-* **When you move issues between projects with different storage types**: You cannot copy an issue from a legacy Workfront storage project to an Adobe cloud storage project. The reverse is also true. Your Workfront instance might not have both types of document storage.
+* **When you move issues between projects with different storage types**: You can move an issue from a legacy Workfront storage project to an Adobe cloud storage project. You can't move an issue from an Adobe cloud storage project to a legacy Workfront storage project. Your Workfront instance might not have both types of document storage.
 
-   For information, see [Document management overview for projects and related objects](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   For more information, see [Object portability](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **When you move an issue from a legacy Workfront storage project to an Adobe cloud storage project**:
+
+   * Comments, custom fields, and assignments move with the issue.
+   * Documents, file folders, proofs, and approval workflows stay on the original project.
+   * Work approvals and resolving object links are removed.
+   * Document attachments on comments are removed.
+
+   Workfront automatically renames the issue if its name doesn't follow Adobe cloud storage naming rules. 
+   
+   For more information, see [Object naming rules](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Move issues in a list
 
@@ -209,7 +220,8 @@ You can move one issue when viewing it.
      If you opt to not have the documents moved with the issue, the documents will be deleted and placed in the Recycle Bin for 30 days. An administrator can restore them and they will be restored on the moved issue. 
      
      If the issue is deleted after it's moved, the restored documents will be placed in the Documents area of the user page of the administrator who restores them.
-      <br> </p> </td> 
+      <br> </p>
+      <p>When you move an issue from a legacy Workfront storage project to an Adobe cloud storage project, this option is deselected and unavailable. The documents stay on the original project.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Permissions</td> 

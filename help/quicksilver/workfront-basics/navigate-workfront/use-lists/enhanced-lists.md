@@ -95,8 +95,10 @@ Below are some types of Workfront object lists that use the enhanced list format
 | Boards Admin View | Boards > Admin View |
 | Documents on Adobe cloud storage | Project, task, issue, portfolio, program, template, template task > Documents |
 | Lists of scenario plans <!--and initiatives--> | Main Menu > Scenarios |
-| Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
+| Lists of timesheet profiles and hour types | <ul><li>Setup > Timesheets and Hours > Timesheet Profiles</li><li>Setup > Timesheets and Hours > Hour Types</li></ul> |
+
 <!--
+| Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
 | <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
 | <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
 | <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |

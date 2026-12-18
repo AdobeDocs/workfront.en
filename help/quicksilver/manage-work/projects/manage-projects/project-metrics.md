@@ -117,7 +117,9 @@ In the Metrics area, you can see the overall health of a project, as well as:
 * Who has open work items assigned to them
 * Details on tasks or issues that are overdue or close to the Planned Completion Date
 
-You can also drill in to each chart to look more closely at tasks or issues in a specific category.
+Completed, Incomplete and Overdue tasks, the task bar chart, the donut chart, the assignee bar chart, and the lists open when you click them.
+
+<!--old: You can also drill in to each chart to look more closely at tasks or issues in a specific category.-->
 
 To learn more about looking at these tasks or issues, see [View Metrics details](#view-metrics-details).
 
@@ -137,11 +139,12 @@ Key performance indicators (KPIs) display at the top of the Metrics area.
 
 These KPIs are broken down into the following categories:
 
-| Completed tasks |**Completed tasks** shows the number of tasks in a Complete status. This number also includes tasks that have a custom status that equates with Complete. |
+|KPI categories|Definition|
 |---|---|
+| Completed tasks |**Completed tasks** shows the number of tasks in a Complete status. This number also includes tasks that have a custom status that equates with Complete. |
 | Incomplete tasks |**Incomplete tasks** shows the number of tasks that are not in a Complete or Closed status or a status that equates with Complete. |
 | Overdue tasks |**Overdue tasks** shows the number of tasks that are past the Planned Completion Date and are not in a Complete or Closed status or a status that equates with Complete or Closed. |
-| Total tasks |**Total tasks** shows the total number of tasks in the project. |
+| Total tasks |**Total tasks** shows the number of tasks in the project that have no subtasks. Parent tasks are not counted. <!--old: shows the total number of tasks in the project--> |
 
 >[!TIP]
 >
@@ -173,10 +176,11 @@ The donut chart located below the project KPIs allows you to look at the ratio o
 
 ![Tasks or issues by complete status](assets/tasks-issues-by-complete-status-350x250.png)
 
-In the drop-down menu above the chart, you can select:
+In the drop-down menu above the chart, you can select the following objects:
 
-| All tasks |Selecting **tasks** shows you the total number of tasks in the project, as well as the ratio between completed and incomplete tasks. |
+|Object|Description|
 |---|---|
+| All tasks |Selecting **tasks** shows the number of tasks in the project that have no subtasks <!--old: shows you the total number of tasks in the project-->, as well as the ratio between completed and incomplete tasks. Parent tasks are not counted. |
 | All issues |Selecting **issues** shows you the total number of issues in the project, as well as the ratio between completed and incomplete issues. |
 
 >[!TIP]

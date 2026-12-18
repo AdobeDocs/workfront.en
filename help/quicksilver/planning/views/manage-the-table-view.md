@@ -358,7 +358,7 @@ You can add up to 500 fields (or columns) in a table view.
         * Last modified by
         * Record ID
     * Formula fields and look up fields have the aggregators that correspond to their field format. 
-    * <span class="preview"> After you apply an aggregator at the bottom of a column, the aggregator applies for the entire column values (at the bottom of the table) and at the bottom of each grouping, if a grouping is applied. </span>
+    * <span class="preview"> After you apply an aggregator at the bottom of a column, the aggregator applies for the entire column values (at the bottom of the table) and in the same line as the grouping, if a grouping is applied. </span>
     * The column-level <span class="preview">or group-level</span> aggregators show the results when computing all the records loaded on the screen, and not all available records. 
 
      

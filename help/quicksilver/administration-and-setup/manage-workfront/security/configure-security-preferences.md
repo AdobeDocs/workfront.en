@@ -182,7 +182,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
      </tr>
      <tr> 
       <td role="rowheader">Enable AI </td> 
-      <td>By turning on the settings in the AI preferences area, you can enable AI, including AI Assistant. <p><b>NOTE</b>: Your organization must meet specific requirements to enable AI. For more information about AI, including the requirements, see <a href="/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md">AI Assistant overview</a>.</p></td> 
+      <td>By turning on the settings in the AI preferences area, you can enable AI, including AI Assistant. <p><b>NOTE</b>: Your organization must meet specific requirements to enable AI. For more information about AI, including the requirements, see <a href="/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md">AI Assistant overview</a>.</p></td> 
      </tr>
     <tr> 
       <td role="rowheader">AI Form Fill </td> 
@@ -201,11 +201,11 @@ For information, see [Access requirements in Workfront documentation](/help/quic
      </tr>
      <tr> 
       <td role="rowheader">Read-only MCP tools</td> 
-      <td>Lets the Workfront MCP server perform read actions on Workfront data, such as finding or listing projects, tasks, or other items. This option is enabled by default.<p>For more information about the Workfront MCP server, see <a href="/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md">Configure the Adobe Workfront MCP server</a>.</p></td> 
+      <td>Lets the Workfront MCP server perform read actions on Workfront data, such as finding or listing projects, tasks, or other items. This option is enabled by default.<p>For more information about the Workfront MCP server, see <a href="/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md">Configure the Adobe Workfront MCP server</a>.</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">Write MCP tools</td> 
-      <td>Lets the Workfront MCP server perform create, update, and delete actions on Workfront data. This option is disabled by default.<p>For more information about the Workfront MCP server, see <a href="/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md">Configure the Adobe Workfront MCP server</a>.</p></td> 
+      <td>Lets the Workfront MCP server perform create, update, and delete actions on Workfront data. This option is disabled by default.<p>For more information about the Workfront MCP server, see <a href="/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md">Configure the Adobe Workfront MCP server</a>.</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">Authorized redirect URLs</td> 
@@ -225,7 +225,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 Authorized redirect URLs let you connect a custom AI agentic platform whose OAuth callback URL is unique to your organization, such as  a URL that contains a connection or tenant ID. 
 
-For more information about when you may need an authorized redirect URL, see [Connect with OAuth](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth) in [Configure the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+For more information about when you may need an authorized redirect URL, see [Connect with OAuth](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth) in [Configure the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md).
 
 +++ Expand to view step-by-step instructions for managing authorized redirect URLs for MCP.
 

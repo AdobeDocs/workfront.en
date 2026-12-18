@@ -104,7 +104,9 @@ You can access the Ideation space if your organization and you have access to th
 
         >[!IMPORTANT]
         >
-        >CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is available to these organizations, but the Ideation space is not available for Workfront customers that don't have Coworker.
+        >CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. 
+        >
+        >AI Assistant is available to these organizations, but the Ideation space is not available for Workfront customers that don't have Coworker.
     
 * Adobe packages: <!--Et wanted the Coworker added to these-->
 

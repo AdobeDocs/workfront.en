@@ -154,7 +154,7 @@ After the custom document integration is built, you can make it available to use
 
 1. In the left panel, click **[!UICONTROL Documents]** > **[!UICONTROL Custom Integration]**.
 
-1. Click **[!UICONTROL Add Custom integration]**.
+1. Click **[!UICONTROL Add custom integration]**.
 1. Enter the following information to configure the integration:
 
    <table style="table-layout:auto"> 

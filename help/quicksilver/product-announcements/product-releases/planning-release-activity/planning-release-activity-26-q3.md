@@ -390,7 +390,7 @@ For information, see [Manage the GenStudio workspace in Adobe Workfront Planning
 
 Workfront Planning features are now accessible from the Workfront MCP server, so teams can reference Planning context and execute setup and approvals with the new MCP Connector tools. 
 
-For information, see [Adobe Workfront MCP server tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+For information, see [Adobe Workfront MCP server tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## List view updates 
 

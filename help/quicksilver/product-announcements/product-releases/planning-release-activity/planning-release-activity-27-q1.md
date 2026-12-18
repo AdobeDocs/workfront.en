@@ -25,6 +25,18 @@ This article describes the features that are releasing for Workfront Planning du
 
 For a list of all features released for Adobe Workfront Planning, see [Adobe Workfront Planning release activity: article index](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
 
+## Pin and resolve record comment threads
+
+>[!NOTE]
+>
+>Preview: December 16, 2026
+>Production fast release: January 20, 2027
+>Production for everyone: January 21, 2027
+
+You can now pin and resolve comment threads in Planning. Pin a thread to keep it at the top of the Updates area, or resolve it from the More menu of the top message to hide it from the comment stream for all viewers. Resolved threads are read-only until you unresolve them, and you can use a filter in the Updates tab to show them.
+
+For information, see [Manage record comments](/help/quicksilver/planning/records/manage-record-comments.md).
+
 ## Edit request form title and description right in the form builder
 
 >[!NOTE]
@@ -87,7 +99,7 @@ The Activation record type now includes a native Brand connection field, replaci
 
 You can now create and manage Workfront Planning calendars, holidays, and custom events using the Planning calendar tools in the Workfront MCP server. These tools work from any MCP-compatible AI client, including Claude, Copilot, and other AI harnesses.
 
-For information, see [Adobe Workfront MCP server tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+For information, see [Adobe Workfront MCP server tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Configure custom events and holidays
 

@@ -1,10 +1,23 @@
 ---
 title: Configure Custom Quarters for Adobe Workfront Planning
-description: You can configure custom quarters, weeks, events and holidays in a system-level calendar to make it available in Planning timeline view. 
+description: You can configure custom quarters, weeks, events and holidays in a system-level calendar to make it available in Planning timeline view.
 feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
+autotag-review: '2026-12-09T17:05:24.237Z'
+TQID: 'https://experienceleague.adobe.com/JIJ8wKReXCs81KDTSOSZfxl-9ZR-VH1GWYq4rrG-Pf8'
+product_v2:
+  - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
+    internal-label: Workfront
+feature_v2:
+  - id: d968a1bc-9a90-4926-a531-bcf272c32aad
+    internal-label: Administration
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 <!--add to TOC-->
 <!--add to miniTOC-->

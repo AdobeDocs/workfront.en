@@ -981,7 +981,7 @@ The following table is a list of commonly used terms in Adobe Workfront:
    <p> It's important to use the field as it appears in the database when writing a text-mode report, view, filter, or grouping, or when creating a calculated field.</p>
    <p>For more information, see <a href="../../../wf-api/general/api-explorer.md">API Explorer</a> and <a href="../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md">Text Mode overview</a>.</p>  
    <p>By default, Workfront comes with a set of fields that define both objects and their information. You can also create custom fields to define objects, but you cannot create custom objects.</p> 
-   <p>In Workfront Planning, you can create custom fields for all record type. Workfront record types come with a very limited number of fields. You must create all fields from scratch and associate them with record types. For information, see <a href="/help/quicksilver/planning/fields/fields-overview.md">Field overview</a>. </p> <p>Workfront Planning requires an additional license. </p>   
+   <p>In Workfront Planning, you can create custom fields for all record type. Workfront record types come with a very limited number of fields. You must create all fields from scratch and associate them with record types. For information, see <a href="/help/quicksilver/planning/fields/fields-overview.md">Workfront Planning fields overview</a>. </p> <p>Workfront Planning requires an additional license. </p>   
   </tr>
   <tr data-mc-conditions="SnippetConitions_MaturityModel.Ad hoc"> 
    <td>[!UICONTROL Filter]</td> 

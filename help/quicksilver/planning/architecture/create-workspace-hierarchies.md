@@ -47,9 +47,17 @@ Hierarchies organize record and object types into parent–child relationships a
 
 If a connection between two record types does not already exist, it can be created as you set up the hierarchy. Once defined, the hierarchy establishes a structured path across related record types within the workspace.
 
-Hierarchies generate breadcrumbs for their respective records that display in their headers. This way, users know where they are in the hierarchy at any stage of their workflow. 
+Hierarchies generate breadcrumbs <!--<span class="preview"> and hierarchy maps </span>--> for their respective records that display in their headers. This way, users know where they are in the hierarchy at any stage of their workflow. 
 
 For general information about hierarchies and breadcrumbs, see [Hierarchy and breadcrumb overview](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md). 
+
+<!--
+<div class="preview">
+
+For information about record hierarchies, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+-->
 
 ## Access requirements
 
@@ -171,7 +179,15 @@ Or
    
    * The hierarchy is added to the **Hierarchies** section of the workspace.
    * The records that populate the connection fields display all the connections in their breadcrumbs, when you go to a record's page.
+
+   <!--
+   <div class="preview">
+
+   * The hierarchy map is created for the record's Connections page. For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
    
+   </div>
+   -->
+
    >[!NOTE]
    >
    >You can connect one record from a child record type to up to 10 records from a parent record type. 

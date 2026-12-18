@@ -123,9 +123,19 @@ Consider the following when copying a task:
 
 * You can copy one task at a time, or you can copy multiple tasks at a time when you edit tasks in a list. 
 
-* When your organization uses both legacy Workfront and Adobe cloud storage, you can't copy tasks between projects that use different storage types. 
+* When your organization uses both legacy Workfront storage and Adobe cloud storage, you can copy tasks between projects that use the same storage model. You can also copy tasks from a legacy Workfront storage project to an Adobe cloud storage project. You can't copy tasks from an Adobe cloud storage project to a legacy Workfront storage project.
 
-   For information, see [Document management overview for projects and related objects](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   For more information, see [Object portability](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* When you copy a task from a legacy Workfront storage project to an Adobe cloud storage project:
+
+   * Subtasks are included in the copy.
+   * Documents, file folders, proofs, and work approvals aren't copied.
+   * Comments and document attachments on comments aren't copied.
+
+   Workfront automatically renames the copied task and its subtasks if their names don't follow Adobe cloud storage naming rules. 
+   
+   For more information, see [Object naming rules](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copy tasks in a list {#copy-tasks-in-a-list}
 
@@ -219,7 +229,8 @@ In addition to copying tasks in a list of tasks, you can also copy a task after 
      </tr> 
      <tr> 
       <td role="rowheader">Approval Process</td> 
-      <td>All approval processes are removed from the task.</td> 
+      <td><p>All approval processes are removed from the task.</p>
+      <p>When you copy a task from a legacy Workfront storage project to an Adobe cloud storage project, this option is deselected and unavailable.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Progress</td> 
@@ -235,7 +246,8 @@ In addition to copying tasks in a list of tasks, you can also copy a task after 
      </tr> 
      <tr> 
       <td role="rowheader">Documents</td> 
-      <td> <p>The documents attached to the task are not transferred to the copied task. This includes versions, proofs, and linked documents.</p> <p>This does not include document approvals. Document approvals can never be copied when a task is copied.</p> </td> 
+      <td> <p>The documents attached to the task are not transferred to the copied task. This includes versions, proofs, and linked documents.</p> <p>This does not include document approvals. Document approvals can never be copied when a task is copied.</p>
+      <p>When you copy a task from a legacy Workfront storage project to an Adobe cloud storage project, this option is deselected and unavailable.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Reminder Notifications</td> 

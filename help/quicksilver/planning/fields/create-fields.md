@@ -6,7 +6,7 @@ role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
 exl-id: 7e2bb0ee-5f25-4307-9fec-876590c0ae1a
-last-update: 2026-04-01T18:23:03.000Z
+last-update: '2026-04-01T18:23:03.000Z'
 git-commit-file: c04fc32836179ccbd80a7de3978493caf8ba8670
 TQID: 'https://experienceleague.adobe.com/S5Cb-wdfeCKuogJgIlfVZ-J3rUn0ca0NG1-SSD2SPJA'
 product_v2:
@@ -17,13 +17,9 @@ feature_v2:
     internal-label: Administration
   - id: f48b5020-b9cd-4d99-bc6e-42c35e90c1f8
     internal-label: Integrations
-  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
-    internal-label: Work management
 subfeature_v2:
   - id: e147ce9d-7675-49bd-8a32-44f27d865560
     internal-label: Get started
-  - id: eb361af2-3e4f-4a79-b5f3-7a344ac5794c
-    internal-label: Workfront Planning
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -68,7 +64,7 @@ You can create fields in the following ways in Workfront Planning:
 * [By importing record types using an Excel or CSV file](#create-fields-when-importing-record-types-from-a-csv-or-excel-file)
 * [By importing copies of existing Workfront fields](#create-fields-by-importing-them-from-workfront)
 
-For more information about Workfront Planning fields, see [Field overview](/help/quicksilver/planning/fields/fields-overview.md).
+For more information about Workfront Planning fields, see [Workfront Planning fields overview](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Access requirements
 
@@ -185,6 +181,7 @@ Old:
 * In the Production environment, newly added fields are added and are visible from all table views.
     
     <span class="preview">In the Preview environment, newly added fields are added as hidden fields in all table views that contain them. The new fields are visible in the view you use to add them. </span>
+* For a complete list of considerations about record fields, see [Workfront Planning fields overview](/help/quicksilver/planning/fields/fields-overview.md). 
 
 ## Create fields by connecting record types 
 
@@ -301,9 +298,19 @@ For information, see [Import fields from Workfront](/help/quicksilver/planning/f
     -->
     <!--
     * [Object](#object-field-type)
+    
+    <div class="preview">
+
+    * [Document](#document)
+
+    </div>
     -->
     
     >[!IMPORTANT]
+    >
+    >* Field names must be unique per record type.
+    >
+    ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
     >
     >* You cannot change the Field type of the field after you save it. 
     >
@@ -944,8 +951,31 @@ You cannot manually modify the value of a Record ID field.
 
     The new Record ID-type field is added as a column to the record type and its values are prefilled with an alpha-numeric value.  
 
+<!--
+<div class="preview">
 
+## Document
 
+You can use the Document field type to store and attach documents to records. 
+
+(************add something about the limits - how many documents, what kind/ format are allowed*************)
+ 
+1. Start creating a field as described in the section [Create fields from scratch](#create-fields-from-scratch) in this article, then select the **Document** field type.
+ 
+(************add screen shot************ )
+
+1. Add the following information in the **New field** tab:
+
+     * **Name**: The name of the field, as it will appear in a table or the record page. 
+     * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
+    
+1. Click **Create**.
+
+    The new Record ID-type field is added as a column to the record type and its values are prefilled with an alpha-numeric value. 
+
+</div>
+-->
 <!--
 
 ## Object field type

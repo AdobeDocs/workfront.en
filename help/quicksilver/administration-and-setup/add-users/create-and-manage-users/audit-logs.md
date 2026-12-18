@@ -88,13 +88,16 @@ The following fields are recorded in every audit log entry:
 * [Exchange Rate](#exchange-rate) 
 * [Group](#group) 
 * [Job Role](#job-role) 
+* [Portfolio Conversion](#portfolio-conversion) 
+* [Primary Folder](#primary-folder)
 * [Priority](#priority) 
 * [Project Preference](#project-preference) 
 * [Severity](#severity) 
 * [Status](#status) 
+* [Sandbox Refresh](#sandbox-refresh)
 * [Tasks & Issues Preferences](#tasks-issues-preferences) 
 * [User](#user)
-<!--* [Login Attempt](#login-attempt) -->
+<!--* [Login Attempt](#login-attempt)-->
 
 ### All Log Types
 
@@ -288,6 +291,16 @@ The system generates a Job Roles audit log entry when a user does one of the fol
 
 For more information about configuring job roles, see [Create and manage job roles](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
+### Portfolio Conversion
+
+Records when a portfolio is converted to use enterprise storage.
+
+For information, see [Adobe cloud storage overview](/help/quicksilver/review-and-approve-work/esm-overview.md). 
+
+### Primary Folder
+
+Records creation, renaming, moving, deletion, and sharing changes.
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -387,6 +400,10 @@ The system generates a Severity audit log entry when a user does one of the foll
 * Deletes an issue severity
 
 For more information about configuring job roles, see [Create or customize issue severities](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md).
+
+### Sandbox Refresh
+
+Records the scheduling and cancellation of a Sandbox refresh. It does not record the completion of the refresh.
 
 ### Status {#status}
 

@@ -77,7 +77,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 1. Go to the project in which you want to add routing rules for your requests. 
 1. Click **Routing Rules** in the left panel. 
-1. Click **New Routing Rule** to add the new rule. The **New Routing Rule** box opens.
+1. Click **New routing rule** to add the new rule. The **New Routing Rule** box opens.
 
     ![New Routing Rule box](assets/new-routing-rule-box.png)
     

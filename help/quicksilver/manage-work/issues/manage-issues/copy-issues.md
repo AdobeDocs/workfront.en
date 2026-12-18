@@ -135,9 +135,17 @@ Consider the following when copying issues that contain documents or are associa
 * **When an issue is associated with a request queue:** When you copy an issue to another object and the issue is associated with a request queue, the copied issue is no longer associated with the original queue the first issue originated from.
 * **When a document is attached to the issue:** When you copy an issue to another object and the issue has a document attached to it, the document and its versions also move to the new issue. Any proofs or approvals associated with the document do not move.
 * **When an issue is linked to a document or a folder:** When you copy an issue which has documents or folders linked to a third party service like Google Drive, the links to the documents transfer to the copied issue. 
-* **When you copy issues between projects with different storage types**: You cannot copy an issue from a legacy Workfront storage project to an Adobe cloud storage project. The reverse is also true. Your Workfront instance might not have both types of document storage.
+* **When you copy issues between projects with different storage types**: You can copy an issue from a legacy Workfront storage project to an Adobe cloud storage project. You can't copy an issue from an Adobe cloud storage project to a legacy Workfront storage project. Your Workfront instance might not have both types of document storage.
 
-   For information, see [Document management overview for projects and related objects](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   For more information, see [Object portability](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **When you copy an issue from a legacy Workfront storage project to an Adobe cloud storage project**:
+
+   * Custom fields and assignments are copied.
+   * Comments are copied when you select the Updates option. Document attachments on comments aren't copied.
+   * Documents, file folders, proofs, and work approvals aren't copied.
+
+   Workfront automatically renames the copied issue if its name doesn't follow Adobe cloud storage naming rules. For more information, see [Object naming rules](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copy issues in a list
 
@@ -209,7 +217,8 @@ You can copy one issue when viewing it.
      </tr> 
      <tr> 
       <td role="rowheader">Documents</td> 
-      <td><span style="line-height: 1.5;">Removes everything in the documents tab, including document versions, linked documents, and folders.</span> <br>By default, document proofs and approvals cannot be copied to another issue.</td> 
+      <td><span style="line-height: 1.5;">Removes everything in the documents tab, including document versions, linked documents, and folders.</span> <br>By default, document proofs and approvals cannot be copied to another issue.
+      <p>When you copy an issue from a legacy Workfront storage project to an Adobe cloud storage project, this option is deselected and unavailable.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Permissions</td> 

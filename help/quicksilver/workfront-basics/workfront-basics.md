@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: get-started-with-workfront
 title: 'Adobe Workfront basics: article index'
-description: Review these areas to get an understanding of the basics of Adobe Workfront and learn how to perform basic functions, like use the Home or Priorities area, manage your account profile, use the AI Assistant, or understand what the browser requirement and supported languages are. Refer to the Workfront Glossary to learn common terminology in Workfront.
+description: Review these areas to get an understanding of the basics of Adobe Workfront and learn how to perform basic functions, like use the Home or Priorities area, manage your account profile, or understand what the browser requirement and supported languages are. Refer to the Workfront Glossary to learn common terminology in Workfront.
 short-description: Understand the basics of Adobe Workfront and learn how to perform basic functions.
 author: Courtney
 feature: Get Started with Workfront
@@ -35,7 +35,7 @@ topic_v2:
 
 <!--Audited: 01/2025-->
 
-Review these areas to get an understanding of the basics of Adobe Workfront and learn how to perform basic functions, like use the Home or Priorities area, manage your account profile, use the AI Assistant, or understand what the browser requirement and supported languages are. Refer to the Workfront Glossary to learn common terminology in Workfront. 
+Review these areas to get an understanding of the basics of Adobe Workfront and learn how to perform basic functions, like use the Home or Priorities area, manage your account profile, or understand what the browser requirement and supported languages are. Refer to the Workfront Glossary to learn common terminology in Workfront. 
 
 This section contains the following subsections:
 
@@ -52,7 +52,4 @@ This section contains the following subsections:
 * [Grant and request permissions to objects](../workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md) 
 * [Manage your account and profile](../workfront-basics/manage-your-account-and-profile/manage-your-account-and-profile.md) 
 * [Mobile Apps](../workfront-basics/mobile-apps/mobile-apps.md) 
-* [AI Assistant in Workfront](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-* [Workfront MCP server](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-* [CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
 * [Tips, Tricks, and Troubleshooting for Adobe Workfront Basics](../workfront-basics/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-basics.md)

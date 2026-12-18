@@ -108,6 +108,6 @@ When defining default information to be associated with tasks added to a project
 
   For information about moving tasks, see [Move tasks](../../../manage-work/tasks/manage-tasks/move-tasks.md).
 
-* When your organization uses both legacy Workfront and Adobe cloud storage, you can't move or copy tasks between projects that use different storage types. 
+* When your organization uses both legacy Workfront storage and Adobe cloud storage, you can move or copy tasks from a legacy Workfront storage project to an Adobe cloud storage project. You can't move or copy tasks from an Adobe cloud storage project to a legacy Workfront storage project.
 
-   For information, see [Document management overview for projects and related objects](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   For more information, see [Object portability](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).

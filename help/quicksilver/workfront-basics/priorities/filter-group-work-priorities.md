@@ -148,7 +148,7 @@ Use natural language to quickly filter work.
 
 >[!NOTE]
 >
->This feature is only available for customers on the Unified Adobe Experience using AI Assistant. For more information about AI Assistant, see [AI Assistant overview](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>This feature is only available for customers on the Unified Adobe Experience using AI Assistant. For more information about AI Assistant, see [AI Assistant overview](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 {{step1-to-priorities}}
 

@@ -326,13 +326,15 @@ You must remove their access from the workspace if you want them to have no perm
 
 You cannot remove a user from Inherited permissions. 
 
+### Remove a user's permission from one record 
+
 {{step1-to-planning}}
 
 1. Open the workspace whose records you want to stop sharing, then click a record type card. This opens the record type page.
 1. Do one of the following: 
 
    * From the table view, hover over the name of a record, click the **More** menu ![More menu](assets/more-menu.png), then click **Share**. 
-   * From the table view, select one or several record, then click **Share** on the blue toolbar at the bottom of the list.
+   * From the table view, select one record, then click **Share** on the blue toolbar at the bottom of the list.
 
       You must select records that were created in the same workspace. 
    * From any view, click the name of a record, then click **Share** in the upper-right corner of the record's details page.
@@ -347,3 +349,31 @@ You cannot remove a user from Inherited permissions.
    People no longer have the indicated permissions to the record. However, they they still have permissions to the record type and the workspace, unless you also remove them from those permissions. 
    
    There is no notification for the users that have been removed from accessing the record that they no longer have these permissions.
+
+<!--   
+
+<div class="preview">
+
+### Remove users' record permissions in bulk
+
+{{step1-to-planning}}
+
+1. Open the workspace whose records you want to stop sharing, then click a record type card. This opens the record type page.
+1. From the table view, click to select the records you want to remove permissions for, then click **Share** in the blue bar at the bottom of the view. 
+
+   The **Share** box opens.
+1. Add the name of a user, group, team, company, or job role whose permissions you want to remove, then expand the permissions drop-down menu to the right of their name, and click **Cancel past sharing**. 
+
+   ![Remove record permissions in bulk](assets/remove-record-permissions-in-bulk.png)
+
+   (********************check the ui text above - sent changes to team******************)
+
+1. Click **Save**.
+
+   People no longer have the indicated permissions to the records. However, they they still have permissions to the record type and the workspace, unless you also remove them from those permissions. 
+   
+   There is no notification for the users that have been removed from accessing the records that they no longer have these permissions.
+
+</div>
+
+-->

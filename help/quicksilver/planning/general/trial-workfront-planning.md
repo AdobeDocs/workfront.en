@@ -285,7 +285,7 @@ You can review sample Planning workspaces and their objects, as well as create y
     >
     >Standard license users can create workspaces that will display in the **Workspaces** area.
 
-1. Click **Create with AI** to let the AI Assistant build a workspace for you, based on your specifications. <!--(**********have they changed the button to Generate or is it Create???*********)-->
+1. Click **Create with AI** to let the Planning Designer build a workspace for you, based on your specifications. This functionality is currently in Beta.
 
     For information, see [Get started with the Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
 

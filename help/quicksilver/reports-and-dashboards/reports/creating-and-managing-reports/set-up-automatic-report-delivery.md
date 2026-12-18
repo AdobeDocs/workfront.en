@@ -205,25 +205,10 @@ To delete a scheduled report delivery:​
 
 1. Click **Delete** to confirm.
 
-<!--
-## Video walk-through
+## Schedule a report for delivery in a sandbox environment
 
-View the following video to learn how to schedule a report delivery. This video was recorded in Workfront Classic. However, the content also applies to the new Workfront experience.
+Scheduling reports for delivery in the sandbox environment is identical to scheduling reports in the Production environment. 
 
-[ ![Video walkthrough of report delivery](assets/video-walk-through--350x197.png)](https://workfront-video.wistia.com/medias/45jffmll62)
-
-
-<h2 data-mc-conditions="QuicksilverOrClassic.Draft mode">Additional information</h2>
--->
-
-<!--
-<p data-mc-conditions="QuicksilverOrClassic.Draft mode">See also:</p>
--->
-
-  <!--
-  <li data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/learningpath2/workfront-reporting-20Y0z000000blhLEAQ" target="_blank">Learning Path for reports and dashboards</a> </li>
-  -->
-
-  <!--
-  <p data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/basic-report-creation-program">Basic Report Creation Program for the new Workfront experience</a> </p>
-  -->
+>[!NOTE]
+>
+>You can configure scheduled report deliveries in a sandbox environment and move them to another environment with environment promotion. You cannot send reports for delivery directly from a sandbox environment. For more information, see [Overview of moving objects between Workfront environments (Environment promotion)](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md).

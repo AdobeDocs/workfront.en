@@ -37,7 +37,7 @@ CX Coworker can now import 10,000 or more records from Excel spreadsheets and us
 
 You can use the existing functionality for attaching files in Coworker to preview and import records using the same structured output, so results stay consistent for files of any size.
 
-For information, see [Use CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+For information, see [Use CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 <!--
 
@@ -97,7 +97,7 @@ We have added skills to Coworker and the Workfront MCP server to manage Planning
 
 You can now create, list, view, update, and delete business rules for record types using either Coworker or the Workfront MCP. The new skills also help you generate business-rule formulas that the formula engine accepts, so you get fewer invalid formulas.
 
-For information, see [Workfront skills in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md) or [Use the Adobe Workfront MCP server](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+For information, see [Workfront skills in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md) or [Use the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 <!--
 
@@ -280,7 +280,7 @@ Coworker is replacing the current AI Assistant as a more powerful way to get wor
 >
 >CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is still available to these organizations.
 
-For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+For more information, see [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ## AI Assistant icon removed from the record Details preview box in preparation for the CX Enterprise Coworker launch
 
@@ -299,7 +299,7 @@ In preparation for the launch of the Adobe CX Enterprise Coworker in Workfront, 
 >
 >CX Enterprise Coworker is not currently available to organizations in health care, finance, or some other industries with sensitive data. AI Assistant is still available to these organizations.
 
-For information, see [CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md).
+For information, see [CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 
 ## Improved experience when duplicating records that have connected fields with a One-to-one or One-to-many connection type
 
@@ -483,7 +483,7 @@ We're releasing a new skill, the Workfront Planning Solution Architect, that bri
 
 Beyond initial setup, the skill supports ongoing governance by catching configuration drift before it causes friction, flagging approaching limits before they become blockers, enforcing consistent standards across every workspace regardless of who configures it, and giving anyone on the team accurate answers without waiting on a specialist. Together, this covers the full lifecycle of setting a workspace up correctly and keeping it that way as usage grows.
 
-For information, see [Skills available for direct install](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md).
+For information, see [Skills available for direct install](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md).
 
 ## Drag and drop rows in the table view
 

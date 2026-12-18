@@ -171,7 +171,7 @@ As a [!DNL Workfront] administrator, you can edit hour types for your organizati
 
 1. In the left panel, click **Timesheet & Hours**, then click **Hour Types**.
 
-1. Click an hour type name or select the hour type, then click the **Edit** icon ![Edit icon](assets/edit-icon.png) at the top of the list. 
+1. Click an hour type name or select the hour type, then click **Edit**. 
 1. In the  **Edit Hour Types** dialog box, specify the following information:
 
    <table style="table-layout:auto"> 
@@ -227,11 +227,11 @@ To deactivate an hour type:
 
 1. Select the hour type you want to deactivate. You can select multiple hour types. 
 
-1. Click **More**, then **Deactivate**.
+1. Click **Deactivate**.
 
-   ![Activate and deactivate hour type links](assets/activate-and-deactivate-hour-type-links.png)
+   ![Deactivate hour type](assets/activate-and-deactivate-hour-type-links.png)
 
    The hour type is deactivated and users can no longer find it when logging hours.
 
-1. (Optional) To reactivate an hour type, select it in the **Hour Types** list, then click **More** > **Activate**. 
+1. (Optional) To reactivate an hour type, select it in the **Hour Types** list, then click **Activate**. 
 

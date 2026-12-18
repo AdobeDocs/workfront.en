@@ -62,4 +62,4 @@ Previously, AI Assistant was not able to work directly with projects, tasks, and
 
 Your Workfront administrator can enable or disable AI Assistant for your organization. The AI Assistant is available for instances with Select, Prime, and Ultimate plans.
 
-For more information, see [Use AI Assistant to work with projects, tasks, and issues](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+For more information, see [Use AI Assistant to work with projects, tasks, and issues](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).

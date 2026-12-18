@@ -128,9 +128,24 @@ Consider the following when moving template tasks:
 
    * Milestones.
 
-* You cannot copy or move a template task from a legacy Workfront storage template to an Adobe cloud storage template. The reverse is also true. Your Workfront instance might not have both types of document storage.
+* You can copy or move a template task between templates that use the same storage model. You can also copy or move a template task from a legacy Workfront storage template to an Adobe cloud storage template. You can't copy or move a template task from an Adobe cloud storage template to a legacy Workfront storage template. Your Workfront instance might not have both types of document storage.
 
-   For information, see [Document management overview for projects and related objects](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   For more information, see [Object portability](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* When you copy a template task from a legacy Workfront storage template to an Adobe cloud storage template:
+
+   * Subtasks are included in the copy.
+   * Documents, file folders, proofs, and work approvals aren't copied.
+   * Document attachments on comments aren't copied.
+
+* When you move a template task from a legacy Workfront storage template to an Adobe cloud storage template:
+
+   * Subtasks move with the template task.
+   * Documents, file folders, proofs, and approval workflows stay on the original template.
+   * Work approvals and resolving object links are removed.
+   * Document attachments on comments are removed.
+
+* When you copy or move a template task from a legacy Workfront storage template to an Adobe cloud storage template, Workfront automatically renames the template task and its subtasks if their names don't follow Adobe cloud storage naming rules. For more information, see [Object naming rules](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copy template tasks 
 
@@ -160,9 +175,9 @@ You can copy a single template task or you can copy several template tasks in bu
 
    >[!TIP]
    >
-   >You must pick a template with a similar document storage type. You cannot copy template tasks to a template with a different storage type than the original template. Your Workfront instance might not have both types of document storage.
+   >You can copy template tasks to a template with the same storage model, or from a legacy Workfront storage template to an Adobe cloud storage template. You can't copy template tasks from an Adobe cloud storage template to a legacy Workfront storage template. Your Workfront instance might not have both types of document storage.
    >
-   >For information, see [Document management overview for projects and related objects](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >For more information, see [Object portability](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 
 1. (Conditional) Click **request access** to request access to the destination template, if you don't have access to the selected template.
@@ -206,7 +221,8 @@ You can copy a single template task or you can copy several template tasks in bu
      </tr> 
      <tr> 
       <td role="rowheader">Approval Process</td> 
-      <td>All approval processes are removed from the template task.</td> 
+      <td><p>All approval processes are removed from the template task.</p>
+      <p>When you copy a template task from a legacy Workfront storage template to an Adobe cloud storage template, this option is deselected and unavailable.</p></td> 
      </tr> 
 
      <tr> 
@@ -226,7 +242,8 @@ You can copy a single template task or you can copy several template tasks in bu
       <td role="rowheader">Documents</td> 
       <td> <p>The documents attached to the template task are not transferred to the copied template task. This includes versions, proofs, and linked documents.</p> <p><b>NOTE</b></p>
       
-      <p>This does not include document approvals. Document approvals can never be copied when a template task is copied.</p> </td> 
+      <p>This does not include document approvals. Document approvals can never be copied when a template task is copied.</p>
+      <p>When you copy a template task from a legacy Workfront storage template to an Adobe cloud storage template, this option is deselected and unavailable.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Reminder Notifications</td> 
@@ -287,9 +304,9 @@ You can move a template task either to another template task in the same templat
    >
    >* You can also start typing the Reference Number or enter the ID of the template. This might help you distinguish between templates with identical names.
    >
-   >* You must pick a template with a similar document storage type. You cannot copy template tasks to a template with a different storage type than the original template. Your Workfront instance might not have both types of document storage.
+   >* You can move template tasks to a template with the same storage model, or from a legacy Workfront storage template to an Adobe cloud storage template. You can't move template tasks from an Adobe cloud storage template to a legacy Workfront storage template. Your Workfront instance might not have both types of document storage.
    >
-   >For information, see [Document management overview for projects and related objects](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >For more information, see [Object portability](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 1. (Conditional) Click **request access** to request access to the template, if you don't have access to the destination template.
 1. (Conditional) Continue to move the template task to the selected destination template without requesting access if you have access to add template tasks to one of the template tasks on the destination template.
@@ -335,7 +352,8 @@ You can move a template task either to another template task in the same templat
      </tr> 
      <tr> 
       <td role="rowheader">Approval Process</td> 
-      <td>All approval processes are removed from the template task.</td> 
+      <td><p>All approval processes are removed from the template task.</p>
+      <p>When you move a template task from a legacy Workfront storage template to an Adobe cloud storage template, this option is deselected and unavailable.</p></td> 
      </tr> 
 
      <tr> 
@@ -361,6 +379,8 @@ You can move a template task either to another template task in the same templat
       <li>If you opt to not have the documents moved with the template task, the documents are deleted and placed in the Recycle Bin for 30 days. An administrator can restore them and they will be restored on the moved template task. 
       
       If the template task is deleted after it's moved, the restored documents will be placed in the Documents area of the user page of the administrator who restores them. </li> </ul>
+
+      <p>When you move a template task from a legacy Workfront storage template to an Adobe cloud storage template, this option is deselected and unavailable. The documents stay on the original template.</p>
       
       </td> 
      </tr> 

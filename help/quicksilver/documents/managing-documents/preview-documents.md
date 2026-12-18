@@ -77,6 +77,8 @@ To preview a document:
    * If you have not prepared the document for review, it displays in a new browser tab.
    * If you have prepared the document for review, the proofing viewer opens to display it.
 
+   You can preview .pdf files that haven't been prepared for review in a new browser tab. Your browser's PDF settings may download the file instead.
+
    The following file formats are unable to display in the preview window:
 
    * .mp4
@@ -85,13 +87,15 @@ To preview a document:
    * .png
    * .tiff
    * .plain
-   * .pdf
+   <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## Preview a document in the new Documents area
 
 If your organization uses Adobe cloud storage, you will see the new Documents area when you access documents in Workfront. For more information about Adobe cloud storage, see [Adobe cloud storage overview](/help/quicksilver/review-and-approve-work/esm-overview.md).
 
-Some file formats cannot be previewed.
+<!--Some file formats cannot be previewed. -- this Hub request asked for this to be removed: 29778450 -- asked for this to be replaced by the statement below-->
+
+Some file formats cannot be displayed in the preview window in the new Documents area. These limitations are separate from opening a document in a browser tab using Preview.
 
 +++Expand to view unsupported file formats for previewing documents.
 

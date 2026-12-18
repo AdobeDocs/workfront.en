@@ -42,7 +42,7 @@ You can schedule reports to be automatically delivered to users on a defined sch
 For information about setting up a report for delivery, see the article [Schedule an automatic report delivery](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md).
 
 You cannot schedule reports for delivery, nor deliver them manually in the Preview Sandbox environment. For more information about the Preview Sandbox, see the article [The Adobe Workfront Preview Sandbox Environment](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md).  
-For more information about delivering reports in the Preview Sandbox environment, see the article [Send a report in the Preview Sandbox environment](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md).
+
 
 ## Report delivery limits
 
@@ -54,7 +54,7 @@ Consider the following when scheduling reports for delivery:
 
 * You can schedule up to 10 repeating report deliveries for any given report.
 * You can schedule a report to be delivered only if you are the creator of the report. If you need to send a report that you did not create, you can send it on a manual basis.
-* <span class="preview">In Preview, every scheduled report delivery must have a defined end date. If a delivery was previously set to Never, Workfront automatically sets the end date to 13 months from the next date the report is sent.</span>
+* Every scheduled report delivery must have a defined end date. If a delivery was previously set to Never, Workfront automatically sets the end date to 13 months from the next date the report is sent.
 
 ## Export limits
 

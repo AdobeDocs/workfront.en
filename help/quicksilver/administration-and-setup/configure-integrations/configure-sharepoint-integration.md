@@ -138,6 +138,25 @@ To send a document to SharePoint:
 
 1. Click **Save**.
 
+## Add a new SharePoint Integration
+
+1. Click the **[!UICONTROL Main Menu]** icon  ![Main Menu](/help/_includes/assets/main-menu-icon-left-nav.png) in the upper-left corner of Workfront, then click **[!UICONTROL Setup]** ![Setup icon](/help/_includes/assets/gear-icon-setup.png).
+1. Select **[!UICONTROL Documents]** in the left navigation, then select **[!UICONTROL [!DNL SharePoint] Integration]**.
+1. Click **Add SharePoint integration**. 
+
+  The SharePoint Integration box opens. 
+
+1. Update the following fields: 
+
+  * **Name**: Give a name to your SharePoint integration.
+  * **SharePoint Host Instance**: Add a SharePoint Host Instance without protocol. For example, `mycompany.sharepoint.com`.
+  * **Azure Access Domain**: The `*.onmicrosoft.com` domain that was created when you signed up for your Office 365 site.
+  * Site Collections Authentication: Site collection used for authentication which all users have manage permissions. For example, `/sites/attaskAuthenticate`.
+  * **SharePoint Client ID**: SharePoint Client ID received when registering Workfront with SharePoint.
+  * **SharePoint Client Secret**: SharePoint Client Secret received when registering Workfront with SharePoint.
+
+1. Click **Confirm**.
+
 ## View and manage the SharePoint integration
 
 To view and manage your organization's [!DNL SharePoint] integrations:
@@ -148,7 +167,7 @@ To view and manage your organization's [!DNL SharePoint] integrations:
    A list of your organization's [!DNL SharePoint] integrations appears.
 
 1. (Optional) To edit a [!DNL SharePoint] integration, select the checkbox next to it, then click **[!UICONTROL Edit]** in the blue bar at the bottom of the screen.
-1. (Optional) To disable a [!DNL SharePoint] integration, select the checkbox next to it, then click **[!UICONTROL Disable]** in the blue bar at the bottom of the screen.
+1. (Optional) To disable a [!DNL SharePoint] integration, select the checkbox next to it, then click **[!UICONTROL Deactivate]** in the blue bar at the bottom of the screen.
 
 ## Security, access, and authorization information for the [!DNL SharePoint] integration
 

@@ -39,7 +39,7 @@ The new Project Health feature utilizes the power of AI Assistant to instantly g
 
 AI Assistant can generate a Project Health assessment for a project, a program, and multiple projects.
 
-For more, see [Project Health overview](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md).
+For more, see [Project Health overview](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md).
 
 This feature is currently in beta.
 

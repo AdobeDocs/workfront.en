@@ -135,7 +135,7 @@ For information about creating and using filters in the Workload Balancer, see [
 
 * You can assign work to a Work Agent in all of the same ways you assign work to a user. The Work Agent must exist in Workfront before it can be assigned to tasks.
 
-  For information about creating Work Agents, see [Configure a Work Agent](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) in the article [Configure AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+  For information about creating Work Agents, see [Configure a Work Agent](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) in the article [Configure AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ### Best practices for setting up tasks and issues {#best-practices-for-setting-up-tasks-and-issues}
 

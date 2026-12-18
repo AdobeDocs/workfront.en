@@ -77,12 +77,9 @@ You can manually generate system-level or group-level timesheets from the Timesh
 
    If you are generating timesheets used by a specific group, click **Groups**, then click the group's name.
 
-1. Click **Timesheet Profiles**.
-1. Click the **More** icon ![More icon](assets/more-icon.png), then **Generate Timesheets**.
+1. Click **Timesheet Profiles**, then **Generate Timesheets**.
 
-1. At the top of the timesheet profile list, click the **More** icon ![More icon](assets/more-icon.png) for system-level timesheet profiles, or **More**, for group timesheet profiles, then click **Generate timesheets**. 
-
-   New timesheets are created for up to two periods of time for users associated with timesheet profiles.
+    New timesheets are created for up to two periods of time for users associated with timesheet profiles.
 
 ## Manually generate system-level timesheets from the Diagnostics area
 

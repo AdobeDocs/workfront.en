@@ -107,7 +107,24 @@ Workfront objects include portfolios, programs, projects, templates, tasks, and 
 
 ### Move, copy, and convert objects
 
-In most scenarios, you can move, copy, and convert Workfront objects between like storage models. For example, you can move a task from one Adobe cloud storage project to another Adobe cloud storage project.
+You can move, copy, and convert objects between Adobe cloud storage and legacy Workfront storage, with some limitations.
+
+### Move and copy objects
+
+The following table shows where you can move or copy Workfront objects, based on their storage model:
+
+| From | To | Tasks, subtasks, issues, and template tasks | Projects and programs |
+|---|---|---|---|
+| Legacy Workfront storage | Legacy Workfront storage | Yes | Yes |
+| Adobe cloud storage | Adobe cloud storage | Yes | Yes |
+| Legacy Workfront storage | Adobe cloud storage | Yes | No |
+| Adobe cloud storage | Legacy Workfront storage | No | No |
+
+>[!NOTE]
+>
+>When you move or copy a legacy Workfront storage object to Adobe cloud storage, its documents, file folders, proofs, and approval workflows stay on the original project or template. For more information, see [Object portability](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+### Convert objects
 
 In three specific cases, you can convert a legacy Workfront storage object to Adobe cloud storage:
 
@@ -117,7 +134,8 @@ In three specific cases, you can convert a legacy Workfront storage object to Ad
 
 Documents and document folders don't move from legacy Workfront storage to Adobe cloud storage during any of these conversions.
 
-For more information, see [Object portability](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability) in [Move to Workfront on Adobe cloud storage](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+For more information, see [Convert legacy objects to Adobe cloud storage](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
+
 
 ## Enable Adobe cloud storage
 

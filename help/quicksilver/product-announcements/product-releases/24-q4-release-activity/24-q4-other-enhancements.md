@@ -39,7 +39,7 @@ Previously users could open AI Assistant and type in a prompt to create a summar
 
 Your Workfront administrator can enable or disable AI Assistant for your organization. The AI Assistant is available for instances with Select, Prime, and Ultimate plans.
 
-For more information, see [Summarize using AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md).
+For more information, see [Summarize using AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md).
 
 ## Adobe AI Assistant available in Workfront
 
@@ -55,4 +55,4 @@ To make it easier for you to accomplish your work, we've added Adobe's AI Assist
 
 Your Workfront administrator can enable or disable AI Assistant for your organization. The AI Assistant is available for instances with Select, Prime, and Ultimate plans. 
 
-For more information on AI Assistant in Workfront, see [AI Assistant: article index](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md).
+For more information on AI Assistant in Workfront, see [AI Assistant: article index](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md).

@@ -191,7 +191,8 @@ To locate Workfront Planning:
 
 * [Get started with the Adobe Workfront Planning and Adobe GenStudio for Performance Marketing integration](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md): You can manage records from GenStudio for Performance Marketing in the GenStudio workspace in Workfront Planning. You must purchase a GenStudio for Performance Marketing license. 
 
-* [Canvas Dashboards overview](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md): You can view Workfront Planning information in a report in Workfront using the Workfront Canvas Dashboard. You must purchase a Workfront Workflow license to have access to the Canvas Dashboard. 
+* [Canvas Dashboards overview](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md) (Beta): You can view Workfront Planning information in a report in Workfront using the Workfront Canvas Dashboard. You must purchase a Workfront Workflow license to have access to the Canvas Dashboard. 
+* [Ideation space for Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md) (Beta): Adobe's AI-powered strategic ideation capability, built directly into Workfront Planning. It gives marketing teams a structured, data-informed starting point for campaign strategy, replacing manual research and guesswork with AI-generated briefs grounded in an organization's real performance history.
 
 
 <!--

@@ -139,9 +139,20 @@ Consider the following when moving a task:
 
    * Milestones
 
-* When your organization uses both legacy Workfront and Adobe cloud storage, you can't move tasks between projects that use different storage types. 
+* When your organization uses both legacy Workfront storage and Adobe cloud storage, you can move tasks between projects that use the same storage model. You can also move tasks from a legacy Workfront storage project to an Adobe cloud storage project. You can't move tasks from an Adobe cloud storage project to a legacy Workfront storage project.
 
-   For information, see [Document management overview for projects and related objects](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   For more information, see [Object portability](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* When you move a task from a legacy Workfront storage project to an Adobe cloud storage project:
+
+   * Subtasks and issues move with the task.
+   * Documents, file folders, proofs, and approval workflows stay on the original project.
+   * Work approvals and resolving object links are removed.
+   * Document attachments on comments are removed.
+
+   Workfront automatically renames the task and its subtasks if their names don't follow Adobe cloud storage naming rules. 
+   
+   For more information, see [Object naming rules](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [What's different on Adobe cloud storage](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Move tasks in a list
 
@@ -242,7 +253,8 @@ In addition to moving tasks from a list of tasks, you can move a task at the tas
      </tr> 
      <tr> 
       <td role="rowheader">Approval Process</td> 
-      <td>All approval processes are removed from the task.</td> 
+      <td><p>All approval processes are removed from the task.</p>
+      <p>When you move a task from a legacy Workfront storage project to an Adobe cloud storage project, this option is deselected and unavailable.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Progress</td> 
@@ -262,6 +274,8 @@ In addition to moving tasks from a list of tasks, you can move a task at the tas
       <p>Note: If you opt to not have the documents moved with the task, the documents will be deleted and placed in the Recycle Bin for 30 days. An administrator can restore them and they will be restored on the moved task. </p>
     
     <p>If the task is deleted after it's moved, the restored documents will be placed in the Documents area of the user page of the administrator who restores them.</p>
+
+    <p>When you move a task from a legacy Workfront storage project to an Adobe cloud storage project, this option is deselected and unavailable. The documents stay on the original project.</p>
       
       </td> 
      </tr> 

@@ -87,7 +87,7 @@ To create a predecessor task for a project task:
 
 1. In the left panel, click **Predecessors**.
 
-1. In the **Predecessors** section, click **Add Predecessor**. The **Add Predecessor** dialog box opens. 
+1. In the **Predecessors** section, click **Add predecessor**. The **Add Predecessor** dialog box opens. 
 
 1. (Optional) To add a cross-project predecessor, replace the name of the project in the **Parent Project** field with another project.
 
