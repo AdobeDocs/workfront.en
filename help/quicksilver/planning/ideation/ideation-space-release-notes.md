@@ -24,6 +24,21 @@ This article describes the features that are releasing for Ideation space for Wo
 
 For Adobe Workfront Planning releases, see [Adobe Workfront Planning release activity: article index](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
 
+<!--
+
+## Brief on canvas 
+
+>[!NOTE]
+>
+>Preview and Production environments for Ideation space beta customers: January 7, 2027
+>
+
+An Ideation space brief now displays as a first-class artifact on the canvas with a persistent panel in the lower-left corner.  
+
+For information, see [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).  
+
+-->
+
 ## Redesigned Ideation space home page
 
 >[!NOTE]

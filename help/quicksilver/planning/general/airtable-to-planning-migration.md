@@ -20,6 +20,9 @@ role_v2:
 
 # Migrate from Airtable to Workfront Planning with CX Enterprise Coworker
 
+<!-- add to TOC and miniTOC-->
+<!--below - from Claude, not edited yet, as of D ec 18, 2026-->
+
 ## Overview
 
 You can move an Airtable base into Adobe Workfront Planning by using the Airtable Migration plugin for Adobe CX Enterprise Coworker. Coworker reads your base, proposes how its structure maps to Planning, builds a matching workspace, and loads your data into it. You review the plan and approve each change before it is made.

@@ -299,7 +299,8 @@ For information, see [Adobe cloud storage overview](/help/quicksilver/review-and
 
 ### Primary Folder
 
-Records creation, renaming, moving, deletion, and sharing changes.
+Records creation, renaming, moving, deletion, and sharing changes to the main document folder associated with a task, issue project that stores Adobe cloud storage documents.
+
 
 <!--
 
