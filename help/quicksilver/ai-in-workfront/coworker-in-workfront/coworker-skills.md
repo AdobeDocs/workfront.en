@@ -27,7 +27,8 @@ The following are general capabilities of Coworker in Workfront. To have Coworke
 * **Summarize work.** Summarize projects, tasks, and issues, including "the last week on this project."
 * **Create and manage work.** Create, update, and delete projects, tasks, and assignments, including projects built from templates.
 * **Manage approvals.** Add or remove participants and stages, set deadlines, send reminders, and create or apply approval templates.
-<!-- Pushed to the Jan 7 release. Uncomment at release.
+<!--
+Pushed to the Jan 7 release. Uncomment at release.
 * **Make approval decisions.** Approve or reject approvals on your behalf.
 * **Manage grouped approvals.** Create and update grouped approvals.
 -->
