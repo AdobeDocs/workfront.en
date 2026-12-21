@@ -1,7 +1,7 @@
 ---
-title: Workfront skills in CX Enterprise Coworker 
+title: Workfront skills and capabilities in CX Enterprise Coworker 
 content-type: reference
-description: Learn about the skills available for Coworker in Adobe Workfront.
+description: Learn about the skills and capabilities available for Coworker in Adobe Workfront.
 author: Becky
 feature: Get Started with Workfront
 product_v2:
@@ -11,21 +11,49 @@ feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
 ---
-# Workfront skills in CX Enterprise Coworker 
+# Workfront skills and capabilities in CX Enterprise Coworker 
 
 >[!IMPORTANT]
 >
 >AI Assistant will not be available after April 15, 2027.
 
-This article lists skills that are currently available to CX Enterprise Coworker in Workfront.
+This article lists the capabilities and skills that are currently available to CX Enterprise Coworker in Workfront.
 
-The abilities covered by these skills is available in Coworker through the conversational interface, and you do not need to call these skills directly. However, if you do want to call the skills directly, you can do so in the Coworker panel by entering a slash `/` and typing the name of the skill.
+## Capabilities
+
+The following are general capabilities of Coworker in Workfront. To have Coworker propose a step-by-step plan and pause for your approval before it acts, turn on Plan mode in the chat input box.
+
+* **Find and report on work.** Search and list projects, tasks, issues, users, and portfolios in plain language.
+* **Summarize work.** Summarize projects, tasks, and issues, including "the last week on this project."
+* **Create and manage work.** Create, update, and delete projects, tasks, and assignments, including projects built from templates.
+* **Manage approvals.** Add or remove participants and stages, set deadlines, send reminders, and create or apply approval templates.
+<!--
+Pushed to the Jan 7 release. Uncomment at release.
+* **Make approval decisions.** Approve or reject approvals on your behalf.
+* **Manage grouped approvals.** Create and update grouped approvals.
+-->
+* **Work with Workfront Planning.** Query and manage records, record types, and views, including with Planning Designer.
+* **Use Ideation space (beta).** Brainstorm ideas, build campaign briefs, and run research.
+* **Answer product questions.** Retrieve instructions and reference information from Workfront documentation.
+* **Work across Adobe.** Reach other Adobe products from the right panel, or jump to the full Coworker interface.
+* **Respect permissions.** Limit actions to what you're already allowed to do in Workfront, with read-only access by default.
+
+## Skills
+
+The abilities covered by these skills are available in Coworker through the conversational interface, and you do not need to call these skills directly. However, if you do want to call the skills directly, you can do so in the Coworker panel by entering a slash `/` and typing the name of the skill.
 
 For example prompts, see the prompts in the article [Use the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md).
 
-## Workfront Planning skills
+* [Workfront Planning skills](#workfront-planning-skills)
+* [Workfront skills](#workfront-skills)
 
-### Workfront Planning Solution Architect
+### Workfront Planning skills
+
+* [Workfront Planning Solution Architect](#workfront-planning-solution-architect)
+* [Manage Workfront Planning](#manage-workfront-planning)
+* [Ideation space (beta) skills](#ideation-space-beta-skills)
+
+#### Workfront Planning Solution Architect
 
 Name: `wf-planning-solution-architect`
 
@@ -41,7 +69,7 @@ This skill can answer questions related to Workfront Planning, including but not
 * Integrations
 * Product limits by pricing tier
 
-### Manage Workfront Planning
+#### Manage Workfront Planning
 
 Name: `manage-workfront-planning`
 
@@ -55,7 +83,7 @@ This skill queries and manages Workfront Planning objects such as:
 * Records
 * Business rules
 
-### Ideation space (beta) skills
+#### Ideation space (beta) skills
 
 >[!NOTE]
 >
@@ -77,9 +105,12 @@ Coworker has a variety of skills to work with Workfront Planning Ideation space.
 * Starter prompts — Get suggested prompts to kick off or expand your ideation.
 * Open canvas — Launch or jump into an Ideation Space canvas (used when starting from a regular chat outside the app).
 
-## Workfront skills
+### Workfront skills
 
-### Manage Workfront Objects
+* [Manage Workfront Objects](#manage-workfront-objects)
+* [Query Workfront Data](#query-workfront-data)
+
+#### Manage Workfront Objects
 
 Name: `manage-workfront-objects`
 
@@ -90,7 +121,7 @@ This skill creates and updates Workfront projects, tasks, issues, portfolios, an
 * Setting planned dates
 * Assigning a task
 
-### Query Workfront Data
+#### Query Workfront Data
 
 Name: `query-workfront-data`
 
@@ -101,5 +132,6 @@ This skill finds, lists, and reports on Workfront objects. The following are som
 * Issues
 * Users
 * Portfolios
+
 
 

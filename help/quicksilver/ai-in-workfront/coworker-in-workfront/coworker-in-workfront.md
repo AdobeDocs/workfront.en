@@ -17,4 +17,4 @@ This section contains the following articles:
 
 * [Overview of CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
 * [Use CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)
-* [Workfront skills in CX Enterprise Coworker ](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)
+* [Workfront skills and capabilities in CX Enterprise Coworker ](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)
