@@ -29,7 +29,7 @@ For more information on Coworker and its capabilities, see [Adobe CX Enterprise 
 
 For information on using Coworker in Workfront, see [Use CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
-For skills available in Coworker in Workfront, see [Workfront skills in CX Enterprise Coworker ](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
+For skills and capabilities available in Coworker in Workfront, see [Workfront skills and capabilities in CX Enterprise Coworker ](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 For example prompts for Coworker in Workfront, see the prompts in the article [Use the Adobe Workfront MCP server](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md).
 
