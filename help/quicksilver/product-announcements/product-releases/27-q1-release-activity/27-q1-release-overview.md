@@ -217,6 +217,15 @@ The enhancements on this page are available in the Preview environment. This pag
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md#ask-coworker-from-the-top-of-home">Ask Coworker from the top of Home</a></p>
+                <p>Home now includes a Coworker prompt box at the top of the page that opens Coworker in the side panel.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md#new-add-collaborator-page-for-ai-collaborators">New Add Collaborator page for AI Collaborators</a></p>
                 <p>When you add an AI Collaborator, the new Add Collaborator page organizes custom, Adobe Native, and ready-to-use collaborators, and adds a Triggers area.</p>
             </td>
@@ -723,10 +732,6 @@ The Desktop Proofing Viewer has been updated to version 2.3.0. This update inclu
 For information on downloading and updating the Desktop Proofing Viewer, see [Update the Desktop Proofing Viewer](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Announcements
-
-<!--
-becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
--->
 
 ### AI Assistant will not be available after April 15, 2027
 

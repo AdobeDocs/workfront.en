@@ -33,6 +33,9 @@ role_v2:
 >
 >Content in this article was replaced with content from the Get started with new Home article. New Home will now be referred to as Home. 
 
+
+<div class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
+
 The new Home experience in Adobe Workfront aims to improve the current Home experience while providing a more flexible way for you to focus on the right work.
 
 The new Home is a powerful new feature for managing your work. You can customize this flexible space to highlight the work that is most important to you and streamline your task, issue, request, and approval management.
@@ -40,6 +43,19 @@ The new Home is a powerful new feature for managing your work. You can customize
 ## Customize the new Home
 
 The new Home is designed to be highly customizable, allowing you to select the widgets that track your most important work, filter the scope of that work based on when it's due, and even add a splash of color.
+
+
+<div class="preview">
+
+### Coworker prompt box {#coworker-prompt-box}
+
+At the top of Home, below the greeting, a prompt box lets you start a conversation with CX Enterprise Coworker without leaving Home. Type a question, an idea, or a task into the box, or click one of the suggested prompts, and Coworker opens in the side panel to respond to your prompt. 
+
+If this box is not visible, Coworker is not enabled for your organization.
+
+For more information, see [Use CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
+
+</div>
 
 ### Widgets
 

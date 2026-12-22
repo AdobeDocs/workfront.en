@@ -17,6 +17,8 @@ feature_v2:
 >
 >AI Assistant will not be available after April 15, 2027.
 
+<div class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
+
 CX Enterprise Coworker Chat is a conversational interface for getting work done, and is now integrated with Workfront. You describe a goal in plain language, and Coworker plans the work, executes it in Workfront or across your Adobe and connected systems, validates the results, and brings the finished work back to you for approval.​
 
 Everything your team relies on in AI Assistant today continues to work, but now has more powerful, end-to-end capabilities, available both in a new full-screen experience and in the Workfront right panel.
@@ -26,6 +28,8 @@ Coworker respects your organization's existing Workfront-level access controls. 
 Coworker is part of the Adobe ecosystem, and is not just limited to Workfront. 
 
 For more information on Coworker and its capabilities, see [Adobe CX Enterprise Coworker Chat overview](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview).
+
+<div class="preview">You can start Coworker from the Coworker icon at the top of any Workfront page, or from the prompt box at the top of your Home page.</div>
 
 For information on using Coworker in Workfront, see [Use CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
