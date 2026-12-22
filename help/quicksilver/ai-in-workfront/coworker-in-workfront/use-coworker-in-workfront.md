@@ -13,6 +13,8 @@ feature_v2:
 ---
 # Use CX Enterprise Coworker in Workfront
 
+<div class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers.</div>
+
 You can access CX Enterprise Coworker inside of Workfront.
 
 When using Coworker in Workfront, it can work with information and objects that:
@@ -58,8 +60,12 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 ## Use Coworker in Workfront
 
-1. At the top of any Workfront page, click the Coworker icon ![Coworker icon](assets/coworker-icon.png).
-1. Type your question or prompt into the panel at the right of the screen.
+1. Do one of the following:
+
+   * At the top of any Workfront page, click the Coworker icon ![Coworker icon](assets/coworker-icon.png).
+   * <span class="preview">On your Home page, type a question or prompt into the **Ask Coworker** box at the top of the page, or click a suggested prompt. For more information, see [Ask Coworker from Home](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box).</span>
+
+1. (Conditional) If you clicked the Coworker icon, type your question or prompt into the panel at the right of the screen.
 
 1. If Coworker does not provide the answer you need, refine your prompt and try again.
 
