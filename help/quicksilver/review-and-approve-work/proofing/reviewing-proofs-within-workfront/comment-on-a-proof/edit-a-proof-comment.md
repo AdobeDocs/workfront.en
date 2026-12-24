@@ -83,4 +83,4 @@ To edit proof comments:
 
    >[!NOTE]
    >
-   >The label "Edited" appears on the comment. When a reviewer mouses over this, your name and the date and time of the changes appear. If you edit the comment more than once, this information appears only for the most recent change. This label also appears above the comment when you select the document in the Documents area and view the **Updates** tab in the Summary.
+   >The label "Edited" appears on the comment. When a reviewer mouses over this, your name and the date and time of the changes appear. If you edit the comment more than once, this information appears only for the most recent change.

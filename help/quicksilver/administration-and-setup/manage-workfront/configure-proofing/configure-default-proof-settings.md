@@ -112,8 +112,8 @@ You must have the following access to perform the steps in this article:
       <td role="rowheader" colspan="2"><b>Email notifications</b></td> 
      </tr> 
      <tr> 
-      <td role="rowheader">Notify recipients when they are added to a proof</td> 
-      <td>Recipients are notified via email when they are added to a proof.</td> 
+      <td role="rowheader">Disable proof email notifications</td> 
+      <td>Turns off proof email notifications by default for newly created proofs.</td> 
      </tr> 
     </tbody> 
    </table>

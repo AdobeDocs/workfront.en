@@ -54,7 +54,7 @@ You can view the ROI value for a project in the following areas in Workfront:
 
   >[!NOTE]
   >
-  >The total of all project ROI values is the ROI of the portfolio.
+  >The portfolio ROI is calculated as `(Total Benefit - Total Budgeted Cost) / Total Cost * 100`.
 
   For information about the Portfolio Optimizer, see the article [Portfolio Optimizer overview](../../../manage-work/portfolios/portfolio-optimizer/portfolio-optimizer-overview.md).   
 

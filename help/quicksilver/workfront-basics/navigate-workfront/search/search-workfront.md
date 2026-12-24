@@ -130,7 +130,7 @@ For example, searching for "Marketing Demo" (without quotation marks) finds obje
 * Demo Marketing
 * January Market Analysis Demo
 
-It also finds objects that might have "Marketing" in the name and "Demo" in the description.
+All search terms must match within a searched field (for example, both in the name), rather than one term in the name and another in the description.
 
 However, you can do the following in the [!UICONTROL Search] box to adjust the search results that appear:
 
@@ -145,7 +145,7 @@ However, you can do the following in the [!UICONTROL Search] box to adjust the s
      <li> Marketing Demo</li> 
      <li> January Marketing Demo</li> 
      <li>Marketing Demo Plan</li> 
-    </ul> <p>However, this search would not find an object with the name "Demo Marketing."</p> </td> 
+    </ul> <p>Note: Basic Search does not strictly enforce word order for quoted queries and may also return reversed-order matches such as "Demo Marketing."</p> </td> 
   </tr> 
   <tr> 
    <td>Include OR</td> 
@@ -155,7 +155,7 @@ However, you can do the following in the [!UICONTROL Search] box to adjust the s
      <li>January Market Analysis Demo</li> 
      <li>Demo</li> 
      <li>Market Analysis</li> 
-    </ul> <p>Note:  "OR" must be in all caps. Otherwise, it is interpreted as another word in the phrase you are searching for.</p> </td> 
+    </ul> <p>Note:  "OR" must be in all caps to act as a boolean operator. Lowercase "or" is ignored as a stopword.</p> </td> 
   </tr> 
   <tr> 
    <td>Include AND</td> 

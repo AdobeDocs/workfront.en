@@ -208,7 +208,7 @@ To see who is subscribing to an item:
 
 1. Navigate to an item for which you want to see the subscribers.
 
-   If there are any subscribers to the item, the number of subscribers displays next to the bell. You can hover over the number to display a list of users who subscribe to the item. The first 25 subscribers display in alphabetical order.
+   If there are any subscribers to the item, the number of subscribers displays next to Subscribe/Unsubscribe. Click the number to open the Subscribe dialog and view or manage the users who subscribe to the item.
 
    ![View subscribers](assets/bell-hover-for-list-qs-350x90.png)
 

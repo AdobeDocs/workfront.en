@@ -107,10 +107,6 @@ This field has a character limit of 255.
    <td><strong>Workdays until due date (optional)</strong></td>
    <td>Choose how many workdays the stage takes to complete after it opens. The first stage of each path also supports an absolute due date. Each subsequent stage in the path supports a relative due date only.</td>
    </tr>
-   <tr>
-   <td><strong>Add Custom Message (optional)</strong></td>
-   <td>Type a message in the <strong>Add Custom Message</strong> text box. When the template is applied to a document, the message appears in the approval email notification and in the Approvals tab in Workfront.<p>When you add a second stage, <strong>Show this message on all stages</strong> is selected by default. Leave it selected to use the same message in every stage. To use a different message for each stage, clear <strong>Show this message on all stages</strong>, then type the stage-specific message in each stage's <strong>Add Custom Message</strong> text box.</p></td>
-   </tr>
    </table>
 
     ![add a stage](assets/add-stage.png)
@@ -132,7 +128,7 @@ screen for preview
 ![add parallel paths](assets/add-path-v2.png)
 -->
 
-1. (Optional) To rename a path, hover the path label, click the pencil icon, then type a new name. To remove a path, hover the path label and click the trash icon. **Path 1** can't be removed, and other paths can be removed only if no stage within the path is locked or completed.
+1. (Optional) To rename a path, hover the path label, click the pencil icon, then type a new name. To remove a path, hover the path label and click the trash icon. Any path can be removed as long as more than one path exists and no stage within the path is locked or completed.
 
 1. (Optional) To clear all paths and stages and start over, click **Reset** in the upper-right corner.
 

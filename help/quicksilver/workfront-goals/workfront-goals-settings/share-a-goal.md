@@ -206,7 +206,7 @@ Old:
 
 1. Click **Share**.
 
-   The goal is shared with the users you specified. A "System-wide" label or the name of the users who have Manage permissions to the goal display in the Access to Manage field in the Goal Details panel.
+   The goal is shared with the users you specified. You can view or update shared users and system-wide access in the **Share** dialog.
 
 ## Goal permission options
 

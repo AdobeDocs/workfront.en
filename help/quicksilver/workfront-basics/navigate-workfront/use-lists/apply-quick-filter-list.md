@@ -58,9 +58,9 @@ You can use temporary quick filters in all lists, except the following:
 Consider the following when applying quick filters to a list:
 
 * You can use keywords to filter for any field that displays in the view of the list. This includes custom fields, or complex fields like [!UICONTROL Predecessors], [!UICONTROL Assignments], [!UICONTROL Assignment] and [!UICONTROL Status], [!UICONTROL Approver] and [!UICONTROL Status], etc.
-* If your list has collapsed groupings, they are automatically expanded when you use quick filters. When you remove the quick filter, groupings are collapsed again.
+* If your list has collapsed groupings, they remain collapsed when you apply a quick filter and must be expanded manually to view matching items inside them.
 * Groupings retain the aggregated information of the original list regardless of the quick filters applied or any changes made to the objects on the list.
-* Quick filters are temporary. Changing the grouping, view, filter, or sort of the list removes the quick filter criteria.
+* Quick filters are temporary. Changing the view, filter, or sort of the list removes the quick filter criteria (changing the grouping preserves the active quick filter).
 * You cannot save a quick filter. If you want to save a filter to use it again, consider building a permanent filter for the list.
 * If you have more than one grouping in the list and the quick filter finds items in just one grouping, only that grouping displays with the found items. All other groupings are hidden.
 * In a task or subtask list, the task hierarchy is removed when the results of the quick filter display.

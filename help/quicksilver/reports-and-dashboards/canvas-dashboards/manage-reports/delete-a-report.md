@@ -98,7 +98,7 @@ For more information, see [Create a Canvas dashboard](/help/quicksilver/reports-
 
 1. On the dashboard details page, click the **More** ![More icon](assets/more-icon.png) icon in the upper-right corner of the report widget you want to delete.
 
-1. Select **Remove**. 
+1. Select **Delete** (for reports created in the Canvas Dashboard) or **Remove** (for existing classic reports added to the Canvas Dashboard).
    ![Remove report](assets/delete-a-report.png)
 
 1. In the **Delete report** dialog box, click **Delete**.

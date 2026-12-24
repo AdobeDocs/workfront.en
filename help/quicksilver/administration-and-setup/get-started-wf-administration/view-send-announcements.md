@@ -96,7 +96,7 @@ You can easily forward messages that you receive from Workfront to users in your
 
 1. In the **Send to** box, begin typing the name of a user, group, team, or company who you want to receive the announcement message, then click the name when it appears in the drop-down list. Repeat this process to add multiple users, groups, teams, or companies.
 
-   By default, when sending a new announcement message, **Everyone** is pre-populated in this field. If you do not want all users in your system to receive the announcement message, remove **Everyone** from the list.
+   By default, the **Send to** field is empty and the **Send to Everyone** checkbox is unchecked. Select **Send to Everyone** to send the announcement to all users, or search for and select specific users, groups, teams, or companies.
 
 1. Specify the following additional information:
 
@@ -107,7 +107,7 @@ You can easily forward messages that you receive from Workfront to users in your
 
    {style="table-layout:auto"}
 
-1. (Optional) Click **Save As Draft** to save the message (including the recipient list, subject, and attachments) as a draft.  
+1. (Optional) Click **Save As Draft** to save the message (including the recipient list and subject) as a draft. Attachments cannot be saved to drafts.  
 
 1. (Optional) To view a draft, in the **Announcements** area, click **Drafts**.
 

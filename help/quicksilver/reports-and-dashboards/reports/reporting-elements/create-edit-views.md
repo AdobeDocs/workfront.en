@@ -122,7 +122,7 @@ You can create a new standard view, or you can customize an existing standard vi
          </ul></td> 
           </tr> 
          <tr>
-           <td role="rowheader"><strong>String and boolean fields</strong></td> 
+           <td role="rowheader"><strong>Boolean fields</strong></td> 
            <td><ul><li>Count</li></ul>
            <p>Note: Workfront does not generally recommend summarizing a boolean field by count because the value will always be true/false.</p></td> 
           </tr> 

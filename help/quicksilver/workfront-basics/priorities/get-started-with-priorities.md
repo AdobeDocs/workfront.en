@@ -138,7 +138,7 @@ For more information, see [Prioritize important work items](/help/quicksilver/wo
 
 ### Use the Calendar view
 
-The Calendar view will provide a visual representation of your tasks and issues. You will be able to choose between a day, week, or month view. You will also be able to filter items in a similar way to the worklist.
+The Calendar view provides a monthly visual representation of your tasks and issues. You can filter items in a similar way to the worklist.
 
 ## Work on tasks and issues
 
@@ -196,7 +196,7 @@ For more information, see [Add and manage quick links in Priorities](/help/quick
 
 ### View documents
 
-The Documents tab allows you to view all files related to a work item. You will be able to filter documents by name, file type, or person, and sort by name and upload date.
+The Documents tab allows you to view all files related to a work item. You can search documents by name, filter by file type or who added them (Added by), and sort by Date Added or File type.
 
 You will also be able to open the document or proof.
 

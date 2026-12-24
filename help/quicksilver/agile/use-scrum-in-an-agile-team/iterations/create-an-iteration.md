@@ -97,7 +97,7 @@ You can add an iteration in the list to quickly create an iteration, and add tas
      </tr> 
      <tr> 
       <td role="rowheader"><strong>[!UICONTROL Capacity]</strong></td> 
-      <td> Specify the capacity for the iteration. This is the number of points or hours your team is able to accomplish in the iteration. The number you enter must be equal to or greater than the number of points or hours from the sum of all the stories in the iteration.<br>[!DNL Workfront] pre-populates this field with 50 capacity by default. </td> 
+      <td> Specify the capacity for the iteration. This is the number of points or hours your team is able to accomplish in the iteration. [!DNL Workfront] pre-populates this field with 50 capacity by default. </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>[!UICONTROL Focus]</strong></td> 
@@ -145,7 +145,7 @@ Use the [!UICONTROL Plan Iteration] feature to create an iteration using tasks o
      </tr> 
      <tr> 
       <td role="rowheader"><strong>[!UICONTROL Focus]</strong></td> 
-      <td>Specify the focus percentage of the team. If all members of the team will be focused completely on this iteration, the focus would be 100%.<br>[!DNL Workfront] pre-populates this field with the average value from your team's past iterations. If this is your team's first iteration, this field value is 0 by default.</td> 
+      <td>Specify the focus percentage of the team. If all members of the team will be focused completely on this iteration, the focus would be 100%.<br>[!DNL Workfront] pre-populates this field with the average value from your team's past iterations. If this is your team's first iteration, this field value is 100% by default.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><br><strong>[!UICONTROL Capacity]</strong></td> 
@@ -175,7 +175,7 @@ Use the [!UICONTROL Plan Iteration] feature to create an iteration using tasks o
 
 ## Understand how task start dates are calculated when added to an iteration {#understand-how-task-start-dates-are-calculated-when-added-to-an-iteration}
 
-When you add a task as a story to an iteration, the [!UICONTROL Must Finish On task] constraint is used for each story. In most cases, the planned start date of the task is calculated based on the following formula:
+When you add a task as a story to an iteration, the [!UICONTROL Fixed Dates] task constraint is used for each story. In most cases, the planned start date of the task is calculated based on the following formula:
 
 [!UICONTROL Iteration End Date] minus (-) [!UICONTROL Task Duration] equals (=) [!UICONTROL Task Planned Start Date]
 

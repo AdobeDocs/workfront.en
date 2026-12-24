@@ -36,7 +36,7 @@ On the [!DNL Kanban] board, flags provide a visual indication of when a story is
 Consider the following when using flags on stories:
 
 * Flags are not a status, but rather a visual indication that the story is ready to be moved to the next status by another member of the team.
-* Flags do not appear on any story cards that are in the [!UICONTROL Backlog] column or in the [!UICONTROL Complete] column (or in any column where the status of the column equates with [!UICONTROL Complete]).
+* On story cards in the [!UICONTROL Backlog] column, the flag drop-down menu is disabled. On story cards in the [!UICONTROL Complete] column, the flag drop-down menu remains visible.
 
    For more information about story statuses, see [Use flags on stories on the Kanban board](#updating-the-status-of-stories-and-subtasks)
 

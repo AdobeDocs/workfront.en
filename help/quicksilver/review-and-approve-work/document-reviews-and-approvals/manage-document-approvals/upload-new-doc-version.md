@@ -41,7 +41,7 @@ If the file name of the new version is different from the file name of the previ
 
 When a new version is added to a document with outstanding approvals, the approval on the previous version displays as "Withdrawn". The previous approval process closes, even if some participants have not yet made a decision.
 
-If the newest document version is deleted, the previous versions remain locked. If you need to edit a previous version, you must manually unlock it. 
+Where individual version deletion is supported (such as in the new Documents area), if the newest document version is deleted, the previous versions remain locked. If you need to edit a previous version, you must manually unlock it. 
 
 ## Access requirements
 

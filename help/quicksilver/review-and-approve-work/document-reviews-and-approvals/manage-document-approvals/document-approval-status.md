@@ -26,7 +26,7 @@ role_v2:
 ---
 # Document decision status overview
 
-You can view the document's status directly in the document list:
+You can view the document's approval status directly in the **Approval status** column of the new Documents area list view and on the document's **Approvals** tab (in the legacy Documents area list view, the column displays legacy proof decisions only):
 
 ![Status in document list](assets/status-in-doc-list.png)
 
@@ -39,7 +39,7 @@ The following statuses are available:
             <tbody>
                  <tr>
                     <td>
-                        Pending Review</p>
+                        Pending review</p>
                     </td>
                     <td>
                         <ul>

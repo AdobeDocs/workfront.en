@@ -90,7 +90,7 @@ Workfront uses the following rules for calculating the Handoff Date of a task:
   The following scenarios exist: 
 
    * **When the task has a constraint of Must Start On or Start No Earlier Than**: If the task constraint date is in the past and there is no Actual Start Date on the task (the task hasn't started yet) the Handoff Date is the closest possible date the task can be started to be worked on. If the task has started, the Handoff Date equals the start date of the project.
-   * **When the task has a constraint of Must Finish On or Start No Later Than**: If the task constraint date is in the future and there is no Actual Start Date on the task (the task hasn't started yet) the Handoff Date is the task's Planned Start Date. If there is as Actual Start Date on the task then the Handoff Date is the project's start date.
+   * **When the task has a constraint of Must Finish On or Start No Later Than**: For an unstarted task with no predecessors and a future constraint date, the Handoff Date is the project's start date. If there is an Actual Start Date on the task, the Handoff Date is also the project's start date.
    * **When the task has a constraint of Fixed Dates**: The Handoff Date is the Planned Start Date of the task, regardless of whether it has a predecessor or not and regardless of whether the predecessor is completed or not.
 
 <!--

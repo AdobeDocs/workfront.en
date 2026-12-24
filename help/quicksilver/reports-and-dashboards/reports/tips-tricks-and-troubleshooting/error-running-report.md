@@ -69,7 +69,7 @@ For more detail about the information in this table, see [Access requirements in
 ## Problem
 
 When running a report, or displaying it in a dashboard, the following error returns:  
-*Let's try that again. You are not currently logged in.*
+*You are running this report with the access rights of a user who has been deactivated. Update your Report Settings to include an active user.*
 
 No results are displayed in the report.
 

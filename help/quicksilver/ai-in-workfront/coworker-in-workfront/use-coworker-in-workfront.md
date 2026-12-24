@@ -76,7 +76,6 @@ For information, see [Access requirements in Workfront documentation](/help/quic
       * Commands
       * Attach file
       * Reference an object
-   * **Plan mode**: Ask Coworker Chat to propose a step-by-step plan and pause for your approval before it acts. Turn it off to let Coworker Chat act directly.
    * **Transcript view**: Control how much of Coworker Chat's internal activity is shown: Normal, Focus, or Verbose.
    * **Microphone**: Dictate your message with voice input. Select again to stop recording.
    * **Send**: Send the message. While Coworker Chat is responding, this becomes a Stop control you can use to interrupt.
@@ -86,6 +85,6 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 1. To view and manage previous chats, click the Chats icon ![Chats icon](assets/ai-icon.png) in the Coworker panel.
 
    For details on Chats, see [Manage your chats](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) in the Adobe CX Enterprise Coworker documentation.
-1. To expand the Coworker panel, click the Expand icon ![Expand icon](assets/coworker-expand-icon.png).
+1. To expand the Coworker panel, click the **Panel mode** icon and select **Expanded**.
 1. To go into the Adobe CX Enterprise Coworker interface, click the Apps icon ![Apps icon](assets/apps-icon.png) at the upper-right corner of the page and select Coworker from the list of available apps.
 

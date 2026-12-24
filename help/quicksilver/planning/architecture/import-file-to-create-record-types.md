@@ -199,7 +199,7 @@ To import record types using an Excel or CSV file:
     
     The **Preview and edit** box displays with the following information: 
 
-    * The names of the sheets or of the future record types display in the left panel. Workfront Planning selects an icon and a color for each new record type by default.
+    * For multi-sheet Excel imports, the names of the sheets or of the future record types display in the left panel. Workfront Planning selects an icon and a color for each new record type by default. (Single-sheet CSV imports open directly to the column and row preview.)
     * The first sheet or record type is selected and the names of the fields associated with it display as the column headers. The type of each field is selected by default. 
     * Each row represents a new record. Only the first 10 records display in the Preview and edit box. 
 
@@ -215,7 +215,7 @@ To import record types using an Excel or CSV file:
 
     ![Select sheets to import drop down with unselected](assets/select-sheets-to-import-drop-down-with-unselected.png)
 
-    Sheets you deselected display with a gray background. 
+    Sheets you deselected appear unchecked (only the active sheet is highlighted, and empty sheets are dimmed and disabled). 
 
 1. (Optional) Click the downward-pointing arrow to the right of a column header to do one of the following, in the **Field** tab:
 

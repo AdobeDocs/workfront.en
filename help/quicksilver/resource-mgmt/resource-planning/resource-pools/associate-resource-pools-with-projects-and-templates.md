@@ -122,7 +122,7 @@ To associate resource pools with several projects in bulk:
 
    >[!NOTE]
    >
-   >* When you edit templates in bulk, only the resource pools that are common to all the templates selected appear in this field. If the templates selected have no shared resource pools, this field is empty. The resource pools you specify here overwrite the individual resource pools of the projects or templates.
+   >* When you edit templates in bulk, a "Multiple values" indicator displays if the selected templates have different resource pools. The resource pools you specify here overwrite the individual resource pools of the templates.
    >
    >* When you edit projects in bulk, there is a "Multiple values" indicator if the selected projects have different resource pools. If you add resource pools in bulk for projects, all the pools are added to the selected project, overwriting the original resource pools.
 

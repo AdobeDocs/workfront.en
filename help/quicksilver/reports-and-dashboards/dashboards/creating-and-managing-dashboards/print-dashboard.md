@@ -97,8 +97,7 @@ The following information is included in the printed or exported dashboard file:
 
 The following information is not included in the printed or exported dashboard file:
 
-* The Workfront navigation bar
-* Any other formatting that is specific to Workfront
+* The Dashboard Actions menu (the Adobe Experience Cloud top shell bar, Pins bar, and Workfront table and link styling remain visible in print preview)
 * Depending on the size of your reports and the number and width of individual columns, exporting and printing a dashboard might result in some columns being cut off.
 
 ## Print a dashboard

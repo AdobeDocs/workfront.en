@@ -150,7 +150,7 @@ To create an advanced approval workflow:
 
    >[!TIP]
    >
-   >While you're creating the approval, you can return to Basic mode by clicking **Go to basic** in the top right. After you click **Request approval**, the **Go to basic** option is no longer available.
+   >You can return to Basic mode by clicking **Go to basic** in the top right.
 
 1. (Optional) To apply a template:
 
@@ -190,7 +190,7 @@ To create an advanced approval workflow:
 
 1. (Optional) Under **Parallel paths**, click **Add path** to add another path. The new path starts with one empty stage and becomes the selected path. To rename a path, hover the path label, click the pencil icon, then type a new name. 
 
-1. (Optional) To remove a path, hover the path label and click the trash icon. **Path 1** can't be removed, and paths can't be reordered. Other paths can be removed only if no stage within the path is locked or completed.
+1. (Optional) To remove a path, hover the path label and click the trash icon. Paths can't be reordered, and any path can be removed as long as at least one path remains and no stage within the path is locked or completed.
 
    ![Advanced mode with parallel paths](assets/parallel-path-v2.png)
 
@@ -282,7 +282,7 @@ To create an advanced approval workflow:
 
    >[!TIP]
    >
-   >While you're creating the approval, you can return to Basic mode by clicking **Go to basic** in the top right. After you click **Request approval**, the **Go to basic** option is no longer available.
+   >You can return to Basic mode by clicking **Go to basic** in the top right.
 
 1. (Optional) To apply a template:
 
@@ -323,7 +323,7 @@ To create an advanced approval workflow:
 
 1. (Optional) Under **Parallel paths**, click **Add path** to add another path. The new path starts with one empty stage and becomes the selected path. To rename a path, hover the path label, click the pencil icon, then type a new name. 
 
-1. (Optional) To remove a path, hover the path label and click the trash icon. **Path 1** can't be removed, and paths can't be reordered. Other paths can be removed only if no stage within the path is locked or completed.
+1. (Optional) To remove a path, hover the path label and click the trash icon. Paths can't be reordered, and any path can be removed as long as at least one path remains and no stage within the path is locked or completed.
 
    ![Advanced mode with parallel paths](assets/parallel-path-v2.png)
 

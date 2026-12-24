@@ -135,7 +135,7 @@ For information about accessing the [!UICONTROL Summary] for documents, see [[!U
 
 ## [!UICONTROL Percent Complete]
 
-Use the progress blue bubble at the top of the [!UICONTROL Summary] to update the percent complete for the task or issue that you've selected. Enter a number or drag the bubble to the correct percentage. 
+Use the Percent Complete slider at the top of the [!UICONTROL Summary] to update the percent complete for the task or issue that you've selected. Drag the slider handle (or use the arrow keys) to select the percentage.
 
 When you drag and drop the bubble in the Summary panel, the Percent Complete updates in one point increments. You cannot enter a decimal number. 
 

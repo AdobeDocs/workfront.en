@@ -115,7 +115,7 @@ This menu allows you to:
    >
    >Your date settings are based on your primary language settings. For example, selecting **English (United States)** displays dates in MM/DD/YYYY format, while selecting **English (United Kingdom)** displays dates in DD/MM/YYYY format.
    
-* Access your **[!UICONTROL [!DNL Workfront] Profile]**. Once you are on the profile, click the **[!UICONTROL More]** menu ![More menu](assets/more-icon.png) and select **[!UICONTROL Edit]**. For more information about the profile, see [Configure My Settings](/help/quicksilver/workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
+* Access your **[!UICONTROL [!DNL Workfront] Profile]**. Once you are on the profile, click **[!UICONTROL Actions]** and select **[!UICONTROL Edit User]**. For more information about the profile, see [Configure My Settings](/help/quicksilver/workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
 * **[!UICONTROL Sign out]** of [!DNL Adobe CX Enterprise].
 
 ## Manage your password

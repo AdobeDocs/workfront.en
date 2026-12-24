@@ -226,31 +226,6 @@ Or
      A Reapply filter link displays to the left of the filter name.
 
 1. (Optional) Click **Reapply filter** to return to the original results and display the goal hierarchy.
-1. (Optional) Hover over the progress indicator to understand where the goal progress should be for the current day.
-
-   ![Mouse over alignment chart](assets/progress-mouse-over-alignment-chart-350x163.png)
-
-   The following information displays:
-
-   <table style="table-layout:auto"> 
-    <col> 
-    <col> 
-    <tbody> 
-     <tr> 
-      <td role="rowheader">As of today</td> 
-      <td>The progress status is always current. </td> 
-     </tr> 
-     <tr> 
-      <td role="rowheader"><span>Actual</span> </td> 
-      <td>The actual progress (a percentage) of the goal by the current date as calculated by taking into account all the progress indicators on the goal. Goal progress indicators are aligned goals, activities, and results. </td> 
-     </tr> 
-     <tr> 
-      <td role="rowheader">Expected</td> 
-      <td> <p>The expected progress (a percentage) of the goal by the current date assuming that you will achieve the goal on time.</p> </td> 
-     </tr> 
-    </tbody> 
-   </table>
-
 1. Click a goal card to open the goal page. For information about editing existing goals, see [Edit goals in Adobe Workfront Goals](../../workfront-goals/goal-management/edit-goals.md). For information about updating progress for goals, see [Update goal progress in Adobe Workfront Goals](../../workfront-goals/goal-review-and-workfront-goals-sections/check-in-goals.md).
 
 1. Click the the upward-pointing arrow of the current-level goal to return to the previous level in the hierarchy of the chart.

@@ -107,7 +107,7 @@ The following rules apply to Adobe cloud storage projects:
 | Trailing characters | Programs, portfolios, projects, templates, tasks, issues, and document folders can't have names that end with a period or a space. |
 | Name length limit | Object names are limited to 255 characters. |
 
-If you enter invalid characters in a portfolio or project name, Workfront automatically renames the name. If you enter invalid characters in a program, task, issue, or request name, Workfront displays an error.
+If you enter invalid characters in a portfolio, program, or project name, Workfront automatically renames the name. If you enter invalid characters in a task, issue, or request name, Workfront displays an error.
 
 When you move or copy a task, issue, or template task from legacy Workfront storage to Adobe cloud storage, Workfront automatically renames the object and its subtasks if their names don't follow these rules. For example, Workfront replaces each prohibited character with a hyphen (-).
 

@@ -210,7 +210,7 @@ To retire fields:
 
 1. Do a data migration. Use a table view (or Fusion) to bulk-copy values from the local shadow field into the new global lane field. Ensure the data is validated and cleaned during this move. 
 
-2. Rename e field for deprecation: Rename the local field with a prefix like `[DEPRECATED]` or `z_` (for example, `z_Language (Old)`). This pushes the field to the bottom of field pickers and signals to users that it should no longer be the source of truth. 
+2. Rename the field for deprecation: Rename the local field with a prefix like `z_` (for example, `z_Language (Old)`). This visual naming convention signals to users that it should no longer be the source of truth (fields remain listed in creation order in field pickers). 
 
 3. Remove the deprecated field from all record forms. This is the most critical step. This prevents new data from being entered while keeping the old data visible in existing table views or reports if needed. 
 

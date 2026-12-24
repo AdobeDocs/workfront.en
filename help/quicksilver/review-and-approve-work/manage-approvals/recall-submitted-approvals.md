@@ -213,8 +213,7 @@ To recall a document approval, you must manually remove one or all users from th
 
    ![Document.png](assets/document-350x232.png)
 
-1. Click **Manage Approvals** in the upper-right corner of the right panel. This opens the Manage Approvals box. 
-1. Click the **Remove** icon inline with the name of a user inside the Manage Approvals box. Remove all users to completely recall the document&nbsp;approval.
+1. On the document's **Approvals** page, open the **Approval action menu** and select **Delete approval** to recall the approval workflow (or click **Edit workflow** to remove individual participants).
 
    ![Remove_User.png](assets/remove-user-350x41.png)
 

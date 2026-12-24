@@ -98,7 +98,7 @@ Consider the following when working with filters in the Workload Balancer:
 
 * Depending on where you access the Workload Balancer from, Workfront might already be filtering the information for you. For more information, see the following section in this article: [Pre-applied filters in the Workload Balancer](#pre-applied-filters-in-the-workload-balancer).
 * You can create and apply a filter without saving it, or you can save a filter to reuse at a later time. 
-* When you apply a filter without saving it, you can revert to the original lists by refreshing your page. 
+* When you apply a filter without saving it, the filter persists across page refreshes until you clear it. 
 * You can view filters you created or filters that other users created and shared with you. 
 * When you delete or edit a shared filter, the filter is also deleted or edited for everyone you've shared it with.
 * When you create filters in the Workload Balancer in one area, they aren't available in other areas. 
@@ -233,7 +233,7 @@ You can create a filter from scratch or edit one of the predefined filters. For 
    >
    >Results display in the Workload Balancer when all the filter statements that you added are simultaneously true.
 
-   The filter is preserved until you refresh the page, and the **Apply** button is replaced with a **Save as new** button. 
+   The filter is preserved until you clear it, and the **Apply** button is replaced with a **Save as new** button. 
 
 1. Click **Save as new** to save the filter for future use.
 

@@ -235,7 +235,7 @@ After creating your scenarios, you can compare them to find the best one for you
 
    Or
 
-   Click the description field to update it, then click anywhere on the screen to save your changes.
+   Click the description field to update it, then click **Save plan** to save your changes.
 
 1. (Optional) Click the **[!UICONTROL More]** menu ![More icon](assets/more-icon.png) to **[!UICONTROL Copy]** or **[!UICONTROL Delete]** the scenario.
 

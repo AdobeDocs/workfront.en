@@ -212,7 +212,7 @@ Saving a project as a template differs in the Production and the Preview environ
 
 1. Update information in the attached custom forms, if needed. The information will transfer to the template. 
 
-1. Click **Options** in the left panel, then select the checkbox beside any information you want to transfer to the template. Deselected items are not transferred to the template. All options are deselected, by default. 
+1. Click **Options** in the left panel, then deselect the checkbox beside any information you do not want to transfer to the template. Deselected items are not transferred to the template. All options are selected by default. 
 
    ![Options area in the save as template box](assets/options-area-in-save-as-template-box.png)
 

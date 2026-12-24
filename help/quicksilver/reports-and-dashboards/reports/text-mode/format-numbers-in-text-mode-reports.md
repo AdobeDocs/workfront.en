@@ -46,7 +46,7 @@ You can format numbers using the following values for the `valueformat` line of 
 | 1234 |`doubleAsString`<br>or<br>`int` |
 | 1,234 |`doubleAsInt` |
 | $1,234 |`currencyStringCurrencyRounded` |
-| 1234.56 |`doubleAsDouble` |
+| 1,234.56 |`doubleAsDouble` |
 | $1,234.56 |`currencyStringCurrency` |
 | 12% |`doubleAsPercentRounded` |
 | 12.34% |`doubleAsPercent` |

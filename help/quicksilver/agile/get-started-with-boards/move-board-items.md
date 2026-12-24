@@ -74,13 +74,13 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
    Or
 
-   Click the **[!UICONTROL More]** menu ![More menu](assets/more-icon-spectrum.png) on the card, and select **[!UICONTROL Move]**. Then, on the **[!UICONTROL Move Item]** box, choose another column and select **[!UICONTROL Move]**.
+   Click the **[!UICONTROL More]** menu ![More menu](assets/more-icon-spectrum.png) on the card, and select **[!UICONTROL Move]**. Then, on the **[!UICONTROL Move card]** box, choose another column and select **[!UICONTROL Move]**.
 
    ![Move card](assets/boards-move-card-350x217.png)
 
    >[!NOTE]
    >
-   >When you use the **[!UICONTROL Move Item]** box, the card is always moved to the top of the column.
+   >When you use the **[!UICONTROL Move card]** box, the card is moved to the bottom of the column.
 
 ## Move cards to the top or bottom of a column
 

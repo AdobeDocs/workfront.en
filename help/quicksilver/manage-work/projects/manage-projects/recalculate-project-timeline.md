@@ -214,20 +214,6 @@ You can recalculate the timeline of a project in Workfront from the project page
    >
    >Before the timeline recalculation is finished, some planned or projected dates might display as dimmed. This means that the recalculation is not yet finished, and the dates are subject to change.
 
-### Manually recalculate timelines in bulk in the Edit Projects box {#manually-recalculate-timelines-in-bulk-in-the-edit-projects-box}
-
-You can manually recalculate the timelines of several projects by editing them in bulk.
-
->[!TIP]
->
->Depending on the complexity of your projects, we recommend not selecting a large number of projects when editing them in bulk to ensure optimum performance. Some things that could make a project too complex might be multiple dependencies or assignments, or a large number of custom fields.
-
-1. Go to a list of projects.
-1. Select several projects in the list, then click **Edit**.
-1. Click **Settings**, then select **Recalculate Timelines**.
-
-1. Click **Save Changes**.
-
 ### Recalculate timelines for all projects in the system (Workfront administrators only) {#recalculate-timelines-for-all-projects-in-the-system-workfront-administrators-only}
 
 Workfront administrators can run the Recalculate Timeline diagnostic to immediately recalculate all timelines in the Workfront system. This allows all Project Managers to see the influence of external changes immediately on both planned and projected dates.

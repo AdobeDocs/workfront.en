@@ -51,6 +51,6 @@ You can format dates using the following `valueformat` text mode values:
 | MM/DD/YY |10/11/18 |`atDate` |
 | MM/DD/YY Time |10/11/18 12:00pm |`longAtDate` |
 | MM/DD/YY |10/11/18 |`shortAtDate` |
-| Mth, DD, YR |Oct, 11, 2018 |`mediumAtDate` |
-| DW, Mth, Day, YR |Mon, Oct, 11, 2018 |`partialAtDate` |
-| DW, Mth, Day, YR Time |Mon, Oct, 11, 2018 12:00 pm |`fullAtDate` |
+| Mth DD, YR |Oct 11, 2018 |`mediumAtDate` |
+| DW, Mth DD, YR |Mon, Oct 11, 2018 |`partialAtDate` |
+| DW, Mth DD, YR Time |Mon, Oct 11, 2018 12:00 PM |`fullAtDate` |

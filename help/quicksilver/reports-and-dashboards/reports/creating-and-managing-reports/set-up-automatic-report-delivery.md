@@ -116,7 +116,7 @@ To schedule a report for automatic delivery:​
      </tr> 
      <tr> 
       <td role="rowheader"> <p>Email Subject</p> </td> 
-      <td> <p>Enter a subject for the email notification.</p> <p>By default, the email subject is:</p> <p><em>Workfront Report: [Name of the report] [Date]</em> </p> </td> 
+      <td> <p>Enter a subject for the email notification.</p> <p>By default, the email subject is:</p> <p><em>[Name of the report]</em> </p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>Email Message</p> </td> 

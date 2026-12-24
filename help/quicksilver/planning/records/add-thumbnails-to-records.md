@@ -195,7 +195,7 @@ You can add a thumbnail in the following ways:
       >
       >   The primary field is the field that displays in the first column of a table view. The primary field is always frozen and cannot be hidden or relocated. The Thumbnail option is not available in the More menu when the primary field is a formula field. 
 
-   The **Upload** tab opens by default in the **Record thumbnail** box.
+   The **Gallery** tab opens by default in the **Record thumbnail** box. Click the **Upload** tab to upload a custom image.
 
    For more information about uploading the thumbnail, see the section [Add a thumbnail to a record from the details page](#add-a-thumbnail-to-a-record-from-the-details-page) in this article, starting with Step 6. <!--see if this is accurate--> 
 
@@ -242,7 +242,7 @@ You can add a thumbnail in the following ways:
 
 1. (Conditional) In the record preview or details page, hover over the thumbnail image or icon ![Record thumbnail icon on details page](assets/record-thumbnail-icon-on-details-page.png), then hover over the space above the record name, then click **Add thumbnail** or **Edit thumbnail**.
 
-   The **Upload** tab opens by default in the **Record thumbnail** box. 
+   The **Gallery** tab opens by default in the **Record thumbnail** box. Click the **Upload** tab to upload a custom image. 
 
    ![Record thumbnail box for upload](assets/record-thumbnail-box-for-upload.png) 
 
@@ -263,10 +263,6 @@ You can add a thumbnail in the following ways:
 1. Click **Use image** to add the image as a thumbnail. 
    This closes the **Record thumbnail** box.
    The thumbnail displays in areas of Workfront Planning where the record displays. 
-
-   >[!TIP]
-   >
-   >   You must enable the Thumbnail field in the table view to display thumbnails in this view. It is disabled by default.
 
 1. (Optional) To remove the thumbnail after it is saved, click a record in any view to open the details page, then hover over the thumbnail image and click the **More** menu ![More menu icon](assets/more-menu.png)> **Remove** icon ![Remove icon](assets/remove-image-icon.png). The thumbnail image is removed. 
 

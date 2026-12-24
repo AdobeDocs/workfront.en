@@ -105,7 +105,7 @@ Document approval decisions are not automatically reset when you upload a new ve
 1. Go to the project, task, or issue that contains the document, then select **Documents**.
 1. Find the document you need.
 
-1. Scroll down to the **Approvals** section in the Summary, then click the **More** menu inline with the approver's name and select **Delete**.
+1. Open the document's **Approvals** tab, click the **Approval action menu**, and select **Delete approval** (or click **Edit workflow** to remove individual participants).
 
    The approval request is removed and the approver receives a notification that their approval is no longer needed. Their approval-related share access is also removed.
 

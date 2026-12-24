@@ -84,7 +84,7 @@ To copy a dashboard:
 
 1. On the **Canvas Dashboards** page, open the dashboard you want to copy.
 
-1. In the upper-right corner, select the **More** ![More icon](assets/more-icon.png) icon, then select **Copy**.
+1. In the upper-right corner, select the **More** ![More icon](assets/more-icon.png) icon, then select **Duplicate**.
    ![Copy dashboard menu option](assets/duplicate-dashboard.png)
 
 1. In the **Copy dashboard** dialog box, enter a **Name** for the new dashboard, which defaults to the source dashboard's name followed by "(Copy)."

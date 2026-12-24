@@ -291,7 +291,7 @@ A report that is exported to a PDF file will have a title.
 
 If the report is exported to Excel, Excel (.xlsx) or Tab Delimited formats, the exported report will not have a title. The title of the exported file is the name of the report as it appears in the Workfront web application.
 
-If the report has a description, it is included in the exported file.
+If the report has a description, it is included in PDF exports (it is omitted from Excel, Excel (.xlsx), and Tab Delimited exports).
 
 ### Timestamps {#timestamps}
 
@@ -305,8 +305,8 @@ The timestamp includes:
 
 Depending on the type of document you export, timestamps are displayed in various locations:
 
-* **PDF:** Timestamps are displayed on the footer of each page and in the file name.
-* **Excel:** Timestamps are displayed in the file name.
+* **PDF:** Timestamps (including time zone) are displayed in the footer of each page, and the date and time (`YYYY-MM-DDTHH_MM_SS`) are included in the file name.
+* **Excel:** The date and time (`YYYY-MM-DDTHH_MM_SS`, without time zone) are displayed in the file name.
 
 ### Formatting {#formatting}
 

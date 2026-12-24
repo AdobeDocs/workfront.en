@@ -77,7 +77,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
    >[!NOTE]
    >
-   >You cannot edit the first stage when you convert from a basic workflow to an Automated Workflow, but you can add and configure new stages.
+   >When you convert from a basic workflow to an Automated Workflow, you can edit the first stage as well as add and configure new stages.
 
 1. Conditional)&nbsp;To use an Automated Workflow template that your Adobe Workfront administrator created and shared with you, click **Add template**, select the template in the box that appears, then click **Add template**.
 

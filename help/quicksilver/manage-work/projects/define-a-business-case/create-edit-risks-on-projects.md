@@ -126,7 +126,7 @@ You can create and edit risks in the Risks section of a project or a template. C
 1. Go to the project you want to create risks for.
 1. Click **Risks** in the left panel.
 
-1. Click **Add More Risks** and create risks by in-line editing their information. 
+1. Click **New risk** in the toolbar to open the **New risk** box, or create risks by in-line editing their information.
 
    Or
 

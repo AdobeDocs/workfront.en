@@ -332,7 +332,7 @@ To customize chart colors:
    OR
    Specify a hexadecimal color value for your color.
 
-1. Click anywhere outside of the Custom Colors dialog box to close it. The colors you have selected are automatically saved.
+1. Click **Save** to save your selected colors and close the **Custom Colors** dialog box (or click **Cancel** to discard changes).
 
 1. Click **Save + Close** to save the chart and run the report.
 

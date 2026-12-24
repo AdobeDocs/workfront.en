@@ -292,7 +292,7 @@ After the Workfront administrator has created a Project Health configuration, yo
 
 1. In the left panel, click **Project Settings**.  
 
-1. In the **Project Health Configuration** field, select the configuration you want to apply to this project. 
+1. In the **Project Health Configuration** field (if available in your environment), select the configuration you want to apply to this project. 
 
     ![Project Health configuration field](assets/project-health-configurations.png)
 
@@ -330,7 +330,7 @@ To generate a Project Health assessment for a project or program:
     >If you're accessing AI Assistant from a different page in Workfront, you can type *What's the health of project [PROJECT NAME]?* or *What's the health of program [PROGRAM NAME]?* <br>
     >For a full list of the current prompts you can enter, see the section [AI Assistant prompts list](#ai-assistant-prompts-list) in this article. 
 
-1. Click the **Send** icon ![Send icon](assets/send-icon.png). The Project Health assessment generates and it displays in the panel. A badge displays at the top of each Project Health assessment, which reflects the project's current condition.  
+1. Click the **Send** icon ![Send icon](assets/send-icon.png). The Project Health assessment generates and displays in the panel as a text and table summary.  
 
     ![Project health assessment](assets/health-assessment.png)
 
@@ -362,7 +362,7 @@ A project will only be included in the combined Project Health assessment if the
 
     When generating an assessment for multiple projects, AI Assistant groups the results based on how the projects are currently performing. 
  
-1. (Optional) Click one of the project health condition badges to expand the project list, and then select a link for a specific project to go to that project's details page. 
+1. (Optional) Review the grouped project health summary table in the panel. 
 
 1. After reviewing the projects' health details, click the **Close** icon ![Close icon](assets/close-icon.png) in the upper-right corner of AI Assistant to close it. 
 

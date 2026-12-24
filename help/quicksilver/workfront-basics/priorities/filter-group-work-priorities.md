@@ -204,8 +204,3 @@ To sort individual columns, go to the column and click the down arrow.
 
 ![down arrow in column](assets/sort-columns.png)
 
-### Expand or collapse all group sections
-
-To expand or collapse all group sections, open **Group** and click **Expand all** if the groupings are collapsed or **Collapse all** if the groupings are expanded.
-
-![Expand or collapse groups](assets/expand-collapse-groups.png)

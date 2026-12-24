@@ -43,7 +43,7 @@ For example, if your organization has a web-based document repository, wiki, or 
 >To allow embedding for a website you own, work with your web administrator to adjust the **X-Frame-Options** setting. For more information, see [X-Frame-Options](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options).
 >
 >
->* Dashboard pages are no longer supported as embeded external pages in Dashboards. While existing dashboards will not be automatically modified to remove these external pages, any modification to a dashboard that includes such a reference will not be able to be saved until the reference is removed or changed.
+>* Embedding Workfront dashboard pages as external pages in Dashboards is not recommended.
 > Specifically, the following Workfront.com subdomains are no longer supported:
 >
 >     * /dashboards​

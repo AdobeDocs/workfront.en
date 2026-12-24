@@ -215,7 +215,7 @@ Old:
       ![Permanently delete record type confirmation](assets/permanently-delete-record-type-confirmation.png)
 
 
-1. Type **delete** in the confirmation box, then click **Permanently delete**. This is not case sensitive. 
+1. Type **delete** in the confirmation box, then click **Permanently delete**. This is case sensitive; enter lowercase `delete`. 
    
    The selected record type, along with their fields, associated records, and views are deleted and cannot be recovered. 
 

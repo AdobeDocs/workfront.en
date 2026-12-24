@@ -194,6 +194,6 @@ You can locate Coworker in the following areas of Workfront Planning:
     After receiving a successful response, follow the links provided or notice the changes on the left.
     
   
-1. (Optional) Click the **Expand full screen** icon ![Expand full screen icon](assets/expand-full-screen-icon.png) to open the Coworker chat box in a full browser tab.
+1. (Optional) Click the **Panel mode** icon and select **Expanded** to widen the panel, or select **Open Coworker App** to open the Coworker chat box in a full browser tab.
 
 

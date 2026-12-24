@@ -114,6 +114,5 @@ For information, see [Access requirements in Workfront documentation](/help/quic
     </tbody> 
    </table>
 
-1. Click **Add stage**.
-1. (Optional) Repeat steps 3 and 4 until your satisfied with your workflow.
-1. Click **Done**.
+1. Click **Add stage**. Changes save automatically to the proof workflow.
+1. (Optional) Repeat steps 3 and 4 until you are satisfied with your workflow.

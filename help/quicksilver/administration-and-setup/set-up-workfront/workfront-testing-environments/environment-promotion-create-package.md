@@ -106,7 +106,7 @@ A package must be in `DRAFT` status to be edited.
 1. Click the **[!UICONTROL Main Menu]** icon ![Main Menu](/help/_includes/assets/main-menu-icon.png) in the upper-right corner of Adobe Workfront, or (if available), click the **[!UICONTROL Main Menu]** icon ![Main Menu](/help/_includes/assets/main-menu-icon-left-nav.png) in the upper-left corner, then click **[!UICONTROL Setup]** ![Setup icon](/help/_includes/assets/gear-icon-setup.png).
 1. Select **System** in the left navigation, then select **Environment Promotion**.
 1. Select the package from the displayed list.
-1. (Conditional) To see disabled packages, enable the **Show retired packages** option.
+1. (Conditional) To see deleted packages, enable the **Show deleted packages** option.
 1. (Optional) To view the contents, including all objects and their sub-objects, click the drop-down arrow next to the object type in the **Contents** section.
 1. (Optional) To view previous installations and installation attempts of this package, click **Deployments**.
 1. (Optional) To edit the package, click **Edit Package** at the upper-right of the screen.

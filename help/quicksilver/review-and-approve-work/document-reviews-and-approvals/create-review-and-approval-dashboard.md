@@ -353,7 +353,7 @@ For more information, see [Build a KPI report](/help/quicksilver/reports-and-das
     1. Click **Edit Filter**, then **Add condition**.
     1. Click into the empty condition filter, then click **Pick a Field**.
 
-    1. Select **Approval stages** > **Approval stage participants** > **Decision Date**.
+    1. Select the applicable decision date field under **Approval stages** (note: **Approval stage participants** is not currently available under **Approval stages** in the filter picker).
 
     1. Change the operator to **Is Null**.
     ![revisions chart filter example](assets/revision-chart-filter.png)
@@ -439,7 +439,7 @@ For more information on building a table report, see [Build a table report](/hel
     1. Click **Edit Filter**, then **Add condition**.
     1. Click into the empty condition filter, then click **Pick a Field**.
     1. Select **Status**.
-    1. Change the operator to **Equal**, then choose **Pending Approval**.
+    1. Change the operator to **Equal**, then choose **Pending Review**.
         ![pending approval table filter example](assets/pending-approval-table-filter.png)
 
 

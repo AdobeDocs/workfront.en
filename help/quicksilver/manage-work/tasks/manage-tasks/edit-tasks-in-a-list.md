@@ -499,16 +499,16 @@ To edit tasks in a list when using the Manual save Timeline Planning option:
       <col> 
       <tbody> 
       <tr> 
-         <td role="rowheader">Documents</td> 
-         <td><p>Add documents to the task.</p>
-         <p><b>NOTE</b></p>
-         <p>If your organization uses Adobe cloud storage for documents, you cannot add documents to tasks in the Summary panel for Adobe cloud storage tasks.</p>
-         <p>For information, see <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Document management overview for projects and related objects</a>.</p>
-      </td> 
+         <td role="rowheader">Updates</td> 
+         <td>View and add updates for the task.</td> 
       </tr> 
-            <tr> 
-         <td role="rowheader">Custom Forms</td> 
-         <td>Add or remove custom forms or update information on the forms.</td> 
+      <tr> 
+         <td role="rowheader">Task Details</td> 
+         <td>View and edit task details.</td> 
+      </tr> 
+      <tr> 
+         <td role="rowheader">Subtasks</td> 
+         <td>View and manage subtasks.</td> 
       </tr> 
       <tr> 
          <td role="rowheader">Hours</td> 
@@ -575,7 +575,7 @@ You can edit multiple tasks at the same time. Ensure you have manage permissions
    >[!NOTE]
    >
    >* The information you are changing on all the tasks selected will override the existing information on individual tasks, except for the **Assignments** field. Adding a new assignee in bulk edit will add that assignee to all the selected tasks. If other assignees are assigned to the selected tasks, they will remain assigned in addition to the one added through bulk edit.
-   >* If you want to edit task Duration, the tasks selected must have the same Task Constraint. Otherwise, the **Duration** field does not populate.
+   >* If you want to edit task Duration, the tasks selected must have the same Task Constraint. Otherwise, the **Duration** field displays **Multiple values** and changes are not applied on save.
    >
    >* Only active custom forms display in the list. If the tasks selected do not have any common custom forms, no forms are listed in this section.
    >* You can edit only the fields on the forms that are attached to all tasks selected and which you have permissions to edit.  For information about bulk editing custom forms, see [Manage custom forms attached to objects](../../../workfront-basics/work-with-custom-forms/manage-custom-forms-attached-to-objects.md).

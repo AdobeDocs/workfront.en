@@ -100,7 +100,7 @@ Old:
 
 1. From the **[!UICONTROL Main Menu]**, click **[!UICONTROL Portfolios]**.
 
-   The portfolios you own display by default.
+   All accessible portfolios display by default.
 
 1. (Optional) From the **[!UICONTROL Filter]** drop-down menu, select to view a different set of portfolios.
 1. Click the name of a portfolio to access it.

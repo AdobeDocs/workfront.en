@@ -130,4 +130,4 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 >[!NOTE]
 >
->To change the [!UICONTROL Percent Complete], you must type a number between 0 and 100. The field is not a slider that you can move.
+>To change the [!UICONTROL Percent Complete], use the slider control or press Enter to type a number between 0 and 100.

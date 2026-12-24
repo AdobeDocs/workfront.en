@@ -266,7 +266,7 @@ Instead of starting in the Projects area, you can create a project from a templa
 
    The **New Project** box opens.
 
-1. Enter a name for the project. Workfront uses the name of the template to name the new project.
+1. Enter a name for the project. By default, Workfront pre-populates the Project Name field with `<template name> - Project`.
 
 1. Review each section in the **New Project** box and make any necessary changes.
 

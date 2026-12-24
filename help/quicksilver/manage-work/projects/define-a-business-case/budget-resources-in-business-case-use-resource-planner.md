@@ -114,7 +114,7 @@ To apply Resource Pools and budget project resources in the Business Case for a 
 
 1. Go to the project for which you want to budget resources. 
 1. Click **Business Case** in the left panel. 
-1. (Conditional) If your company does not have a license for the Workfront Scenario Planner, click **Edit Resource Budgeting** in the **Resource Budgeting** section, then continue with step 5.
+1. Associate one or more Resource Pools with the project in **Edit Project** > **Project Settings** > **Resource Pools**, then click the **Edit** (pencil) icon in the **Resource Budgeting** section to open the Resource Planner.
 
    <!--
    <p data-mc-conditions="QuicksilverOrClassic.Draft mode,QuicksilverOrClassic.Quicksilver">(NOTE: ensure it stays right - this is 5 instead of 6 because step 2 won't print for nwe)</p>
@@ -165,7 +165,6 @@ To apply Resource Pools and budget project resources in the Business Case for a 
    >   
    >   
    >   * They belong to one of the Resource Pools of the project. 
-   >   * They have Budgeted Hours assigned to them. 
    >   * They are associated with one of the job roles of the project. 
    >   
    >

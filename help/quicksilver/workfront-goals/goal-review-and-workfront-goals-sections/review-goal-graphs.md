@@ -217,7 +217,7 @@ The following charts are available in the Graphs section or Workfront Goals:
     <tbody> 
      <tr> 
       <td>Baseline progress</td> 
-      <td>The green slope line indicates the expected overall percent complete average of active and closed goals for the selected time period. All goals within a period are expected to complete, so the baseline progress is always 100% at the end of the period. </td> 
+      <td>The purple slope line indicates the expected overall percent complete average of active and closed goals for the selected time period. All goals within a period are expected to complete, so the baseline progress is always 100% at the end of the period. </td> 
      </tr> 
      <tr> 
       <td>Actual progress</td> 
@@ -232,10 +232,5 @@ The following charts are available in the Graphs section or Workfront Goals:
    * **Progress**: An average of the actual percent complete of all goals for the selected week.
    * **Baseline**: An average of the expected percent complete of all goals for the selected week.
 
-1. (Optional) Click **Progress** at the bottom of the progress chart to remove the actual overall progress line
-
-   Or
-
-   Click **Baseline** at the bottom of the progress chart to remove the expected progress from the chart.
 
  

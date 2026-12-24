@@ -67,6 +67,4 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 1. Go to **[!UICONTROL Setup]** > **[!UICONTROL System]** > **[!UICONTROL Preferences]**.
 
-1. In the **[!UICONTROL Security]** section, ensure the option **[!UICONTROL Collaborate with people without Workfront accounts by using their email address]** is enabled.
-
-   If this option is not enabled, the external user does not appear in Access Level Setup.
+1. Go to **[!UICONTROL Setup]** > **[!UICONTROL Access Levels]** to confirm the **External User** access level is available. (The **Collaborate with people without Workfront accounts by using their email address** option is no longer in **[!UICONTROL Setup]** > **[!UICONTROL System]** > **[!UICONTROL Preferences]** > **[!UICONTROL Security]**.)

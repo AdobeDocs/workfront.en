@@ -170,7 +170,7 @@ Some file formats cannot be displayed in the preview window in the new Documents
 To preview a document:
 
 1. Go to the project, task, or issue that contains the document, then select **Documents** in the left panel.
-1. Find the document you need, then click the document name.
+1. Find the document you need, then double-click the document name (a single click selects the document and opens its Details panel).
    ![Document preview](assets/preview-new-doc.png)
 
  

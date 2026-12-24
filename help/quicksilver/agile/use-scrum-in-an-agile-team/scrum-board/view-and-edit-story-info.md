@@ -55,7 +55,7 @@ When viewing a story tile on the story board, the information in the following t
    <td> </td> 
   </tr> 
   <tr> 
-   <td> <p>The project name with a link directly to the project<br>This link is displayed only on stories (parent tasks, not subtasks) when using the Agile view on an iteration; it is not displayed when using an Agile view on a project.</p> </td> 
+   <td> <p>The project name with a link directly to the project<br>This link is displayed only on stories (parent tasks, not subtasks) on an iteration story board; on a project Tasks Board, it is displayed on all cards, including subtasks.</p> </td> 
    <td>✓ </td> 
    <td> </td> 
   </tr> 

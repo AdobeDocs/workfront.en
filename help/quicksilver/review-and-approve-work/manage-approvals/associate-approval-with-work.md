@@ -225,7 +225,7 @@ To create a single-use approval process:
 
    >[!TIP]
    >
-   >After you attach the single-use approval process, it displays as "`<Custom>`" in the Approval Process field inside the Edit box of templates and template tasks. For information about editing templates or template tasks, see the following articles:
+   >After you attach the single-use approval process, it displays as "Single-use approval process" in the Approval process field inside the Edit box of templates and template tasks. For information about editing templates or template tasks, see the following articles:
    >
    >* [Edit project templates](../../manage-work/projects/create-and-manage-templates/edit-templates.md) 
    >* [Edit template tasks](../../manage-work/projects/create-and-manage-templates/edit-template-task.md) 

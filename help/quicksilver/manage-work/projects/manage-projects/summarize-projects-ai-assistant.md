@@ -88,7 +88,7 @@ The following settings must have been enabled before the launch of CX Coworker i
 ## Summarize using Project Summary button
 
 1. Navigate to the update stream that you want to summarize. 
-1. Click the **Project Summary** button.
+1. Click the **Summarize comments** button.
 
    AI Assistant opens, with a prompt to summarize the project.
 

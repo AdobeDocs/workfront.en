@@ -91,10 +91,6 @@ Creating requests from drafts differs between the new requesting experience and 
    * In the requests list in the My Requests widget in Home
    * In the New request dialog (includes only drafts of requests created with the selected form)
 
-   >[!NOTE]
-   >
-   >Drafts created in the legacy requesting experience are not available in the new requesting experience.
-   
 1. Update the information for the request as described in [Create and submit Adobe Workfront requests](../../../manage-work/requests/create-requests/create-submit-requests.md).
 1. (Optional and conditional) At any point during entering the request, click **Discard** draft if you want to delete the draft. This deletes the draft. 
 
@@ -143,8 +139,6 @@ Creating requests from drafts differs between the new requesting experience and 
 
 1. Update the information for the request as described in [Create and submit Adobe Workfront requests](../../../manage-work/requests/create-requests/create-submit-requests.md).
 1. (Optional and conditional) At any point during entering the request, click **Discard** draft if you want to delete the draft. This deletes the draft which cannot be recovered. For more information about deleting drafts, see [Delete a request draft](../../../manage-work/requests/create-requests/delete-request-draft.md). 
-
-1. (Optional) Click **Cancel** in the lower-left corner of the page if you want to revert your action and keep the draft.
 
 1. After completing the information for the request, do one of the following:
 

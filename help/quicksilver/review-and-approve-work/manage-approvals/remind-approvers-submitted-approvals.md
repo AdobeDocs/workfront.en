@@ -126,6 +126,5 @@ To remind another user to approve your access request for an object:
    This opens the document approval to the right of the Work&nbsp;List.   
    ![Document approval](assets/document-350x232.png)
 
-1. Click **Manage Approvals** in the upper-right corner of the right panel.
-1. Click the **Remind** icon to send a notification to the approver.  
+1. On the document's **Approvals** page, open the **Approval action menu** and select **Remind participants** to send a notification to the approvers.  
    ![remind.png](assets/remind-350x41.png)

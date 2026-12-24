@@ -174,7 +174,7 @@ You can move one issue when viewing it.
 
    ![Move issue box](assets/move-issue-box-nwe-350x280.png)
 
-1. In the **Select Destination Project** section, specify the name of the project where you want to move the issues. The name of the current project displays by default.
+1. In the **Select Destination Project** section, specify the name of the project where you want to move the issues.
 
    >[!TIP]
    >

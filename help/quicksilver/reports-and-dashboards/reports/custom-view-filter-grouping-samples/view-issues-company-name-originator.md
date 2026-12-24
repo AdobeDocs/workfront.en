@@ -131,15 +131,15 @@ For more detail about the information in this table, see [Access requirements in
       column.4.tile.template=/WEB-INF/jsp/lists/components/issueStatusIcons.jsp
       column.5.description=Originator's Company Name
       column.5.link.linkproperty.0.name=ID
-      column.5.link.linkproperty.0.valuefield=owner:companyID
+      column.5.link.linkproperty.0.valuefield=enteredBy:companyID
       column.5.link.linkproperty.0.valueformat=int
       column.5.link.lookup=link.view
-      column.5.link.valuefield=owner:company:objCode
+      column.5.link.valuefield=enteredBy:company:objCode
       column.5.link.valueformat=val
-      column.5.listsort=nested(owner:company).string(name)
+      column.5.listsort=nested(enteredBy:company).string(name)
       column.5.name=Originator Company
-      column.5.querysort=owner:company:name
-      column.5.valuefield=owner:company:name
+      column.5.querysort=enteredBy:company:name
+      column.5.valuefield=enteredBy:company:name
       column.5.valueformat=HTML
       column.5.width=151
       ```

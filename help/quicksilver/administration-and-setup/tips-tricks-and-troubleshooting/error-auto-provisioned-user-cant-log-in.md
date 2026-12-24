@@ -75,8 +75,8 @@ Create a basic access level with a Request license:
 
 1. Click **[!UICONTROL New Access Level]**.
 1. Enter a **[!UICONTROL Name]**.
-1. In the **[!UICONTROL License Type]** drop-down menu, select Request.
-1. Click **[!UICONTROL Save Changes]**.
+1. Select the appropriate **[!UICONTROL Planning License Type]** and **[!UICONTROL Workflow License Type]**.
+1. Click **[!UICONTROL Save]**.
 
 After you create an access level with a Request license, have the user log in with their SSO credentials.
 

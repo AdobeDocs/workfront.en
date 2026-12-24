@@ -631,7 +631,7 @@ All records are automatically associated with a color when they are created.
         For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
 1. (Conditional) To view the color of a record, do one of the following: 
     
-    * From the table view, click the **Fields** icon in the toolbar at the top of a list of records, then turn on the **Color** setting. A bar is added to the left of the record's primary field.
+    * From the table view, click the **Colors** icon in the toolbar at the top of a list of records to configure conditional row colors.
 
         ![Table view record color bar](assets/table-record-color-bar.png)
 

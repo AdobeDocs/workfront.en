@@ -72,8 +72,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
    >
    >You can use the Adjust Budgeted Dates option only when you view the Resource Planner by project.
 
-1. Hover over the name of a project, then click the **More** menu. 
-1. Click **Adjust Budgeting Dates**.  
+1. Open the project to adjust its Planned Start Date or Planned Completion Date (the inline **More** > **Adjust Budgeting Dates** option is no longer available on project rows in **View by Project**).  
    The project allocation timeline is displayed.  
    The time frame where the hours are currently budgeted is highlighted in orange if there is a budgeting conflict and in blue if there are no conflicts.
 

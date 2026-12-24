@@ -155,8 +155,8 @@ The table below lists the goal condition labels and the goal progress percentage
   <tr> 
    <td>New</td> 
    <td> <p>The goal is newly created and it is not recording progress yet. A goal progress displays as New until someone updates its progress for the first time. </p> <p>For information about updating goal progress, see <a href="../../workfront-goals/goal-review-and-workfront-goals-sections/check-in-goals.md" class="MCXref xref">Update goal progress in Adobe Workfront Goals</a>.</p> </td> 
-   <td>No percentage</td> 
-   <td>No bar</td> 
+   <td>0%</td> 
+   <td>0% bar</td> 
    <td><img src="assets/new-goal-icon-condition.png" alt="new_goal_icon_condition.png"></td>
   </tr> 
   <tr> 

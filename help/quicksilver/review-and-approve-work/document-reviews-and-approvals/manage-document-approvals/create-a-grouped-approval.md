@@ -119,7 +119,7 @@ To create an advanced grouped approval:
 
    >[!TIP]
    >
-   >While you're creating the approval, you can return to Basic mode by clicking **Go to basic** in the top right. Once you submit the approval request, the **Go to basic** option is no longer available.
+   >You can return to Basic mode by clicking **Go to basic** in the top right.
 
 1. Fill in details for Stage 1 of Path 1:
 

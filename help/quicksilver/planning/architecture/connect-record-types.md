@@ -501,9 +501,9 @@ Old:
     
     * A linked (or lookup) field (or fields) that display information about the linked record or object types after you manually add the records or objects in the linked record field. Lookup fields are created only when the **Select lookup fields** setting is selected when creating the connection. Lookup fields are automatically named according to this pattern: 
 
-        `<Name of the original field on the linked record> (from <Name of your linked field>)`
+        `<Name of the original field on the linked record> from <Name of your linked field>`
 
-        For example, if you linked a Campaign record type with a Program record type and name the Program linked record field "Program information," then selected to also display the Program's Budget field in the Campaign's table view, the linked field is automatically named `Budget (from Program information)` in the campaign's table view. 
+        For example, if you linked a Campaign record type with a Program record type and name the Program linked record field "Program information," then selected to also display the Program's Budget field in the Campaign's table view, the linked field is automatically named `Budget from Program information` in the campaign's table view. 
 
     * When you link record types to one another, a linked record field is also added on the record type you are linking to, only when you enable the **Create corresponding field on linked record type** setting. The name of the linked record field on the linked record type is the name of the record type that you link from. 
     

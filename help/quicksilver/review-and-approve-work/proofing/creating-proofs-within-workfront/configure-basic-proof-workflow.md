@@ -31,7 +31,7 @@ topic_v2:
 
 <!-- Audited: 1/2024 -->
 
-With a basic workflow, you can several reviewers to a proof, but they are not organized into stages. All of the reviewers you add can access the proof immediately after you create it.
+With a basic workflow, you can add several reviewers to a proof in a single Stage 1 group rather than multi-stage progressions. All of the reviewers you add can access the proof immediately after you create it.
 
 ## Access requirements
 

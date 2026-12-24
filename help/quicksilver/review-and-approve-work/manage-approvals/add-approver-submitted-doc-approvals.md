@@ -84,8 +84,8 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 
 1. Select a **Document** approval.  
 
-1. Click **Manage Approvals**&nbsp;in the upper-right corner of the right panel.
-1. In the **Have someone approve this document** box, type the name of the approver.
+1. Open the document's **Approvals** tab and click **Edit workflow** (or, in legacy document approvals, click **Manage Approvals** in the upper-right corner of the right panel).
+1. Add the name of the approver and save your changes.
 
    If your Adobe Workfront administrator has enabled the capability to collaborate with people who don't use Workfront, as described in [Configure system security preferences](../../administration-and-setup/manage-workfront/security/configure-security-preferences.md), you can type their email addresses to include them.
 

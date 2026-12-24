@@ -242,7 +242,7 @@ To create a request in the Workfront web app:
 
      This area displays only if you have saved drafts before without submitting them.
 
-     The three most recent drafts from three different queue topics display by default.
+     The two most recent drafts display by default.
 
      ![New drafts after new request area was removed](assets/new-drafts-after-new-request-area-was-removed-350x162.png)
 

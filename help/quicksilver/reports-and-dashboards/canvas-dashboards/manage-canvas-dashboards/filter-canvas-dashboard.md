@@ -193,7 +193,7 @@ A dashboard prompt gives users the option to apply additional customized filters
         * If you have View permissions to the dashboard, your modifications display only for you. Refreshing the page preserves your settings. 
 
     1. (Conditional) If you modified the settings of the default prompt, click the **More** menu ![More menu](assets/more-icon.png), then click **Apply dashboard defaults** to return to the default filter results. 
-    1. (Optional) Click **Reset defaults** to replace the original default settings with your modifications. This option is only available for dashboard managers. 
+    1. (Optional) Click **Reset defaults** to clear the saved dashboard default prompts (or click **Set as default prompts** to replace the original defaults with your current modifications). This option is only available for dashboard managers. 
     
 
 1. Proceed to [Part 3: Apply a dashboard prompt](#step-3-apply-a-dashboard-prompt). 
@@ -210,7 +210,7 @@ All users with access to a dashboard can apply a dashboard prompt to a Canvas Da
 
 1. In the upper-left corner of the dashboard details page, click **Filters**. The filters side panel opens. 
 
-1. In the **Show records where...** section, choose a condition for one or all the prompts displayed. The prompt is applied and a **Dashboard prompts applied** tag appears in the corner of the report widget.
+1. In the **Show records where...** section, choose a condition for one or all the prompts displayed. The prompt is applied, a **Dashboard prompts applied** label appears beside the **Filters** button, and a **Dashboard filters applied** tag appears in the corner of the report widget.
 ![Select condition](assets/prompts-list.png)
 
 1. Click the **Close** icon ![Close icon](assets/close-icon.png) in the upper-right corner to hide the panel.

@@ -148,7 +148,7 @@ For information on creating a report, see [Create a report](../../../reports-and
     <tbody> 
      <tr> 
       <td role="rowheader"><strong>Text Color</strong></td> 
-      <td> <p>Select the color in which the text is displayed using the color selector.</p> <p><b>NOTE</b></p> <p> If the field contains a hyperlink, the text color selections are not applied to this field.</p> </td> 
+      <td> <p>Select the color in which the text is displayed using the color selector.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Text Format</strong></td> 

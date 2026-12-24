@@ -143,7 +143,7 @@ Consider the following:
    This also applies when you try to delete projects that have tasks with hours logged on them.
 
    For more information about configuring the deletion preferences for hours logged on issues, see [Configure timesheet and hour preferences](../../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/timesheet-and-hour-preferences.md).
-   * Expenses on the task will move to the project.
+   * Expenses on the task that have an actual cost or are attached to a billing record move to the project. All other expenses (such as planned-only expenses) are deleted.
 
    * The users assigned to the task or to the task approval remain on the project team.
 

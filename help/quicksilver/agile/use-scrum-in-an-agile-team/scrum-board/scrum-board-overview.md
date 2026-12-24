@@ -47,7 +47,7 @@ The story board consists of the following elements:
     * Assigned to the same Agile team as the parent task.
     * Belongs to the iteration.
 
-      In a project, this column appears any time a task has at least one subtask.
+      In a project's Tasks Board, tasks and subtasks display as flat cards in status columns without a Parent Story column or swim lanes.
 
       ![Parent story column](assets/agile-parentstory-swimlane.png)
 

@@ -126,7 +126,7 @@ For more information, see [Create or edit a board](/help/quicksilver/agile/get-s
 
     >[!NOTE]
     >
-    > When the Boards list columns display is modified, a blue dot appears above the **Columns** icon to indicate that the current view has been modified from the default.
+    > When any Boards list column is hidden, a blue dot appears above the **Columns** icon to indicate that the current view has been modified from the default. Reordering columns alone does not display the blue dot.
 
 ## Group the Boards list by a specific field 
 

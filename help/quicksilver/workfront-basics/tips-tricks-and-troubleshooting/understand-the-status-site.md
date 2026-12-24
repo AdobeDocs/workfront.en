@@ -68,7 +68,7 @@ Vulnerability researchers and exploit creators name their projects internally to
 
 ### How do I view named vulnerabilities identified by [!DNL Workfront?] {#how-do-i-view-named-vulnerabilities-identified-by-workfront}
 
-1. Go to  [status.adobe.com](https://status.adobe.com/), then click **[!UICONTROL Security]**.
+1. Go to the [Adobe Trust Center](https://www.adobe.com/trust/security.html) to review Adobe security advisories (the **Security** link is no longer on [status.adobe.com](https://status.adobe.com/)).
 
 ## Why is this important? {#why-is-this-important}
 

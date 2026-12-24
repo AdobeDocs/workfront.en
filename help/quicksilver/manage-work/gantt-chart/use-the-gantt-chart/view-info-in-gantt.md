@@ -166,7 +166,6 @@ You can adjust the time period shown on the [!UICONTROL Gantt Chart] to display 
 1. Select a time frame from the following available options:
 
    * **[!UICONTROL Fit All]**: This option displays the time line of the entire project.
-   * **[!UICONTROL All Projects]**: This option is available only in the Project List Gantt chart.
    * **[!UICONTROL Year]**
    * **[!UICONTROL Quarter]**
    * **[!UICONTROL Month]**

@@ -98,7 +98,7 @@ To share a template:
 1. If you selected **Only invited people can access**, under **Give approval template access to**, use the **Search for people** field to add the users you want to give access to.
 1. Click **Share**.
 
-The **Shared with** column in the Approval Templates list shows who has access to each template. You are always listed as the template's creator and can't be removed.
+The **Shared with** column in the Approval Templates list displays the number of people with access to each template (select the template and click **Share** to view or manage specific users). You are always listed as the template's creator and can't be removed.
 
 ## Delete a template
 

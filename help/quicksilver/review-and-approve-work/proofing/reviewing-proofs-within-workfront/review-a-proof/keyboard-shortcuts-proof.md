@@ -115,9 +115,9 @@ The keyboard shortcuts described in this article are available in both the Web P
    <td> <p>&nbsp;</p> </td> 
   </tr> 
   <tr> 
-   <td> <p>Shift and scroll</p> </td> 
-   <td> <p>&nbsp;Zoom in or out</p> </td> 
-   <td> <p>Zoom in or out</p> </td> 
+   <td> <p>Hold Shift (click and drag)</p> </td> 
+   <td> <p>&nbsp;Enable zoom mode</p> </td> 
+   <td> <p>Enable zoom mode</p> </td> 
   </tr> 
   <tr> 
    <td> <p><strong>Mac:</strong>&nbsp;ctrl+0</p> <p><strong>Windows:</strong> Ctrl+0</p> </td> 

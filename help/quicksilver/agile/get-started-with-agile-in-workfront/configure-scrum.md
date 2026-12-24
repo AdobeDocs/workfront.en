@@ -152,7 +152,7 @@ For information about how to configure status columns for a project, see the sec
 
 ## Configure additional fields to display on story cards on the Agile story board
 
-When you add fields to story cards, fields are view-only and display-only when the field is populated.
+When you add fields to story cards, fields are view-only and display an em-dash placeholder (—) when empty.
 
 By default, the following types of data are displayed on the story card for tasks and issues:
 

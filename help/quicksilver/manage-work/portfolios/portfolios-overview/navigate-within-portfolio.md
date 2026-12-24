@@ -185,8 +185,9 @@ Old:
    >For information, see [Add documents to Adobe Workfront from your file system](/help/quicksilver/documents/adding-documents-to-workfront/add-documents-from-file-system.md).
 
 1. (Optional)  Click **[!UICONTROL Updates]** in the left panel to add comments to the update stream of the portfolio. For information, see [Update work](../../../workfront-basics/updating-work-items-and-viewing-updates/update-work.md). 
-1. (Optional) Click the **[!UICONTROL More] menu** ![More menu](assets/qs-more-icon-on-an-object.png) to do one of the following:
+1. (Optional) Click the **[!UICONTROL Portfolio Actions]** menu ![More menu](assets/qs-more-icon-on-an-object.png) to do one of the following:
 
+   * Edit the portfolio.
    * Deactivate the portfolio. When a portfolio is deactivated, you can no longer associate it with projects at the project level.
    * Delete the portfolio.
 
@@ -194,6 +195,6 @@ Old:
       >
       >This does not delete the projects associated with the portfolio. This removes the name of the portfolio from the projects currently associated with it. 
 
-   * Share the portfolio with other users.
+1. (Optional) Click **Share** in the portfolio header to share the portfolio with other users.
 
 1. (Optional) Click the **Star** icon ![Star icon](assets/qs-star-icon-favorites-39x38.png) to the right of the portfolio name to add the portfolio to your list of favorites.

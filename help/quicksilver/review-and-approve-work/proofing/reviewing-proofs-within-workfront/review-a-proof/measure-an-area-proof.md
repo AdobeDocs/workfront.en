@@ -78,7 +78,7 @@ For information, see [Access requirements in Workfront documentation](/help/quic
 1. (Optional) Click&nbsp;**Measurement markup color**&nbsp;to expand the color options, then click a color and **Opacity** that is easy to see on your proof.  
    ![Selection color](assets/selection-color-350x330.png)
 
-   The default measurement tool color is red.
+   The default measurement tool color is green.
 
    The proofing viewer remembers your color and opacity selections on all proofs you open until you clear your browser cache.
 

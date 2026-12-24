@@ -116,9 +116,6 @@ Ensure you are using the new request experience.
     * Manage
     * Contribute
     * View
-1. (Optional) For each permission level, click the granular permission icon and select or deselect any granular permissions, like **Edit**, **Comment**, **Share**, or **Delete**. 
-
-    ![Granular permissions on requests](assets/granular-permissions-on-requests.png)
 1. (Optional) Expand the Inherited permissions line to view who gains permissions from the workspace and the record type.
 
     >[!TIP]

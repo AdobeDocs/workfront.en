@@ -100,7 +100,7 @@ To manually assign a request to a team from the team page:
 
 1. Fill in the information in the box that opens.
 1. Click **[!UICONTROL Send Request]**.  
-   The team is now assigned a new task which is displayed on the Team Requests tab. This task is not currently associated with a project, but it can be moved, as described in [Move tasks](../../manage-work/tasks/manage-tasks/move-tasks.md).
+   The team is now assigned a new task which is displayed on the Team Requests tab. This task is placed in your personal tasks project (`<User Name>'s Tasks`), and can be moved to another project, as described in [Move tasks](../../manage-work/tasks/manage-tasks/move-tasks.md).
 
 ## Reassign requests {#reassign-requests}
 
@@ -110,7 +110,7 @@ You can reassign requests that have been assigned to your team:
 
 1. Click the **[!UICONTROL Switch team]** icon ![Switch team icon](assets/switch-team-icon.png), then either select a new team from the drop-down menu or search for a team in the search bar.
 1. In the left navigation panel, select **[!UICONTROL Team Requests]**.
-1. Click the **[!UICONTROL Reassign]** icon.  
+1. Click **[!UICONTROL Assign to]**.  
 
-1. Begin typing the name of the user, group, or team who you want to reassign the request to, then click **[!UICONTROL Assign]**.  
+1. Begin typing the name of the user or team who you want to reassign the request to, then click **[!UICONTROL Save]**.  
    The request is reassigned.

@@ -88,7 +88,7 @@ To submit a timesheet for approval:
 
    When your timesheet is submitted for approval, the approver sees the timesheet listed in the **My Approvals** widget in the **Home** area. The following things might occur:
 
-   * If they approve it, the **Recall** button changes to **Re-open** and the timesheet status updates to **Open**.
+   * If they approve it, the **Recall** button changes to **Re-open** and the timesheet status updates to **Closed**.
    * If they reject it, the **Submit for approval** button replaces the **Recall** button and the timesheet status updates to **Rejected**.
 
 1. (Optional) Click **Recall** if you need to reopen the timesheet and update your time. For information, see the [Recall a timesheet](#recall-a-timesheet) section in this article.

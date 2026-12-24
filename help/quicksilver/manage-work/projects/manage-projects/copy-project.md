@@ -171,9 +171,9 @@ To copy a project:
       <tbody> 
       <tr> 
       <td role="rowheader">Select all</td> 
-      <td> <p>Selects all options and clears all the fields and objects listed from the new project. </p> 
+      <td> <p>Selects all options so that all listed fields and objects are copied to the new project. </p> 
       
-      <p> Deselecting this option deselects all items. </p> </td> 
+      <p> Deselecting this option deselects all items so none of the listed items are copied. </p> </td> 
       </tr> 
       <tr> 
         <td role="rowheader">Assignments</td> 

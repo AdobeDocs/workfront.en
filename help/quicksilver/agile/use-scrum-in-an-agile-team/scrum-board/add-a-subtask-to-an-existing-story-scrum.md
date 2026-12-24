@@ -35,8 +35,7 @@ When creating subtasks for existing stories, keep in mind the following:
 
 **When the [!UICONTROL Completion Mode] setting for the project is set to [!UICONTROL Manual]:**
 
-* Moving a parent story with subtasks to [!UICONTROL Complete] updates the parent story to 100% and the [!UICONTROL Status] to [!UICONTROL Complete]. Subtasks are not updated.
-* To update the [!UICONTROL Percent Complete] for the story, you must update it from the [!UICONTROL Stories] tab or from the [!UICONTROL Details] page of the object.
+* A parent story with subtasks cannot be independently set to [!UICONTROL Complete] or 100%; its [!UICONTROL Status] and [!UICONTROL Percent Complete] roll up from its subtasks.
 
 **When the [!UICONTROL Completion Mode] setting for the project is set to [!UICONTROL Automatic]**:
 

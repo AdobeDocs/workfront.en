@@ -107,7 +107,7 @@ The **Rate Card** field must be enabled for Templates on your layout template.
 
 1. (Optional) To apply the rate card to an existing project, attach the template to the project.
 
-   When you use the **Customize and attach** option on the template preview, you can select the **Rate Card** item in the Attach Template > Options section to add the rate card to the project. Clear the check box to exclude the rate card from transferring to the project.
+   When you use the **Customize and attach** option on the template preview, you can select the **Billing Rates** item in the Attach Template > Options section to add the rate card to the project. Clear the check box to exclude the rate card from transferring to the project.
 
    For more information, see [Attach a template to a project](/help/quicksilver/manage-work/projects/create-and-manage-templates/attach-template-to-project.md).
 

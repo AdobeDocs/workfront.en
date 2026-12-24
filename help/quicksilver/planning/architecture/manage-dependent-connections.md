@@ -153,7 +153,7 @@ Sent a slack message to Norayr, Predator, Snowstorm, Armine for info for this se
 
     >[!TIP]
     >
-    >Turning on the **Make this connection dependent** setting automatically turns on the **Create a corresponding field on linked record type**. There is a limit of 500 fields per record type.
+    >Turning on the **Make this connection dependent** setting does not automatically turn on **Create corresponding field on linked record type**. There is a limit of 500 fields per record type.
 
     ![New connection tab with dependent connection enabled](assets/dependent-connection-enabled-setting.png)
 

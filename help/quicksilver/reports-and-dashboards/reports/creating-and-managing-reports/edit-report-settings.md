@@ -107,16 +107,6 @@ For more detail about the information in this table, see [Access requirements in
       <td>Specify the number of items that are displayed for all users when the report loads on a dashboard. The default is 15 items and the maximum number of items is 200.</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">Show the Resource Grid view on the Details tab</td> 
-      <td> <p>(User Report Only) Select this option to display the Resource Grid on the Details tab of the report.</p> <p>Note:  When applying the Resource Grid view to a user report, the report only shows projects that are in the Current status. If you want to see projects in any other status, you can use the User Utilization Tab in the People area of the Global Navigation Bar, and apply the Resource Grid View there.
-      <!--
-         <MadCap:conditionalText data-mc-conditions="QuicksilverOrClassic.Draft mode">
-          For more information about using the Resource Grid, see the article Overview of the Resource Grid . (drafted because this article is drafted also: Article is in draft Feb 1, 2021)
-         </MadCap:conditionalText>
-        -->
-        </p> </td>
-     </tr> 
-     <tr> 
       <td role="rowheader">Show a special view on the Details tab</td> 
       <td>(Project Report Only) Specify the type of view users will see when they access this information on the Details tab. For example, you can select a Milestone or Gantt view.</td> 
      </tr> 

@@ -128,9 +128,9 @@ For additional information about how to use the Summary panel, see [Summary over
 In addition to the Summary panel, users can also use quick actions to
  
 * Log time
-* Add an Update
+* Open Summary
 * Update a custom form
-* Upload a file
+* Add an Update
 
 To locate the quick actions menu, hover over the work item. The quick actions list displays near the **Work On It** or **Done** button. 
 
@@ -157,7 +157,7 @@ Workfront administrators can customize which widgets are available in New Home u
 Below are the 11 widgets currently available to choose from, as well as a summary of the information they display:
 
 * **My Work**\
-   Displays all of your assigned tasks, issues, and requests in one place. You can click the Work On It button to start working on an item, or the Done button to mark them complete. You can also update information (Status, Condition, Percent Complete) about tasks and issues, log time, and add updates from the My Work widget. 
+   Displays all of your assigned tasks, issues, and requests in one place. You can click the Work On It button to start working on an item, or the Done button to mark them complete. You can also update information (Status, Percent Complete) about tasks and issues, log time, and add updates from the My Work widget. 
 
 * **Boards**\
     Displays any boards you have created or have been invited to use. You can also create a new board based on the following templates: Basic board, Kanban board, Retrospective board, Dynamic board.

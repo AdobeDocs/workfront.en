@@ -71,7 +71,7 @@ For more detail about the information in this table, see [Access requirements in
 
 ## Display Smart Folders&nbsp;
 
-You can display folders in thumbnail, standard, or list view. To change the view, use the view options in the upper-right corner.
+You can display folders in thumbnail or standard view (list view displays only documents in the main area, while folders remain visible in the left Folders sidebar). To change the view, use the view options in the upper-right corner.
 
 ![Edit Smart Folder](assets/screenshot-2016-07-07-12.46.54.png)
 

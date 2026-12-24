@@ -135,7 +135,7 @@ Old:
 1. Make a mental note of the number of task which you are going to designate as the predecessor.
 1. Find the successor task whose predecessor you want to enforce. 
 1. In the **Predecessors** column, start entering the number of the predecessor task followed by "e". For example, type "1e" to add task number 1 as a predecessor to the selected task. 
-1. Click Enter to save your predecessor information for the task.
+1. Press Enter to add the predecessor chip, then press Enter again (or click outside the cell) to save your predecessor information for the task.
 
    ![Predecessor enforced list](assets/predecessor-enforced-in-list-350x308.png)
 

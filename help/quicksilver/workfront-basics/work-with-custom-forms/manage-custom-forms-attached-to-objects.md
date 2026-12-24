@@ -104,11 +104,9 @@ Old:
 
    **Example:** For example, to manage the custom forms of a project, go to the project,  click the **More** menu ![More menu](assets/more-icon.png), then click **Edit** .
 
-1. In the **Custom Forms** section for projects, tasks, and issues, click the ![Move icon](assets/move-icon---dots.png) icon next to the name of a custom form. For all other objects, click **Manage Forms**. This option displays only if at least one custom form is attached to the object.
+1. In the **Custom Forms** section (or after clicking **Edit sections** on the object's Custom Forms page), click the ![Move icon](assets/move-icon---dots.png) icon next to the name of a custom form.
 1. Drag a form ![Move icon](assets/move-icon---dots.png) to a new location in the list.
-1. For projects, tasks, and issues custom forms, click **Save**.
-
-   For all other objects, click **I'm done managing** >  **Save Changes**.
+1. Click **Save**.
 
 ## Remove a custom form from an object {#remove-a-custom-form-from-an-object}
 
@@ -187,16 +185,5 @@ To edit multiple custom forms when editing objects in bulk:
    * After you remove a form, any fields from that form that were in the **Common Fields** section are removed from this section and can no longer be edited here.
 
 1. Click  **Restore Form** to restore the form to the state it was in before you edited the objects.
-1. (Optional) Click the collapse arrow next to the name of the form to collapse one form at a time.
-
-   Or
-
-   Click **Collapse Forms** to collapse all forms at the same time.
-
-1. (Optional) Click the expand arrow next to the name of the form to expand one form at a time.
-
-   Or
-
-   Click **Expand Forms** to expand all forms at the same time.  
 
 1. Click **Save Changes**.

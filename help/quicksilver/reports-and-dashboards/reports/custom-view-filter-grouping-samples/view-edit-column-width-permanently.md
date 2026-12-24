@@ -94,7 +94,7 @@ For more detail about the information in this table, see [Access requirements in
    usewidths=true
    ```
    
-   For the **width** line, specify any number (in pixels) that represents how wide you want the column to display in the view.
+   For the **width** line, specify a number (in pixels) that represents the minimum or proportional width of the column in the view (columns may still stretch proportionally to fill the viewport unless `stretch=0` is set).
 
 1. Click **Done**, then **Save View**.
 

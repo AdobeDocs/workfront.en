@@ -121,20 +121,21 @@ To deliver a report with the access rights of another user:
 1. Click **Report Actions**.
 1. Click **Send Report**.  
 
-1. In the **Deliver this report with the Access Rights of:** field, start typing the name of the user that you want the report to display as when it is delivered in an email, then select it when you see it in the list. The default is the name of the user who is building the report.  
-   ![Sent report with access rights of](assets/unshimmed-send-report-access-rights-of.png)
-
-   >[!NOTE]
-   >
-   >Users with a lower access level that are allowed to build reports do not have the ability to select a user other than themselves for the **Deliver this Report with the Access Rights of:** field.
-
 1. Select the **Format** you want the report to display in the email:
 
+   * Link (default)
    * HTML
    * PDF
    * Excel
    * Excel (.xlsx)
    * TSV
+
+1. In the **Deliver this report with the Access Rights of:** field (disabled when **Format** is set to **Link**), start typing the name of the user that you want the report to display as when it is delivered in an email, then select it when you see it in the list. The default is the name of the user who is building the report.  
+   ![Sent report with access rights of](assets/unshimmed-send-report-access-rights-of.png)
+
+   >[!NOTE]
+   >
+   >Users with a lower access level that are allowed to build reports do not have the ability to select a user other than themselves for the **Deliver this Report with the Access Rights of:** field.
 
 1. Click **Send Now** to send it immediately.  
    Or  

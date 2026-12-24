@@ -734,14 +734,6 @@ To add a grouping:
     >When you have two different fields selected, the last rule applies first for what colors will be applied to the rows.
 
 
-1. (Optional) Turn on the **Apply to the entire row** setting in the upper-right corner of the **Row colors** box. The entire row where the condition is met automatically displays in the selected color. 
-
-    >[!NOTE]
-    >
-    >* If the **Apply to the entire row** setting is turned off, only the background of the primary field cell displays in the selected color. The setting is turned off by default.
-    >
-    >* The Apply to the entire row setting is dimmed when you apply groupings to the table.
-
 1. Click outside the **Row colors** box to close it. The colors are applied automatically.
 
     >[!TIP]
@@ -1201,14 +1193,6 @@ To sort grouped records:
     For example, you can display campaigns in a Planning status in yellow by defining a new set of conditions. 
 
     ![Row colors box with Active and Planning status custom colors](assets/row-colors-box-with-active-and-planning-status-custom-colors.png)
-
-1. (Optional) Turn on the **Apply to the entire row** setting in the upper-right corner of the Row colors box. The entire row where the condition is met automatically displays in the selected color. 
-
-    >[!NOTE]
-    >
-    >* If the Apply to the entire row setting is turned off, only the left side of the Primary field displays a narrow color indicator with the selected color. The setting is turned off by default.
-    >
-    >* You cannot apply row colors to an entire row when you have at least one grouping selected in the table view. The role color only applies to the left of the primary field cell when grouping are applied to the table. 
 
 1. Click outside the **Row colors** box to close it. The colors are applied automatically.
 

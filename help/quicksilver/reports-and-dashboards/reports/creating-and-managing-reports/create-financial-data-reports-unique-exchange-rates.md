@@ -37,7 +37,7 @@ If multiple exchange rates have been configured in Adobe Workfront, you can set 
 
 >[!IMPORTANT]
 >
->If you select a currency other than the default currency in a View, you no longer see the links **Add More Tasks** and **Add More Issues** at the bottom of a project list.
+>If you select a currency other than the default currency in a View, you no longer see the **Add More Issues** link at the bottom of the Issues list (**Add More Tasks** remains visible on the Tasks list).
 
 For information about how to change the default currency for a given project, see [Change the project currency](../../../manage-work/projects/project-finances/change-project-currency.md).
 

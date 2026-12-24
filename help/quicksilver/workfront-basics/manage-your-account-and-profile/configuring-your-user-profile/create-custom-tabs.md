@@ -105,8 +105,6 @@ After you build the dashboard or the external page, you can add them to the left
 1. Click **[!UICONTROL Add]**.
 1. (Optional) Drag and drop the sections in the order in which you would like to display them.
 
-   The top section is the default section for the page.
-
    The dashboards you added are available only to you.
 
 ## Display dashboards in the left panel of objects

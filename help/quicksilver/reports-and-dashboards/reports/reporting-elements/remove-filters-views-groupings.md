@@ -121,18 +121,6 @@ The following scenarios exist when you remove a filter, view, or grouping:
 
 1. Go to a list of objects or a report.
 1. (Conditional) From a list, click the **Filter**, **View**, or **Grouping** icon, then hover over the filter, view, or grouping you want to remove, click the **More** icon ![More icon](assets/more-icon.png), then **Remove**. The filter, view, or grouping is removed. 
-1. (Conditional) From a report, click the **Grouping**, **Filter**, or **View** drop-down menu and select **Remove Grouping**, **Remove Filter**, or **Remove View**.
-
-   The **My Groupings**, **My Filters,** or **My Views** dialog box displays.
-
-   All reporting elements that you have rights to remove are available to remove. Other reporting elements are displayed as dimmed.
-
-1. Click the **x** icon next to any reporting element that you want to remove. 
-1. (Conditional) Click **Yes, Delete it** if you selected to delete a filter, view, or grouping that you created and later shared with others. This deletes the filter, view, or grouping from the Workfront system.
-
-   >[!TIP]
-   >
-   >Removing a filter, view, or grouping that you created without sharing it with others removes it from the system without asking for a confirmation.
-
-1. Click **Done**.
+1. (Conditional) From a report, click the **Grouping**, **Filter**, or **View** button to open the side panel, hover over the saved element you want to remove, click the **More** icon ![More icon](assets/more-icon.png), then click **Remove**.
+1. (Conditional) Confirm deletion if prompted when deleting a shared filter, view, or grouping.
 

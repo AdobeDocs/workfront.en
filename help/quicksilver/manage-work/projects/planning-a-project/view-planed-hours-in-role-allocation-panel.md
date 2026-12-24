@@ -118,7 +118,7 @@ You must have the following:
 
   >[!TIP]
   >
-  >If the tasks or issues are unassigned, assigned to teams, or are assigned to users with no job role, the Planned Hours of the project is zero in the Role Allocation panel.
+  >If the tasks or issues are unassigned, assigned to teams, or are assigned to users with no job role, the Role Allocation panel displays **No data**.
 
 * Tasks and issues with a Duration higher than zero.
 

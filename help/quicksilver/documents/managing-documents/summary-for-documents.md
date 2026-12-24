@@ -198,13 +198,11 @@ For more information about approvals and Frame.io, see
 
 Use the Versions section to view the number of versions created for a specific document. Click the More icon to do the following:
 
-* Rename a version
 * View document details
-* Request approval on a specific version
-* Open in Frame.io
 * Download the version
 * Share the version
 * Delete the version
+* Send to
 
 ![Document summary versions in new documents experience](assets/summary-versions.png)
 

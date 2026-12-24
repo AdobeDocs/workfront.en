@@ -163,7 +163,7 @@ Depending on which environment you use to access records, configuring default re
 
     Record creators always have permissions to manage their records. 
 
-1. From the permissions drop-down menu, select **Only invited people can access**, then add users, groups, teams, roles or companies in the **Select people** field.
+1. From the permissions drop-down menu, select **Only selected people can access**, then add users, groups, teams, roles, or companies in the **Select people** field.
 1. Adjust the permissions for each entity you added. 
 
     >[!NOTE]
